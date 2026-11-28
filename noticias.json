@@ -1,6 +1,60 @@
 {
-  "atualizado_em": "2026-11-28T03:36:55.387633+00:00",
+  "atualizado_em": "2026-11-28T12:30:21.134241+00:00",
   "noticias": [
+    {
+      "titulo": "Ainda vale a pena comprar um PlayStation 4 em 2026?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/playstation-4-ainda-vale-a-pena-comprar-em-2026/",
+      "data": "2026-11-28T12:30:03+00:00"
+    },
+    {
+      "titulo": "Absolum, Warhammer e mais jogos grátis para o fim de semana",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/jogos-gratis-fim-de-semana-absolum-warhammer-e-mais/",
+      "data": "2026-11-28T12:26:58+00:00"
+    },
+    {
+      "titulo": "The Witcher 4 terá Ciri “mais impulsiva” que Geralt",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/the-witcher-4-ciri-impulsiva/",
+      "data": "2026-11-28T12:15:59+00:00"
+    },
+    {
+      "titulo": "Review Fiat Toro MHEV: \"ajuda\" elétrica basta para se manter líder?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/review-fiat-toro-mhev-ajuda-eletrica-basta-para-se-manter-lider/",
+      "data": "2026-11-28T12:01:00+00:00"
+    },
+    {
+      "titulo": "Que fim levou o Groupon, site de compras coletivas que oferecia grandes descontos?",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/que-fim-levou-o-groupon-site-de-compras-coletivas-que-oferecia-grandes-descontos/",
+      "data": "2026-11-28T12:00:00+00:00"
+    },
+    {
+      "titulo": "Como usar o recurso “Modo Rua” do Youtube Premium?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/como-usar-o-recurso-modo-rua-do-youtube-premium/",
+      "data": "2026-11-28T11:30:00+00:00"
+    },
+    {
+      "titulo": "5 celulares dobráveis de luxo que custam mais que um BYD Dolphin",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/5-celulares-dobraveis-de-luxo-que-custam-mais-que-uma-byd-dolphin/",
+      "data": "2026-11-28T11:00:05+00:00"
+    },
+    {
+      "titulo": "5 jogos grátis para curtir o fim de semana no PC e consoles! (28)",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/5-jogos-gratis-para-curtir-o-fim-de-semana-no-pc-e-consoles-28/",
+      "data": "2026-11-28T11:00:00+00:00"
+    },
+    {
+      "titulo": "O que são modelos de IA de código aberto?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/o-que-sao-modelos-de-ia-de-codigo-aberto/",
+      "data": "2026-11-28T10:30:03+00:00"
+    },
     {
       "titulo": "Tem só 8 episódios: série sci-fi da Netflix é pedida certa para o fim de semana",
       "fonte": "Canaltech",
@@ -26,28 +80,10 @@
       "data": "2026-11-27T22:30:00+00:00"
     },
     {
-      "titulo": "DLC grátis de Silksong sai um dia após o The Game Awards; veja detalhes",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/dlc-gratis-de-silksong-sai-um-dia-apos-o-the-game-awards-veja-detalhes/",
-      "data": "2026-11-27T22:30:00+00:00"
-    },
-    {
-      "titulo": "Nova série dos criadores de DARK transforma contos infantis macabros em crimes",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/nova-serie-dos-criadores-de-dark-transforma-contos-infantis-macabros-em-crimes/",
-      "data": "2026-11-27T22:19:00+00:00"
-    },
-    {
       "titulo": "Melhor headset gamer em 2026: 6 modelos para comprar",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/guias/melhor-headset-gamer/",
       "data": "2026-11-27T22:03:11+00:00"
-    },
-    {
-      "titulo": "Blindar carro elétrico é uma boa ideia? Entenda",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/blindar-carro-eletrico-e-uma-boa-ideia-entenda/",
-      "data": "2026-11-27T22:01:00+00:00"
     },
     {
       "titulo": "X ganha controle parental pela primeira vez; saiba como funciona",
@@ -74,30 +110,6 @@
       "data": "2026-11-27T21:37:41+00:00"
     },
     {
-      "titulo": "Teaser de Vingadores: Doutor Destino revela nome do suposto filho do vilão",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/teaser-de-vingadores-doutor-destino-revela-nome-do-suposto-filho-do-vilao/",
-      "data": "2026-11-27T21:33:00+00:00"
-    },
-    {
-      "titulo": "Pikmin 4 de Nintendo Switch 2 recoloca o cérebro para trabalhar com poucas novidades",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/pikmin-4-de-nintendo-switch-2-recoloca-o-cerebro-para-trabalhar-com-poucas-novidades/",
-      "data": "2026-11-27T21:15:00+00:00"
-    },
-    {
-      "titulo": "TecMundo estará na GambiConf, evento de tecnologia em São Paulo",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/tecmundo-marca-presenca-na-gambiconf-evento-de-tecnologia-em-sao-paulo/",
-      "data": "2026-11-27T21:15:00+00:00"
-    },
-    {
-      "titulo": "Preços da memória DDR4 começam a cair e aliviam crise de RAM para 2027",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/precos-da-memoria-ddr4-comecam-a-cair-e-aliviam-crise-de-ram-para-2027/",
-      "data": "2026-11-27T21:07:00+00:00"
-    },
-    {
       "titulo": "Black Friday nas operadoras: descontos em planos chegam a 47%",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/black-friday-nas-operadoras-descontos-em-planos-chegam-a-47/",
@@ -108,12 +120,6 @@
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/responde/o-que-e-mcp-saiba-para-que-serve-o-padrao-de-inteligencia-artificial/",
       "data": "2026-11-27T20:39:16+00:00"
-    },
-    {
-      "titulo": "The Mosquito Bowl na Netflix: veja 8 estreias para assistir no fim de semana",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/the-mosquito-bowl-na-netflix-veja-8-estreias-para-assistir-no-fim-de-semana/",
-      "data": "2026-11-27T20:34:00+00:00"
     },
     {
       "titulo": "Linux Mint 27 está a caminho e estas são as novidades",
@@ -174,12 +180,6 @@
       "fonte": "TecMundo",
       "link": "https://www.estadao.com.br/tecmundo/produto-e-review/samsung-esta-desenvolvendo-nuvem-privada-para-recursos-do-galaxy-ai/",
       "data": "2026-11-27T17:00:00+00:00"
-    },
-    {
-      "titulo": "Apple amplia domínio nos EUA enquanto crise das memórias castiga fabricantes Android",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/apple-amplia-dominio-nos-eua/",
-      "data": "2026-11-27T16:45:14+00:00"
     }
   ]
 }
