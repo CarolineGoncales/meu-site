@@ -1,71 +1,137 @@
 {
-  "atualizado_em": "2026-11-28T12:30:21.134241+00:00",
+  "atualizado_em": "2026-11-28T20:38:18.227791+00:00",
   "noticias": [
     {
-      "titulo": "Ainda vale a pena comprar um PlayStation 4 em 2026?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/playstation-4-ainda-vale-a-pena-comprar-em-2026/",
-      "data": "2026-11-28T12:30:03+00:00"
+      "titulo": "Como mudar o volume do rádio em GTA 6? Confira o tutorial",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/como-mudar-o-volume-do-radio-em-gta-6-confira-o-tutorial/",
+      "data": "2026-11-28T20:15:00+00:00"
     },
     {
-      "titulo": "Absolum, Warhammer e mais jogos grátis para o fim de semana",
+      "titulo": "Renault dá \"um Polo Track\" de desconto para desovar SUV elétrico",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/jogos-gratis-fim-de-semana-absolum-warhammer-e-mais/",
-      "data": "2026-11-28T12:26:58+00:00"
+      "link": "https://canaltech.com.br/carros/renault-da-um-polo-track-de-desconto-para-desovar-suv-eletrico/",
+      "data": "2026-11-28T20:04:00+00:00"
     },
     {
-      "titulo": "The Witcher 4 terá Ciri “mais impulsiva” que Geralt",
+      "titulo": "Galaxy Z Fold6 5G despenca 42% na Amazon e bate menor preço da Black Friday 2026",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/galaxy-z-fold6-5g-despenca-42-na-amazon-e-bate-menor-preco-da-black-friday-2026/",
+      "data": "2026-11-28T20:02:47+00:00"
+    },
+    {
+      "titulo": "O que esperar da temporada 5 de Ted Lasso?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/ted-lasso-temporada-5-o-que-esperar/",
+      "data": "2026-11-28T19:30:03+00:00"
+    },
+    {
+      "titulo": "Ryzen 7 9700X tem corte de 32% e fica muito barato na Amazon",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/ryzen-7-9700x-tem-corte-de-32-e-fica-muito-barato-na-amazon/",
+      "data": "2026-11-28T19:16:59+00:00"
+    },
+    {
+      "titulo": "Notebook gamer vs PC de mesa: Qual é o melhor investimento em 2026?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/notebook-gamer-vs-pc-de-mesa-qual-melhor-investimento-2026/",
+      "data": "2026-11-28T19:00:00+00:00"
+    },
+    {
+      "titulo": "Nova regra da Play Store pode revelar endereços e preocupa desenvolvedores",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/nova-regra-da-play-store-pode-revelar-enderecos-e-preocupa-desenvolvedores/",
+      "data": "2026-11-28T18:58:33+00:00"
+    },
+    {
+      "titulo": "A Lei dos Monstros: conheça o caso real que inspirou a série de sucesso da Netflix",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/a-lei-dos-monstros-conheca-o-caso-real-que-inspirou-a-serie-de-sucesso-da-netflix/",
+      "data": "2026-11-28T18:30:03+00:00"
+    },
+    {
+      "titulo": "GTA 6 permite viajar de ônibus e metrô; veja como funciona",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-permite-viajar-de-onibus-e-metro-veja-como-funciona/",
+      "data": "2026-11-28T18:15:00+00:00"
+    },
+    {
+      "titulo": "Starlink Mini X chega ao seu menor preço de toda a Black Friday 2026; confira",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/telecom/starlink-mini-x-chega-ao-seu-menor-preco-de-toda-a-black-friday-2026-confira/",
+      "data": "2026-11-28T18:13:38+00:00"
+    },
+    {
+      "titulo": "Amazon derruba preço do Ryzen 7 8700G em 33%: jogue sem GPU por uma pechincha",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/amazon-derruba-preco-do-ryzen-7-8700g-em-33-jogue-sem-gpu-por-uma-pechincha/",
+      "data": "2026-11-28T18:01:09+00:00"
+    },
+    {
+      "titulo": "GrapheneOS acusa Google de pressionar fabricantes para impedir adoção de seu sistema operacional alternativo",
       "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/the-witcher-4-ciri-impulsiva/",
-      "data": "2026-11-28T12:15:59+00:00"
+      "link": "https://www.hardware.com.br/tecnologia/grapheneos-acusa-google-pressionar-fabricantes-impedir-adocao-seu-sistema-operacional/",
+      "data": "2026-11-28T17:53:04+00:00"
     },
     {
-      "titulo": "Review Fiat Toro MHEV: \"ajuda\" elétrica basta para se manter líder?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/review-fiat-toro-mhev-ajuda-eletrica-basta-para-se-manter-lider/",
-      "data": "2026-11-28T12:01:00+00:00"
+      "titulo": "Enxurrada de jogos de IA força cancelamento do evento Atari Homebrew Awards",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/atari-homebrew-awards-suspenso-ia/",
+      "data": "2026-11-28T17:52:26+00:00"
     },
     {
-      "titulo": "Que fim levou o Groupon, site de compras coletivas que oferecia grandes descontos?",
+      "titulo": "Sorveteiras e fones ultraleves: os lançamentos de produtos da semana",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/que-fim-levou-o-groupon-site-de-compras-coletivas-que-oferecia-grandes-descontos/",
-      "data": "2026-11-28T12:00:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/sorveteiras-e-fones-ultraleves-os-lancamentos-de-produtos-da-semana/",
+      "data": "2026-11-28T17:00:00+00:00"
     },
     {
-      "titulo": "Como usar o recurso “Modo Rua” do Youtube Premium?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/como-usar-o-recurso-modo-rua-do-youtube-premium/",
-      "data": "2026-11-28T11:30:00+00:00"
+      "titulo": "Entusiasta consegue rodar GTA 5 em placa de vídeo de 2007 com apenas 64 MB de VRAM",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/gta-5-em-placa-de-video-de-2007/",
+      "data": "2026-11-28T16:42:39+00:00"
     },
     {
-      "titulo": "5 celulares dobráveis de luxo que custam mais que um BYD Dolphin",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/5-celulares-dobraveis-de-luxo-que-custam-mais-que-uma-byd-dolphin/",
-      "data": "2026-11-28T11:00:05+00:00"
-    },
-    {
-      "titulo": "5 jogos grátis para curtir o fim de semana no PC e consoles! (28)",
+      "titulo": "Xbox Game Pass recebe novos jogos esta semana! Veja os lançamentos (28)",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/5-jogos-gratis-para-curtir-o-fim-de-semana-no-pc-e-consoles-28/",
-      "data": "2026-11-28T11:00:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/voxel/xbox-game-pass-recebe-novos-jogos-esta-semana-veja-os-lancamentos-28/",
+      "data": "2026-11-28T16:15:00+00:00"
     },
     {
-      "titulo": "O que são modelos de IA de código aberto?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/o-que-sao-modelos-de-ia-de-codigo-aberto/",
-      "data": "2026-11-28T10:30:03+00:00"
+      "titulo": "Como montar um karaokê em casa: JBL PartyBox Encore Essential 2 com 37% OFF já vem com dois microfones",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/como-montar-um-karaoke-em-casa-jbl-partybox-encore-essential-2-com-37-off-ja-vem-com-dois-microfones/",
+      "data": "2026-11-28T15:30:25+00:00"
     },
     {
-      "titulo": "Tem só 8 episódios: série sci-fi da Netflix é pedida certa para o fim de semana",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/tem-so-8-episodios-serie-sci-fi-da-netflix-e-pedida-certa-para-o-fim-de-semana/",
-      "data": "2026-11-28T00:01:00+00:00"
+      "titulo": "Apple remove aplicativo de conversa da App Store após IA ter conversas inadequadas com crianças",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/apple-retira-talkie-app-store-conversas-sexuais-criancas/",
+      "data": "2026-11-28T15:20:15+00:00"
     },
     {
-      "titulo": "Intel Razor Lake-AX pode chegar em 2028 com até 52 núcleos e 192 GB de RAM",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/intel-razor-lake-ax-pode-chegar-em-2028-com-ate-52-nucleos-e-192-gb-de-ram/",
-      "data": "2026-11-27T23:04:00+00:00"
+      "titulo": "Controle Xbox de Gears of War: E-Day recebe oferta especial de Black Friday",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/artigos/controle-xbox-gears-black-friday-amazo/",
+      "data": "2026-11-28T15:08:26+00:00"
+    },
+    {
+      "titulo": "Rockstar estaria pedindo US$ 100 milhões para levar Red Dead Redemption às telas",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/entretenimento/filme-red-dead-redemption-100/",
+      "data": "2026-11-28T14:31:44+00:00"
+    },
+    {
+      "titulo": "Ainda vale a pena comprar o DualShock 4? Controle está em promoção por menos de R$ 200",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/ainda-vale-a-pena-comprar-o-dualshock-4-controle-esta-em-promocao-por-menos-de-r-240/",
+      "data": "2026-11-28T14:30:53+00:00"
+    },
+    {
+      "titulo": "Cupom Loccitane | 70% off - Novembro 2026",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/cupons/cupom-loccitane/",
+      "data": "2026-11-28T13:42:00+00:00"
     },
     {
       "titulo": "Smart TV TCL 65C7L aparece mais barata em até 12x sem juros na Black Friday",
@@ -74,34 +140,10 @@
       "data": "2026-11-27T22:38:55+00:00"
     },
     {
-      "titulo": "Metroid Dread e mais jogos para Switch com até 90% OFF na Black Friday da eShop",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/metroid-dread-e-mais-jogos-para-switch-com-ate-90-off-na-black-friday-da-eshop/",
-      "data": "2026-11-27T22:30:00+00:00"
-    },
-    {
       "titulo": "Melhor headset gamer em 2026: 6 modelos para comprar",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/guias/melhor-headset-gamer/",
       "data": "2026-11-27T22:03:11+00:00"
-    },
-    {
-      "titulo": "X ganha controle parental pela primeira vez; saiba como funciona",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/x-ganha-controle-parental-pela-primeira-vez-saiba-como-funciona/",
-      "data": "2026-11-27T22:00:00+00:00"
-    },
-    {
-      "titulo": "Tem vontade de trabalhar em big techs? Veja vagas de emprego disponíveis no Brasil",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/big-techs/tem-vontade-de-trabalhar-em-big-techs-veja-vagas-de-emprego-disponiveis-no-brasil/",
-      "data": "2026-11-27T22:00:00+00:00"
-    },
-    {
-      "titulo": "Como jogar GTA 6 no celular",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/como-jogar-gta-6-no-celular/",
-      "data": "2026-11-27T21:47:00+00:00"
     },
     {
       "titulo": "Histórico: Huawei Watch Fit 5 Pro atinge 58% OFF na Black e é destaque da marca",
@@ -128,58 +170,16 @@
       "data": "2026-11-27T20:01:15+00:00"
     },
     {
-      "titulo": "iPhone 20 pode ganhar edição limitada de cerâmica",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/iphone-20-pode-ganhar-edicao-limitada-de-ceramica/",
-      "data": "2026-11-27T20:00:00+00:00"
-    },
-    {
-      "titulo": "IA conseguia se comunicar secretamente com outros modelos usando apenas dados da GPU",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/vllm-erros-arredondamento-gpu/",
-      "data": "2026-11-27T19:54:25+00:00"
-    },
-    {
-      "titulo": "Black Friday: Volante Logitech G923 entra em oferta na Amazon com mais de R$ 1.250 em desconto",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/black-friday-volante-logitech-g923-oferta-amazon/",
-      "data": "2026-11-27T19:54:17+00:00"
-    },
-    {
       "titulo": "Teclado gamer sem fio: 8 modelos para comprar em 2026",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/guias/teclado-gamer-sem-fio/",
       "data": "2026-11-27T19:37:43+00:00"
     },
     {
-      "titulo": "ChatGPT quer assumir ligações e outras funções básicas no Android",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/chatgpt-quer-assumir-ligacoes-e-outras-funcoes-basicas-no-android/",
-      "data": "2026-11-27T19:36:27+00:00"
-    },
-    {
-      "titulo": "Aplicativo da Gigabyte estaria causando problemas de stuttering em GPUs da NVIDIA",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/aplicativo-da-gigabyte-estaria-causando-problemas-de-stuttering/",
-      "data": "2026-11-27T18:31:06+00:00"
-    },
-    {
-      "titulo": "Black Friday: Pilhas Duracell AA com 24 unidades ficam 20% mais baratas na Amazon",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/pacote-esta-com-desconto-para-assinantes-prime-pilhas-sao-indicadas-para-controles-de-videogame-e-outros-dispositivos/",
-      "data": "2026-11-27T17:41:43+00:00"
-    },
-    {
-      "titulo": "Falhas de segurança da AMD e Winbond colocam milhões de PCs com Windows em risco",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/falhas-de-seguranca-da-amd-e-winbond/",
-      "data": "2026-11-27T17:20:44+00:00"
-    },
-    {
-      "titulo": "Samsung está desenvolvendo nuvem privada para recursos do Galaxy AI",
+      "titulo": "Cupom Granado | 70% off - Novembro 2026",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/samsung-esta-desenvolvendo-nuvem-privada-para-recursos-do-galaxy-ai/",
-      "data": "2026-11-27T17:00:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/cupons/cupom-granado/",
+      "data": "2026-11-27T10:59:00+00:00"
     }
   ]
 }
