@@ -1,35 +1,137 @@
 {
-  "atualizado_em": "2026-11-29T09:33:33.623793+00:00",
+  "atualizado_em": "2026-11-29T18:21:15.608611+00:00",
   "noticias": [
+    {
+      "titulo": "10 filmes de suspense dos anos 1990 que são obras-primas",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/filmes-suspense-anos-1990-obras-primas/",
+      "data": "2026-11-29T18:00:00+00:00"
+    },
+    {
+      "titulo": "Vale a pena assinar o YouTube Premium? Veja 6 motivos",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/motivos-vale-a-pena-assinar-youtube-premium/",
+      "data": "2026-11-29T17:30:04+00:00"
+    },
+    {
+      "titulo": "RTX 5090 derrete conector de energia e usuário descobre problema após disparo de alerta em monitor de qualidade do ar",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/rtx-5090-cabo-derretido-monitor-qualidade-ar/",
+      "data": "2026-11-29T17:29:01+00:00"
+    },
+    {
+      "titulo": "Paint de LEGO? Fã recria a clássica interface do programa dos anos 90",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/microsoft-paint-lego-projeto/",
+      "data": "2026-11-29T17:16:14+00:00"
+    },
+    {
+      "titulo": "ASRock lança water cooler com duas bombas que pode refrigerar até a placa de vídeo",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/asrock-lanca-water-cooler-com-duas-bombas-que-pode-refrigerar-ate-a-placa-de-video/",
+      "data": "2026-11-29T17:05:39+00:00"
+    },
+    {
+      "titulo": "Como o VRR e o LFC do Xbox melhoram a fluidez em jogos travados a 30 FPS",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/xbox-como-vrr-e-lfc-melhoram-jogos-travados-30-fps/",
+      "data": "2026-11-29T17:00:00+00:00"
+    },
+    {
+      "titulo": "Após falha em agosto, foguete sul-coreano terá nova tentativa de lançamento no Maranhão",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/stem/apos-falha-em-agosto-foguete-sul-coreano-tera-nova-tentativa-de-lancamento-no-maranhao/",
+      "data": "2026-11-29T16:50:00+00:00"
+    },
+    {
+      "titulo": "Brasil é o 4º país que mais comprou GTA 6, aponta levantamento",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/gta-6-vendas-brasil-ranking-mundial/",
+      "data": "2026-11-29T16:40:02+00:00"
+    },
+    {
+      "titulo": "Motorola Signature 27 bate iPhone e Galaxy no AnTuTu, mas tem um porém",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/motorola-signature-27-bate-iphone-e-galaxy-no-antutu-mas-tem-um-porem/",
+      "data": "2026-11-29T16:30:00+00:00"
+    },
+    {
+      "titulo": "Google registra patente para canais de TV com IA que geram programas estrelados pelo espectador",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/google-registra-patente-para-canais-de-tv-com-ia/",
+      "data": "2026-11-29T16:29:53+00:00"
+    },
+    {
+      "titulo": "Data centers de IA são associados a 650 mortes prematuras nos EUA em 2023, aponta estudo",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/data-centers-de-ia-sao-associados-a-650-mortes-prematuras-nos-eua-em-2023-aponta-estudo/",
+      "data": "2026-11-29T16:29:18+00:00"
+    },
+    {
+      "titulo": "Você pode ser assaltado em GTA 6, mas jogo também permite roubar ladrões",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/voce-pode-ser-assaltado-em-gta-6-mas-jogo-tambem-permite-roubar-ladroes/",
+      "data": "2026-11-29T16:15:00+00:00"
+    },
+    {
+      "titulo": "Fãs fazem o que a Naughty Dog não fez e lançam multiplayer de The Last of Us Part II",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/fa-multiplayer-the-last-of-us-part-ii/",
+      "data": "2026-11-29T16:06:53+00:00"
+    },
+    {
+      "titulo": "Sedan japonês fica com preços \"no chão\" em novembro; veja condições",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/sedan-japones-fica-com-precos-no-chao-em-novembro-veja-condicoes/",
+      "data": "2026-11-29T16:04:00+00:00"
+    },
+    {
+      "titulo": "Entusiasta monta servidor de IA com quatro RTX 3090, 96 GB de VRAM e duas fontes de 1.500 watts",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/servidor-ia-quatro-rtx-3090-96-gb-vram-2/",
+      "data": "2026-11-29T15:57:30+00:00"
+    },
+    {
+      "titulo": "5 habilidades que você precisa ter para alavancar a carreira tech em 2027",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/mercado/5-habilidades-que-voce-precisa-ter-para-alavancar-a-carreira-tech-em-2027/",
+      "data": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "titulo": "Amazon derruba preço de monitor gamer Dell; promoção dá 27% de desconto",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/oferta-monitor-dell-27-full-hd-ips-240hz-cupom/",
+      "data": "2026-11-29T14:51:35+00:00"
+    },
+    {
+      "titulo": "Celular sem atualização fica inútil? Veja o que continua funcionando",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/celular-sem-atualizacao-fica-inutil-veja-o-que-continua-funcionando/",
+      "data": "2026-11-29T14:30:06+00:00"
+    },
+    {
+      "titulo": "Cyberpunk 2077 e Silent Hill 2 muito baratos, e mais! Veja as indicações de games",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/cyberpunk-2077-e-silent-hill-2-muito-baratos-e-mais-veja-as-indicacoes-de-games/",
+      "data": "2026-11-29T14:00:00+00:00"
+    },
+    {
+      "titulo": "5 apps pagos estão de graça na Play Store por tempo limitado; confira lista",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/5-apps-pagos-estao-de-graca-na-play-store-por-tempo-limitado-confira-lista/",
+      "data": "2026-11-29T12:00:00+00:00"
+    },
+    {
+      "titulo": "Epic Games libera novo jogo grátis no celular! Resgate agora no Android (29)",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/epic-games-libera-novo-jogo-gratis-no-celular-resgate-agora-no-android-29/",
+      "data": "2026-11-29T11:15:00+00:00"
+    },
     {
       "titulo": "GTA 6 tem easter egg de Jogos Mortais e Jigsaw que rende arma rara no jogo! Veja como conseguir",
       "fonte": "TecMundo",
       "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-tem-easter-egg-de-jogos-mortais-e-jigsaw-que-rende-arma-rara-no-jogo-veja-como-conseguir/",
       "data": "2026-11-28T23:15:00+00:00"
-    },
-    {
-      "titulo": "O futuro do áudio doméstico: experiência sonora ganha protagonismo no entretenimento",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/casa-conectada/o-futuro-do-audio-domestico-experiencia-sonora-ganha-protagonismo-no-entretenimento/",
-      "data": "2026-11-28T23:00:00+00:00"
-    },
-    {
-      "titulo": "Entrou com o carro na enchente? Veja o que é preciso verificar",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/entrou-com-o-carro-na-enchente-veja-o-que-e-preciso-verificar/",
-      "data": "2026-11-28T22:02:00+00:00"
-    },
-    {
-      "titulo": "10 piores filmes originais da Netflix de todos os tempos",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/piores-filmes-originais-netflix/",
-      "data": "2026-11-28T21:00:00+00:00"
-    },
-    {
-      "titulo": "Exoprimal será encerrado em 2027 e jogadores perderão acesso ao game para sempre",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/exoprimal-sera-encerrado-em-2027/",
-      "data": "2026-11-28T20:43:40+00:00"
     },
     {
       "titulo": "Como mudar o volume do rádio em GTA 6? Confira o tutorial",
@@ -38,106 +140,10 @@
       "data": "2026-11-28T20:15:00+00:00"
     },
     {
-      "titulo": "Renault dá \"um Polo Track\" de desconto para desovar SUV elétrico",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/renault-da-um-polo-track-de-desconto-para-desovar-suv-eletrico/",
-      "data": "2026-11-28T20:04:00+00:00"
-    },
-    {
-      "titulo": "Galaxy Z Fold6 5G despenca 42% na Amazon e bate menor preço da Black Friday 2026",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/galaxy-z-fold6-5g-despenca-42-na-amazon-e-bate-menor-preco-da-black-friday-2026/",
-      "data": "2026-11-28T20:02:47+00:00"
-    },
-    {
-      "titulo": "O que esperar da temporada 5 de Ted Lasso?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/ted-lasso-temporada-5-o-que-esperar/",
-      "data": "2026-11-28T19:30:03+00:00"
-    },
-    {
-      "titulo": "Ryzen 7 9700X tem corte de 32% e fica muito barato na Amazon",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/ryzen-7-9700x-tem-corte-de-32-e-fica-muito-barato-na-amazon/",
-      "data": "2026-11-28T19:16:59+00:00"
-    },
-    {
-      "titulo": "Notebook gamer vs PC de mesa: Qual é o melhor investimento em 2026?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/notebook-gamer-vs-pc-de-mesa-qual-melhor-investimento-2026/",
-      "data": "2026-11-28T19:00:00+00:00"
-    },
-    {
-      "titulo": "Nova regra da Play Store pode revelar endereços e preocupa desenvolvedores",
+      "titulo": "Nova regra da Play Store pode revelar endereços de desenvolvedores",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/nova-regra-da-play-store-pode-revelar-enderecos-e-preocupa-desenvolvedores/",
       "data": "2026-11-28T18:58:33+00:00"
-    },
-    {
-      "titulo": "GTA 6 permite viajar de ônibus e metrô; veja como funciona",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-permite-viajar-de-onibus-e-metro-veja-como-funciona/",
-      "data": "2026-11-28T18:15:00+00:00"
-    },
-    {
-      "titulo": "GrapheneOS acusa Google de pressionar fabricantes para impedir adoção de seu sistema operacional alternativo",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/grapheneos-acusa-google-pressionar-fabricantes-impedir-adocao-seu-sistema-operacional/",
-      "data": "2026-11-28T17:53:04+00:00"
-    },
-    {
-      "titulo": "Enxurrada de jogos de IA força cancelamento do evento Atari Homebrew Awards",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/atari-homebrew-awards-suspenso-ia/",
-      "data": "2026-11-28T17:52:26+00:00"
-    },
-    {
-      "titulo": "Sorveteiras e fones ultraleves: os lançamentos de produtos da semana",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/sorveteiras-e-fones-ultraleves-os-lancamentos-de-produtos-da-semana/",
-      "data": "2026-11-28T17:00:00+00:00"
-    },
-    {
-      "titulo": "Entusiasta consegue rodar GTA 5 em placa de vídeo de 2007 com apenas 64 MB de VRAM",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/gta-5-em-placa-de-video-de-2007/",
-      "data": "2026-11-28T16:42:39+00:00"
-    },
-    {
-      "titulo": "The Witcher 4 promete salto gráfico e tecnológico tão grande quanto o de GTA 5 para GTA 6, diz CD Projekt Red",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/the-witcher-4-promete-salto-tao-grande-quanto-de-gta-5-para-gta-6/",
-      "data": "2026-11-28T16:41:48+00:00"
-    },
-    {
-      "titulo": "Xbox Game Pass recebe novos jogos esta semana! Veja os lançamentos (28)",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/xbox-game-pass-recebe-novos-jogos-esta-semana-veja-os-lancamentos-28/",
-      "data": "2026-11-28T16:15:00+00:00"
-    },
-    {
-      "titulo": "Como montar um karaokê em casa: JBL PartyBox Encore Essential 2 com 37% OFF já vem com dois microfones",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/como-montar-um-karaoke-em-casa-jbl-partybox-encore-essential-2-com-37-off-ja-vem-com-dois-microfones/",
-      "data": "2026-11-28T15:30:25+00:00"
-    },
-    {
-      "titulo": "Apple remove aplicativo de conversa da App Store após IA ter conversas inadequadas com crianças",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/apple-retira-talkie-app-store-conversas-sexuais-criancas/",
-      "data": "2026-11-28T15:20:15+00:00"
-    },
-    {
-      "titulo": "Controle Xbox de Gears of War: E-Day recebe oferta especial de Black Friday",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/artigos/controle-xbox-gears-black-friday-amazo/",
-      "data": "2026-11-28T15:08:26+00:00"
-    },
-    {
-      "titulo": "Cupom Loccitane | 70% off - Novembro 2026",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/cupons/cupom-loccitane/",
-      "data": "2026-11-28T13:42:00+00:00"
     },
     {
       "titulo": "Smart TV TCL 65C7L aparece mais barata em até 12x sem juros na Black Friday",
@@ -174,12 +180,6 @@
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/linux-mint-27-esta-a-caminho-e-estas-sao-as-novidades/",
       "data": "2026-11-27T20:01:15+00:00"
-    },
-    {
-      "titulo": "Teclado gamer sem fio: 8 modelos para comprar em 2026",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/guias/teclado-gamer-sem-fio/",
-      "data": "2026-11-27T19:37:43+00:00"
     }
   ]
 }
