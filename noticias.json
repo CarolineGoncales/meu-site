@@ -1,6 +1,48 @@
 {
-  "atualizado_em": "2026-11-30T22:44:37.163143+00:00",
+  "atualizado_em": "2026-12-01T11:17:52.572954+00:00",
   "noticias": [
+    {
+      "titulo": "Lançamentos da Netflix em dezembro têm adeus de Emily em Paris e comédia com Cameron Diaz",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/lancamentos-da-netflix-em-dezembro-tem-adeus-de-emily-em-paris-e-comedia-com-cameron-diaz/",
+      "data": "2026-12-01T11:01:00+00:00"
+    },
+    {
+      "titulo": "Celular dobrável Motorola Razr Flex vaza em imagens reais",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/celular-dobravel-motorola-razr-flex-vaza-em-imagens-reais/",
+      "data": "2026-12-01T11:00:00+00:00"
+    },
+    {
+      "titulo": "Apple pode renovar interface das notificações no iOS 28",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/apple-pode-renovar-interface-das-notificacoes-no-ios-28/",
+      "data": "2026-12-01T10:46:54+00:00"
+    },
+    {
+      "titulo": "Primeiras fotos do Motorola Razr Flex mostram aposta para enfrentar Samsung e Apple",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/primeiras-fotos-do-motorola-razr-flex-mostram-aposta-para-enfrentar-samsung-e-apple/",
+      "data": "2026-12-01T10:30:47+00:00"
+    },
+    {
+      "titulo": "iPad Air pode decepcionar em 2027 com tela que já parece ultrapassada; entenda",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/tablet/ipad-air-pode-decepcionar-em-2027-com-tela-que-ja-parece-ultrapassada-entenda/",
+      "data": "2026-12-01T09:59:05+00:00"
+    },
+    {
+      "titulo": "Chevrolet Vintage: Monza 500 EF e Kadett GSi já têm data para ir a leilão",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/chevrolet-vintage-monza-500-ef-e-kadett-gsi-ja-tem-data-para-ir-a-leilao/",
+      "data": "2026-12-01T09:58:00+00:00"
+    },
+    {
+      "titulo": "Red Dead Redemption 2 bate recorde de jogadores na Steam após lançamento de GTA 6",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/red-dead-redemption-2-bate-recorde-de-jogadores-na-steam-apos-lancamento-de-gta-6/",
+      "data": "2026-11-30T23:15:00+00:00"
+    },
     {
       "titulo": "Android: 5 jogos grátis em alta para baixar na Play Store esta semana (30)",
       "fonte": "TecMundo",
@@ -92,34 +134,10 @@
       "data": "2026-11-30T21:03:00+00:00"
     },
     {
-      "titulo": "Thriller de espionagem duradouro da Apple TV confirma retorno em 2027",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/thriller-de-espionagem-duradouro-da-apple-tv-confirma-retorno-em-2027/",
-      "data": "2026-11-30T21:01:00+00:00"
-    },
-    {
       "titulo": "Como consultar o IMEI para saber se o celular foi roubado ou está bloqueado",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/responde/como-consultar-imei-celular-anatel-blacklists/",
       "data": "2026-11-30T20:57:35+00:00"
-    },
-    {
-      "titulo": "Apple lança 5 produtos vermelhos para apoiar combate ao HIV",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/apple-lanca-5-produtos-vermelhos-para-apoiar-combate-ao-hiv/",
-      "data": "2026-11-30T20:56:09+00:00"
-    },
-    {
-      "titulo": "Vivo libera chamadas de voz pelo 5G em três regiões; veja o que muda",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/telecom/vivo-libera-chamadas-de-voz-pelo-5g-em-tres-regioes-veja-o-que-muda/",
-      "data": "2026-11-30T20:36:07+00:00"
-    },
-    {
-      "titulo": "GTA 6 no Android? Teste com emulador de PC quase faz tablet derreter",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/gta-6-no-android-teste-com-emulador-de-pc-quase-faz-tablet-derreter/",
-      "data": "2026-11-30T20:30:00+00:00"
     },
     {
       "titulo": "Cyber Monday: Galaxy Watch 9 LTE cai para quase metade do preço no Magalu",
@@ -128,7 +146,7 @@
       "data": "2026-11-30T20:09:51+00:00"
     },
     {
-      "titulo": "Desenvolvedor do Linux remove código para “calar” IAs que apontam bugs",
+      "titulo": "Mantenedor do Linux remove código para “calar” IA que aponta bugs",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/desenvolvedor-do-linux-remove-codigo-para-calar-ias-que-apontam-bugs/",
       "data": "2026-11-30T19:41:29+00:00"
@@ -138,12 +156,6 @@
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/achados/cyber-monday-motorola-razr-fold-1-tb-segue-com-preco-recorde/",
       "data": "2026-11-30T19:23:50+00:00"
-    },
-    {
-      "titulo": "Desenvolvedores gastam mais com Gemini do que com Claude pela primeira vez",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/desenvolvedores-gastam-mais-com-gemini-do-que-com-claude-pela-primeira-vez/",
-      "data": "2026-11-30T18:54:40+00:00"
     },
     {
       "titulo": "RuneScape sofre ataque hacker e desenvolvedora pede que jogadores troquem suas senhas imediatamente",
@@ -156,18 +168,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/tecnologia/amazon-enfrenta-processos-nos-eua-por-taxas-abusivas-para-vendedores/",
       "data": "2026-11-30T17:35:04+00:00"
-    },
-    {
-      "titulo": "Cupom Philco | 50% off - Dezembro 2026",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/cupons/cupom-philco/",
-      "data": "2026-11-19T21:07:00+00:00"
-    },
-    {
-      "titulo": "Código Promocional Lufthansa |50% off - Dezembro 2026",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/cupons/codigo-promocional-lufthansa/",
-      "data": "2026-11-13T17:49:00+00:00"
     },
     {
       "titulo": "Cupom Sephora | Até 80% de desconto - Dezembro 2026",
