@@ -1,185 +1,185 @@
 {
-  "atualizado_em": "2026-12-02T09:11:00.794501+00:00",
+  "atualizado_em": "2026-12-03T11:48:43.357090+00:00",
   "noticias": [
     {
-      "titulo": "RTX 60: vazamento cita lista de chips das futuras placas de vídeo",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/rtx-60-vazamento-cita-lista-de-chips-das-futuras-placas-de-video/",
-      "data": "2026-12-02T09:00:00+00:00"
-    },
-    {
-      "titulo": "TZRat: novo malware para Android espiona tela, câmera e microfone de celulares",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/tzrat-novo-malware-para-android-espiona-tela-camera-e-microfone-de-celulares/",
-      "data": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "titulo": "Mais da metade dos donos de PS5 e Xbox jogou GTA 6 na semana de lançamento",
+      "titulo": "Mesmo sem disco na caixa, GTA 6 já é o jogo físico mais vendido de 2026",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/mais-da-metade-dos-donos-de-ps5-e-xbox-jogou-gta-6-na-semana-de-lancamento/",
-      "data": "2026-12-01T23:20:04+00:00"
+      "link": "https://canaltech.com.br/games/mesmo-sem-disco-na-caixa-gta-6-ja-e-o-jogo-fisico-mais-vendido-de-2026/",
+      "data": "2026-12-03T11:42:10+00:00"
     },
     {
-      "titulo": "Mercado Livre: conheça a história do gigante do e-commerce",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/big-techs/a-historia-do-mercado-livre-e-sua-expansao-pela-america-latina/",
-      "data": "2026-12-01T23:15:00+00:00"
-    },
-    {
-      "titulo": "Amazon lança Ergo, um novo modelo de IA aberto para tarefas complexas e automatizadas",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/amazon-lanca-ergo-um-novo-modelo-de-ia-aberto-para-tarefas-complexas-e-automatizadas/",
-      "data": "2026-12-01T23:00:00+00:00"
-    },
-    {
-      "titulo": "The Blood of Dawnwalker e mais jogos da Steam com até 95% OFF na Nuuvem; confira",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/the-blood-of-dawnwalker-e-mais-jogos-da-steam-com-ate-95-off-na-nuuvem-confira/",
-      "data": "2026-12-01T22:45:00+00:00"
-    },
-    {
-      "titulo": "Home office: 140 vagas para trabalho remoto [01/12]",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/home-office-140-vagas-para-trabalho-remoto-0112/",
-      "data": "2026-12-01T22:30:00+00:00"
-    },
-    {
-      "titulo": "Jogadores de GTA 6 criam fugas dignas de cinema que nem a Rockstar previu",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/jogadores-de-gta-6-criam-fugas-dignas-de-cinema-que-nem-a-rockstar-previu/",
-      "data": "2026-12-01T22:19:00+00:00"
-    },
-    {
-      "titulo": "Kyber Galaxy: Nvidia anuncia sistema de IA para satélites de Elon Musk",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/kyber-galaxy-nvidia-anuncia-sistema-de-ia-para-satelites-de-elon-musk/",
-      "data": "2026-12-01T22:00:00+00:00"
-    },
-    {
-      "titulo": "Xepa da Black: Lenovo Idea Tab Pro baixa R$ 1 mil em até 12x na Amazon",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/xepa-da-black-lenovo-idea-tab-pro-baixa-r-1-mil-em-ate-12x-na-amazon/",
-      "data": "2026-12-01T21:44:50+00:00"
-    },
-    {
-      "titulo": "Smart TV TCL QLED 55” tem o menor preço encontrado na Cyber Week",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/smart-tv-tcl-qled-55-tem-o-menor-preco-encontrado-na-cyber-week/",
-      "data": "2026-12-01T21:44:13+00:00"
-    },
-    {
-      "titulo": "Massacrado pela crítica, filme de ação com John Cena vira fenômeno na Apple TV",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/massacrado-pela-critica-filme-de-acao-com-john-cena-vira-fenomeno-na-apple-tv/",
-      "data": "2026-12-01T21:32:00+00:00"
-    },
-    {
-      "titulo": "YouTube muda de visual e adota botões de vidro no celular; veja como ficou",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/youtube-muda-de-visual-e-adota-botoes-de-vidro-no-celular-veja-como-ficou/",
-      "data": "2026-12-01T21:16:00+00:00"
-    },
-    {
-      "titulo": "Processadores Intel Nova Lake podem não ter placas-mãe no lançamento",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/processadores-intel-nova-lake-podem-nao-ter-placas-mae-no-lancamento/",
-      "data": "2026-12-01T21:13:00+00:00"
-    },
-    {
-      "titulo": "Banco do Brasil e Google barram 77 mil ligações falsas em uma semana",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/banco-do-brasil-e-google-barram-77-mil-ligacoes-falsas-em-uma-semana/",
-      "data": "2026-12-01T21:02:08+00:00"
-    },
-    {
-      "titulo": "Cyber Week: Galaxy Watch 9 despenca em promoção com super desconto de 61%",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/cyber-week-galaxy-watch-9-despenca-em-promocao-com-super-desconto-de-61/",
-      "data": "2026-12-01T20:37:52+00:00"
-    },
-    {
-      "titulo": "Motorola confirma 21 celulares que vão receber a nova IA Qira; o seu está na lista?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/motorola-confirma-21-celulares-que-vao-receber-a-nova-ia-qira-o-seu-esta-na-lista/",
-      "data": "2026-12-01T20:31:00+00:00"
-    },
-    {
-      "titulo": "Estapar sofre ataque cibernético e expõe cartões de crédito e identidade de clientes",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/estapar-sofre-ataque-cibernetico-e-expoe-cartoes-de-credito-e-identidade-de-clientes/",
-      "data": "2026-12-01T20:26:00+00:00"
-    },
-    {
-      "titulo": "Meta lança \"Tamagotchi de IA\" com 5G grátis e bateria de 24 horas",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/produtos/meta-lanca-tamagotchi-de-ia-com-5g-gratis-e-bateria-de-24-horas/",
-      "data": "2026-12-01T20:18:40+00:00"
-    },
-    {
-      "titulo": "Steam cancela festival indie após enxurrada de jogos com IA",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/steam-cancela-festival-indie-apos-enxurrada-de-jogos-com-ia/",
-      "data": "2026-12-01T20:17:00+00:00"
-    },
-    {
-      "titulo": "Mistborn tem trilogia com até 52% de desconto na Amazon; livros saem a partir de R$ 57",
+      "titulo": "AMD afirma que crise da memória RAM vai prejudicar mercado de PCs, mas favorecer servidores",
       "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/livros-mistborn-tem-trilogia-desconto-na-amazon/",
-      "data": "2026-12-01T19:59:36+00:00"
+      "link": "https://www.hardware.com.br/tecnologia/amd-crise-memoria-ram-prejudicar-pc/",
+      "data": "2026-12-03T11:37:50+00:00"
     },
     {
-      "titulo": "Novo app da Caixa revela dinheiro esquecido por clientes",
+      "titulo": "Multi-CDN: como distribuir vídeos por mais de uma rede",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/novo-app-da-caixa-revela-dinheiro-esquecido-por-clientes/",
-      "data": "2026-12-01T19:00:38+00:00"
+      "link": "https://tecnoblog.net/publieditoriais/multi-cdn-como-distribuir-videos-por-mais-de-uma-rede/",
+      "data": "2026-12-03T11:30:00+00:00"
     },
     {
-      "titulo": "Headset PlayStation PULSE Elite entra em oferta na Amazon com 20% de desconto",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/headset-playstation-pulse-elite-entra-em-oferta-na-amazon-com-20-de-desconto/",
-      "data": "2026-12-01T18:56:50+00:00"
+      "titulo": "Codiguin Free Fire dezembro de 2026: veja a lista de códigos para resgatar",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/codiguin-free-fire-dezembro-de-2026-veja-a-lista-de-codigos-para-resgatar/",
+      "data": "2026-12-03T11:15:00+00:00"
     },
     {
-      "titulo": "Anthropic encontra possível fraqueza em criptografia pós-quântica",
+      "titulo": "Xiaomi 18 pode chegar em dezembro com duas câmeras de 200 MP e bateria gigante",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/xiaomi-18-pode-chegar-em-dezembro-com-duas-cameras-de-200-mp-e-bateria-gigante/",
+      "data": "2026-12-03T10:43:42+00:00"
+    },
+    {
+      "titulo": "iPhone vai exigir selfie para atualizar sistema e fazer certas compras",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/anthropic-encontra-possivel-fraqueza-em-criptografia-pos-quantica/",
-      "data": "2026-12-01T18:49:50+00:00"
+      "link": "https://tecnoblog.net/noticias/iphone-vai-exigir-selfie-para-atualizar-sistema-e-fazer-certas-compras/",
+      "data": "2026-12-03T10:33:14+00:00"
     },
     {
-      "titulo": "iPhone 17 (512 GB) tem uma das melhores ofertas do ano na Cyber Week",
+      "titulo": "REDMI K100 promete alto desempenho e chip Snapdragon de nova geração",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/redmi-k100-promete-alto-desempenho-e-chip-snapdragon-de-nova-geracao/",
+      "data": "2026-12-03T10:08:09+00:00"
+    },
+    {
+      "titulo": "SUV mais vendido da Fiat zera em testes de segurança",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/suv-mais-vendido-da-fiat-zera-em-testes-de-seguranca/",
+      "data": "2026-12-03T10:04:00+00:00"
+    },
+    {
+      "titulo": "EUA descartam risco à criptografia pós-quântica",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/iphone-17-512-gb-tem-uma-das-melhores-ofertas-do-ano-na-cyber-week/",
-      "data": "2026-12-01T18:26:29+00:00"
+      "link": "https://tecnoblog.net/noticias/eua-descartam-risco-a-criptografia-pos-quantica-apos-descoberta-da-anthropic/",
+      "data": "2026-12-03T10:02:59+00:00"
     },
     {
-      "titulo": "China começa produção em massa de chips DDR5 de 32 GB em meio à disparada dos preços de memória",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/china-comeca-producao-em-massa-de-chips-ddr5-32-gb/",
-      "data": "2026-12-01T17:55:12+00:00"
+      "titulo": "Claro vai encerrar serviço de TV por assinatura via satélite no Brasil",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/big-techs/claro-vai-encerrar-servico-de-tv-por-assinatura-via-satelite-no-brasil/",
+      "data": "2026-12-03T10:00:00+00:00"
     },
     {
-      "titulo": "Galaxy S25 pode ter vendas suspensas nos EUA",
+      "titulo": "Google libera modo agêntico do Gemini gratuitamente para todos os usuários",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/google-libera-modo-agentico-do-gemini-gratuitamente-para-todos-os-usuarios/",
+      "data": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "titulo": "Tor, VPN e proxy: entenda as diferenças de segurança e privacidade",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/vpn-proxy-e-tor-diferencas-de-seguranca-e-privacidade/",
+      "data": "2026-12-02T23:15:00+00:00"
+    },
+    {
+      "titulo": "Hospital Albert Einstein investiga suposto vazamento de dados sensíveis de pacientes",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/hospital-albert-einstein-investiga-vazamento-de-dados-sensiveis-que-expos-pacientes/",
+      "data": "2026-12-02T23:00:00+00:00"
+    },
+    {
+      "titulo": "iPhones 18 e 18e podem chegar com RAM de 9 GB",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/galaxy-s25-pode-ter-vendas-suspensas-nos-eua/",
-      "data": "2026-12-01T17:29:48+00:00"
+      "link": "https://tecnoblog.net/noticias/iphones-18-e-18e-podem-chegar-com-ram-de-9-gb/",
+      "data": "2026-12-02T22:32:07+00:00"
     },
     {
-      "titulo": "GTA 6 sofreu downgrade gráfico após atualização? Digital Foundry coloca o jogo à prova",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/gta-6-downgrade-grafico-teste-df/",
-      "data": "2026-12-01T17:21:20+00:00"
+      "titulo": "FF7 Rebirth e mais games de PS5 e PS4 com até 90% OFF",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/ff7-rebirth-e-mais-games-de-ps5-e-ps4-com-ate-90-off/",
+      "data": "2026-12-02T22:30:00+00:00"
     },
     {
-      "titulo": "Headset JBL Quantum 100M2 cai de preço na Amazon e vira opção atrativa para gamers",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/artigos/headset-jbl-quantum-100m2-cai-de-preco/",
-      "data": "2026-12-01T16:52:32+00:00"
+      "titulo": "GitHub derruba 7.800 repositórios ligados a GTA 6",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/github-derruba-7-800-repositorios-ligados-a-gta-6/",
+      "data": "2026-12-02T22:28:53+00:00"
     },
     {
-      "titulo": "Jensen Huang afirma que não estava ciente que Alice Huang seria uma agente chinesa",
+      "titulo": "Google lança Favoritos na Busca: seus sites preferidos agora têm mais destaque",
       "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/jensen-huang-nega-contrabando-chips/",
-      "data": "2026-12-01T16:48:48+00:00"
+      "link": "https://www.hardware.com.br/tecnologia/google-favorites-como-ativar/",
+      "data": "2026-12-02T22:15:51+00:00"
+    },
+    {
+      "titulo": "Steam Next Fest de fevereiro é cancelado, mas próxima edição do evento deve voltar maior e melhor",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/steam-next-fest-de-fevereiro-e-cancelado-mas-proxima-edicao-do-evento-deve-voltar-maior-e-melhor/",
+      "data": "2026-12-02T22:15:00+00:00"
+    },
+    {
+      "titulo": "Asus lança primeiros PCs com Nvidia RTX Spark por até R$ 49 mil no Brasil",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/asus-lanca-primeiros-pcs-com-nvidia-rtx-spark-por-ate-r-49-mil-no-brasil/",
+      "data": "2026-12-02T22:00:00+00:00"
+    },
+    {
+      "titulo": "2,8 bilhões de objetos: sonda aposentada revela mapa mais complexo já feito da Via Láctea",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/ciencia-e-espaco/28-bilhoes-de-objetos-sonda-aposentada-revela-mapa-mais-complexo-ja-feito-da-via-lactea/",
+      "data": "2026-12-02T22:00:00+00:00"
+    },
+    {
+      "titulo": "Mouse sem fio recarregável: 6 modelos pra comprar em 2026",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-mouse-sem-fio-recarregavel/",
+      "data": "2026-12-02T21:58:59+00:00"
+    },
+    {
+      "titulo": "Melhor mouse silencioso em 2026: 6 modelos para trabalho e produtividade",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-mouse-silencioso/",
+      "data": "2026-12-02T21:53:44+00:00"
+    },
+    {
+      "titulo": "Melhor tag rastreadora: 7 modelos que valem a pena 2026",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-tag-rastreadora/",
+      "data": "2026-12-02T21:41:58+00:00"
+    },
+    {
+      "titulo": "ASUS anuncia ProArt P16 e mini PC GR1X no Brasil com chiplet Nvidia RTX Spark",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/notebook/asus-anuncia-proart-p16-e-mini-pc-gr1x-no-brasil-com-chiplet-nvidia-rtx-spark-veja-precos/",
+      "data": "2026-12-02T21:40:53+00:00"
+    },
+    {
+      "titulo": "GTA 6 derruba receita do Steam e faz loja ter 1ª queda em novembro na história",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/gta-6-derruba-receita-do-steam-e-faz-loja-ter-1-queda-em-novembro-na-historia/",
+      "data": "2026-12-02T21:06:00+00:00"
+    },
+    {
+      "titulo": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/",
+      "data": "2026-12-02T21:01:00+00:00"
+    },
+    {
+      "titulo": "PlayStation PULSE Explore entra em oferta na Amazon com 28% de desconto",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/playstation-pulse-explore-entra-em-oferta-na-amazon-com-28-de-desconto/",
+      "data": "2026-12-02T20:06:48+00:00"
+    },
+    {
+      "titulo": "Kit de blocos magnéticos infantis está com 36% de desconto na Amazon para o Natal",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/kit-de-blocos-magneticos-infantis-esta-com-36-de-desconto-na-amazon-para-o-natal/",
+      "data": "2026-12-02T20:00:19+00:00"
+    },
+    {
+      "titulo": "Spotify Retrospectiva 2026 já está disponível e traz recursos curiosos sobre seus hábitos musicais",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/spotify-wrapped-2026-novos-recursos-ia/",
+      "data": "2026-12-02T18:58:18+00:00"
+    },
+    {
+      "titulo": "Criador de GTA está desenvolvendo novo jogo AAA de mundo aberto com humor satírico",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/criador-de-gta-novo-jogo-aaa/",
+      "data": "2026-12-02T18:37:01+00:00"
     }
   ]
 }
