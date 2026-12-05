@@ -1,6 +1,12 @@
 {
-  "atualizado_em": "2026-12-04T23:22:21.368592+00:00",
+  "atualizado_em": "2026-12-05T04:32:25.694846+00:00",
   "noticias": [
+    {
+      "titulo": "Amazon Luna recebe novos jogos grátis de dezembro; confira lista",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/amazon-luna-recebe-novos-jogos-gratis-de-dezembro-confira-lista/",
+      "data": "2026-12-04T23:15:00+00:00"
+    },
     {
       "titulo": "Golpe usa Microsoft Store para instalar vírus de controle remoto",
       "fonte": "TecMundo",
@@ -114,12 +120,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/hardware-indica/console-portatil-retro-com-emuladores-menos-300-amazon/",
       "data": "2026-12-04T19:39:23+00:00"
-    },
-    {
-      "titulo": "As melhores ofertas de Natal para presentear",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/as-melhores-ofertas-de-natal-para-presentear/",
-      "data": "2026-12-04T19:36:00+00:00"
     },
     {
       "titulo": "PL prevê 3 anos de cadeia para quem fizer ligações indesejadas",
