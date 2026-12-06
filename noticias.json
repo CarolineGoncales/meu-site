@@ -1,6 +1,42 @@
 {
-  "atualizado_em": "2026-12-05T21:36:53.059444+00:00",
+  "atualizado_em": "2026-12-06T02:50:09.005661+00:00",
   "noticias": [
+    {
+      "titulo": "7 melhores filmes de suspense dos anos 1980 que são obras-primas",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/melhores-filmes-suspense-anos-1980-obras-primas/",
+      "data": "2026-12-05T23:00:04+00:00"
+    },
+    {
+      "titulo": "PS Plus vale a pena? Entenda antes de assinar o serviço",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/ps-plus-em-2026-planos-beneficios-e-qual-vale-a-pena/",
+      "data": "2026-12-05T22:15:00+00:00"
+    },
+    {
+      "titulo": "5 coisas que você precisa parar de fazer ao dirigir",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/5-coisas-que-voce-precisa-parar-de-fazer-ao-dirigir/",
+      "data": "2026-12-05T22:03:00+00:00"
+    },
+    {
+      "titulo": "Oracle, Microsoft, Apple e mais: confira vagas de emprego disponíveis em big techs no Brasil",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/big-techs/oracle-microsoft-apple-e-mais-confira-vagas-de-emprego-disponiveis-em-big-techs-no-brasil/",
+      "data": "2026-12-05T22:00:00+00:00"
+    },
+    {
+      "titulo": "DeepAxtiv: Implante cerebral desenvolvido na China reduz sintomas de depressão grave em todos os pacientes de teste inicial",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/implante-cerebral-chines-depressao-deepaxtiv/",
+      "data": "2026-12-05T21:54:21+00:00"
+    },
+    {
+      "titulo": "Este celular em formato de chaveiro roda Android, mas não permite acessar redes sociais",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/amoeba-one-celular-android-chaveiro/",
+      "data": "2026-12-05T21:39:48+00:00"
+    },
     {
       "titulo": "Intel lança Arc Pro B65 Super com 32 GB de VRAM, clock de 2,75 GHz e TBP de 260 W",
       "fonte": "Hardware.com.br",
@@ -80,40 +116,16 @@
       "data": "2026-12-05T17:30:05+00:00"
     },
     {
-      "titulo": "Seu prédio proíbe ar-condicionado? Veja opções sem mudar a fachada",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/eletro/seu-predio-proibe-ar-condicionado-veja-opcoes-sem-mudar-a-fachada/",
-      "data": "2026-12-05T17:00:00+00:00"
-    },
-    {
       "titulo": "Blizzard cria equipe dedicada a revitalizar Diablo, StarCraft, Warcraft e outros jogos clássicos",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/blizzard-equipe-revitalizar-classicos/",
       "data": "2026-12-05T16:54:38+00:00"
     },
     {
-      "titulo": "Advanced Shader Delivery da Microsoft já é compatível com cerca de 75 jogos de PC",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/advanced-shader-delivery-75-jogos-pc/",
-      "data": "2026-12-05T16:31:22+00:00"
-    },
-    {
-      "titulo": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/motorola-qira-ai-vs-moto-ai-o-que-muda-ia-celular/",
-      "data": "2026-12-05T16:30:06+00:00"
-    },
-    {
       "titulo": "Códigos de Roblox Blox Fruits: confira recompensas para resgatar em dezembro de 2026",
       "fonte": "TecMundo",
       "link": "https://www.estadao.com.br/tecmundo/voxel/codigos-de-roblox-blox-fruits-confira-recompensas-para-resgatar-em-dezembro-de-2026/",
       "data": "2026-12-05T16:15:00+00:00"
-    },
-    {
-      "titulo": "Você sabia que a Sony chegou a lançar uma televisão com um PlayStation 2 embutido?",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/sony-chegou-a-lancar-uma-televisao-com-um-playstation-2-embutido/",
-      "data": "2026-12-05T15:44:32+00:00"
     },
     {
       "titulo": "Setor de games da Warner deve ter demissões após fusão com Skydance",
@@ -126,18 +138,6 @@
       "fonte": "TecMundo",
       "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/reino-unido-alerta-para-perigo-real-da-ia-e-preve-riscos-ciberneticos-no-mundo/",
       "data": "2026-12-05T15:10:00+00:00"
-    },
-    {
-      "titulo": "15 eletroportáteis por menos de R$ 100 na Amazon",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/15-eletroportateis-por-menos-de-r-100-na-amazon/",
-      "data": "2026-12-05T14:05:00+00:00"
-    },
-    {
-      "titulo": "Dispatch e mais jogos para PC na Steam com até 93% OFF",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/dispatch-e-mais-jogos-para-pc-na-steam-com-ate-93-off/",
-      "data": "2026-12-05T14:00:00+00:00"
     },
     {
       "titulo": "Como usar o celular Android ou iPhone como webcam no PC",
