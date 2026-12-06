@@ -1,6 +1,12 @@
 {
-  "atualizado_em": "2026-12-06T02:50:09.005661+00:00",
+  "atualizado_em": "2026-12-06T11:01:38.467693+00:00",
   "noticias": [
+    {
+      "titulo": "O que é o Claude Design? Entenda o que a ferramenta pode fazer",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-claude-design/",
+      "data": "2026-12-06T10:30:00+00:00"
+    },
     {
       "titulo": "7 melhores filmes de suspense dos anos 1980 que são obras-primas",
       "fonte": "Canaltech",
@@ -108,12 +114,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/usuarios-do-steam-querem-filtro-para-esconder-jogos-feitos-com-ia-da-loja/",
       "data": "2026-12-05T17:49:03+00:00"
-    },
-    {
-      "titulo": "O que assistir antes de Vingadores: Doutor Destino?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/o-que-assistir-antes-de-vingadores-doutor-destino/",
-      "data": "2026-12-05T17:30:05+00:00"
     },
     {
       "titulo": "Blizzard cria equipe dedicada a revitalizar Diablo, StarCraft, Warcraft e outros jogos clássicos",
