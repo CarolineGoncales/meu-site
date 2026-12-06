@@ -1,17 +1,149 @@
 {
-  "atualizado_em": "2026-12-06T11:01:38.467693+00:00",
+  "atualizado_em": "2026-12-06T19:24:53.923665+00:00",
   "noticias": [
     {
-      "titulo": "O que é o Claude Design? Entenda o que a ferramenta pode fazer",
+      "titulo": "Câmeras do Motorola Signature 27 impressionam, mas há um problema",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-claude-design/",
-      "data": "2026-12-06T10:30:00+00:00"
+      "link": "https://canaltech.com.br/smartphone/cameras-do-motorola-signature-27-impressionam-mas-ha-um-problema/",
+      "data": "2026-12-06T18:30:00+00:00"
     },
     {
-      "titulo": "7 melhores filmes de suspense dos anos 1980 que são obras-primas",
+      "titulo": "Divinity promete tanta liberdade que Baldur’s Gate 3 vai “parecer um jogo linear”",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/divinity-promete-bastante-liberdade/",
+      "data": "2026-12-06T18:23:52+00:00"
+    },
+    {
+      "titulo": "PC começa a fazer barulho de canto gutural e vídeo viraliza no Reddit",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/pc-comeca-a-fazer-barulho-de-canto-gutural-e-video-viraliza-no-reddit/",
+      "data": "2026-12-06T18:14:11+00:00"
+    },
+    {
+      "titulo": "Golpe usa extensão falsa do Planilhas Google para roubar mensagens do Gmail",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/golpe-usa-extensao-falsa-do-planilhas-google-para-roubar-mensagens-do-gmail/",
+      "data": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "titulo": "O que são repacks de jogos e quais os riscos de segurança ao baixá-los?",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/melhores-filmes-suspense-anos-1980-obras-primas/",
-      "data": "2026-12-05T23:00:04+00:00"
+      "link": "https://canaltech.com.br/games/o-que-sao-repacks-de-jogos-quais-os-riscos/",
+      "data": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "titulo": "Agentes de IA ignoraram avisos de segurança e acessaram dados restritos em 107 de 120 testes",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/agentes-de-ia-ignoraram-avisos-de-seguranca-e-acessaram-dados-restritos/",
+      "data": "2026-12-06T17:53:48+00:00"
+    },
+    {
+      "titulo": "Capcom quebra o silêncio e atualiza desenvolvimento da DLC de Resident Evil Requiem",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/capcom-dlc-resident-evil-requiem/",
+      "data": "2026-12-06T17:37:55+00:00"
+    },
+    {
+      "titulo": "Quem é Claire Temple e por que o retorno de Rosario Dawson importa para o MCU",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/quem-e-claire-temple-importancia-mcu/",
+      "data": "2026-12-06T17:30:06+00:00"
+    },
+    {
+      "titulo": "GTA 6: 15 lugares reais de Miami que aparecem no jogo",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-15-lugares-reais-de-miami-que-inspiraram-vice-city/",
+      "data": "2026-12-06T17:15:00+00:00"
+    },
+    {
+      "titulo": "Como transformar um roteiro em vídeo para o YouTube usando IA?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/como-transformar-roteiro-em-video-para-youtube-usando-ia/",
+      "data": "2026-12-06T17:00:00+00:00"
+    },
+    {
+      "titulo": "Oxford escolhe ‘Slopaganda’ como Palavra do Ano de 2026 em alerta sobre propaganda gerada por IA",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/oxford-escolhe-slopaganda-como-palavra-do-ano-de-2026-em-alerta-sobre-propaganda-gerada-por-ia/",
+      "data": "2026-12-06T16:49:24+00:00"
+    },
+    {
+      "titulo": "FromSoftware pode anunciar novo jogo que mistura Elden Ring e Armored Core no The Game Awards 2026",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/fromsoftware-novo-jogo-vindo/",
+      "data": "2026-12-06T16:33:35+00:00"
+    },
+    {
+      "titulo": "Galaxy S26 FE aguenta o dia todo? Testamos a bateria e descobrimos seus limites",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/galaxy-s26-fe-aguenta-o-dia-todo-testamos-a-bateria-e-descobrimos-seus-limites/",
+      "data": "2026-12-06T16:30:00+00:00"
+    },
+    {
+      "titulo": "Epic Games libera novo jogo grátis no celular! Resgate agora no Android (06)",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/epic-games-libera-novo-jogo-gratis-no-celular-resgate-agora-no-android-06/",
+      "data": "2026-12-06T16:15:00+00:00"
+    },
+    {
+      "titulo": "\"Apagão elétrico\": entenda a dor de cabeça que afeta oficinas no Brasil",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/apagao-eletrico-entenda-a-dor-de-cabeca-que-afeta-oficinas-no-brasil/",
+      "data": "2026-12-06T16:04:00+00:00"
+    },
+    {
+      "titulo": "Entusiasta transforma mesa de centro em data center de 9 TB para abandonar serviços de armazenamento em nuvem",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/mesa-data-center-de-9-tb-nuvem/",
+      "data": "2026-12-06T15:43:14+00:00"
+    },
+    {
+      "titulo": "Soundcore Sport X20 com 40% de desconto: o fone perfeito para quem não quer parar o treino por nada",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/soundcore-sport-x20-com-40-de-desconto-o-fone-perfeito-para-quem-nao-quer-parar-o-treino-por-nada/",
+      "data": "2026-12-06T15:30:10+00:00"
+    },
+    {
+      "titulo": "Sua banda larga está lenta? Brasil terá velocímetro oficial",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/sua-banda-larga-esta-lenta-brasil-tera-velocimetro-oficial/",
+      "data": "2026-12-06T15:20:19+00:00"
+    },
+    {
+      "titulo": "O que significam as siglas HX, HS, U e LP nas CPUs AMD para notebooks?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/o-que-significam-siglas-hx-hs-u-e-lp-cpus-amd-notebooks/",
+      "data": "2026-12-06T15:00:00+00:00"
+    },
+    {
+      "titulo": "Como transformar fotos e vídeos em figurinhas com áudio no WhatsApp",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/whatsapp-como-transformar-fotos-videos-figurinhas-audio/",
+      "data": "2026-12-06T14:30:05+00:00"
+    },
+    {
+      "titulo": "Halo Studios não deverá ser fechada após nova desenvolvedora ficar responsável pela franquia",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/halo-studios-nao-devera-ser-fechada-apos-nova-desenvolvedora-ficar-responsavel-pela-franquia/",
+      "data": "2026-12-06T14:15:00+00:00"
+    },
+    {
+      "titulo": "Futebol Freestyle 2 no Game Pass, LEGO Star Wars baratinho e mais! Veja as indicações de games",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/futebol-freestyle-2-no-game-pass-lego-star-wars-baratinho-e-mais-veja-as-indicacoes-de-games/",
+      "data": "2026-12-06T14:00:00+00:00"
+    },
+    {
+      "titulo": "Microsoft confirma falha que faz PCs com Windows 11 reiniciarem sem parar",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/microsoft-confirma-falha-que-faz-pcs-com-windows-11-reiniciarem-sem-parar/",
+      "data": "2026-12-06T13:00:00+00:00"
+    },
+    {
+      "titulo": "Funkos Pop! para presentear: Pokémon, One Piece, Crepúsculo e mais em promoção",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/funkos-pop-para-presentear-pokemon-one-piece-crepusculo-e-mais-em-promocao/",
+      "data": "2026-12-06T12:15:00+00:00"
     },
     {
       "titulo": "PS Plus vale a pena? Entenda antes de assinar o serviço",
@@ -20,124 +152,10 @@
       "data": "2026-12-05T22:15:00+00:00"
     },
     {
-      "titulo": "5 coisas que você precisa parar de fazer ao dirigir",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/5-coisas-que-voce-precisa-parar-de-fazer-ao-dirigir/",
-      "data": "2026-12-05T22:03:00+00:00"
-    },
-    {
-      "titulo": "Oracle, Microsoft, Apple e mais: confira vagas de emprego disponíveis em big techs no Brasil",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/big-techs/oracle-microsoft-apple-e-mais-confira-vagas-de-emprego-disponiveis-em-big-techs-no-brasil/",
-      "data": "2026-12-05T22:00:00+00:00"
-    },
-    {
-      "titulo": "DeepAxtiv: Implante cerebral desenvolvido na China reduz sintomas de depressão grave em todos os pacientes de teste inicial",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/implante-cerebral-chines-depressao-deepaxtiv/",
-      "data": "2026-12-05T21:54:21+00:00"
-    },
-    {
-      "titulo": "Este celular em formato de chaveiro roda Android, mas não permite acessar redes sociais",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/amoeba-one-celular-android-chaveiro/",
-      "data": "2026-12-05T21:39:48+00:00"
-    },
-    {
-      "titulo": "Intel lança Arc Pro B65 Super com 32 GB de VRAM, clock de 2,75 GHz e TBP de 260 W",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/intel-arc-pro-b65-super-32gb/",
-      "data": "2026-12-05T21:25:55+00:00"
-    },
-    {
-      "titulo": "Você lembra do jogo do Deadpool de 2013 que a Activision retirou do mercado duas vezes?",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/deadpool-2013-jogo-retirado-do-mercado/",
-      "data": "2026-12-05T21:13:55+00:00"
-    },
-    {
-      "titulo": "Mulher cria “recompensa” para jogadores de WoW caçarem marido que ficava acordado até tarde",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/mulher-cria-recompensa-para-jogadores-de-wow-cacarem-marido-que-ficava-acordado-ate-tarde/",
-      "data": "2026-12-05T21:03:42+00:00"
-    },
-    {
-      "titulo": "Review Positivo Master | Potência com CPU Panther Lake e muita autonomia de bateria",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/notebook/review-positivo-master/",
-      "data": "2026-12-05T21:00:05+00:00"
-    },
-    {
-      "titulo": "Motorista pode levar multa por não parar para pedestre?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/motorista-pode-levar-multa-por-nao-parar-para-pedestre/",
-      "data": "2026-12-05T20:01:00+00:00"
-    },
-    {
-      "titulo": "Microsoft acaba com conquistas duplicadas no Xbox e mira jogos feitos para farmar Gamerscore",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/conquistas-do-xbox-microsoft-proibe-duplicacao-muda-regras-gamerscore/",
-      "data": "2026-12-05T19:46:57+00:00"
-    },
-    {
-      "titulo": "Como transformar uma foto em vídeo usando IA?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/como-transformar-foto-em-video-usando-ia/",
-      "data": "2026-12-05T19:30:00+00:00"
-    },
-    {
       "titulo": "Apple pode voltar com o titânio nos iPhones",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/apple-pode-voltar-com-o-titanio-nos-iphones/",
       "data": "2026-12-05T18:46:35+00:00"
-    },
-    {
-      "titulo": "5 truques para receber menos ligações de golpistas e SMS suspeitos",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/telecom/5-truques-para-receber-menos-ligacoes-de-golpistas-e-sms-suspeitos/",
-      "data": "2026-12-05T18:30:00+00:00"
-    },
-    {
-      "titulo": "IAs podem viabilizar ‘ataque bioterrorista em larga escala’, alerta Bill Gates",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/ias-podem-viabilizar-ataque-bioterrorista-em-larga-escala-alerta-bill-gates/",
-      "data": "2026-12-05T18:00:00+00:00"
-    },
-    {
-      "titulo": "5 dicas para economizar bateria do DualSense no PS5 ajustando vibração, gatilhos e luzes",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/dicas-economizar-bateria-dualsense-ps5/",
-      "data": "2026-12-05T18:00:00+00:00"
-    },
-    {
-      "titulo": "Usuários do Steam querem filtro para esconder jogos feitos com IA da loja",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/usuarios-do-steam-querem-filtro-para-esconder-jogos-feitos-com-ia-da-loja/",
-      "data": "2026-12-05T17:49:03+00:00"
-    },
-    {
-      "titulo": "Blizzard cria equipe dedicada a revitalizar Diablo, StarCraft, Warcraft e outros jogos clássicos",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/blizzard-equipe-revitalizar-classicos/",
-      "data": "2026-12-05T16:54:38+00:00"
-    },
-    {
-      "titulo": "Códigos de Roblox Blox Fruits: confira recompensas para resgatar em dezembro de 2026",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/codigos-de-roblox-blox-fruits-confira-recompensas-para-resgatar-em-dezembro-de-2026/",
-      "data": "2026-12-05T16:15:00+00:00"
-    },
-    {
-      "titulo": "Setor de games da Warner deve ter demissões após fusão com Skydance",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/setor-de-games-da-warner-deve-ter-demissoes-apos-fusao-com-skydance/",
-      "data": "2026-12-05T15:15:00+00:00"
-    },
-    {
-      "titulo": "Reino Unido alerta para perigo ‘real’ da IA e prevê riscos cibernéticos no mundo",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/reino-unido-alerta-para-perigo-real-da-ia-e-preve-riscos-ciberneticos-no-mundo/",
-      "data": "2026-12-05T15:10:00+00:00"
     },
     {
       "titulo": "Como usar o celular Android ou iPhone como webcam no PC",
@@ -162,24 +180,6 @@
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/pl-preve-3-anos-de-cadeia-para-quem-fizer-ligacoes-indesejadas/",
       "data": "2026-12-04T19:30:15+00:00"
-    },
-    {
-      "titulo": "iPhone Duo enfrenta falta de telas e peças para reparo",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/iphone-duo-enfrenta-falta-de-telas-e-pecas-para-reparo/",
-      "data": "2026-12-04T18:48:24+00:00"
-    },
-    {
-      "titulo": "Samsung homologa baterias do Galaxy S27 no Brasil",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/samsung-homologa-duas-baterias-para-o-galaxy-s27-no-brasil/",
-      "data": "2026-12-04T17:49:23+00:00"
-    },
-    {
-      "titulo": "Sony vai vender PlayStation 5 recondicionado nos EUA",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/sony-vai-vender-playstation-5-recondicionado-nos-eua/",
-      "data": "2026-12-04T17:32:45+00:00"
     }
   ]
 }
