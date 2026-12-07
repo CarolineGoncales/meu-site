@@ -1,6 +1,48 @@
 {
-  "atualizado_em": "2026-12-06T19:24:53.923665+00:00",
+  "atualizado_em": "2026-12-07T01:19:37.128962+00:00",
   "noticias": [
+    {
+      "titulo": "Path of Exile 2, Stage Tour e mais! Veja os lançamentos de games da semana",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/path-of-exile-2-stage-tour-e-mais-veja-os-lancamentos-de-games-da-semana/",
+      "data": "2026-12-06T22:30:00+00:00"
+    },
+    {
+      "titulo": "Quanto custaria um Puma GTB com a correção da inflação?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/quanto-custaria-um-puma-gtb-com-a-correcao-da-inflacao/",
+      "data": "2026-12-06T22:01:00+00:00"
+    },
+    {
+      "titulo": "Home office: 75 vagas para trabalho remoto internacional [06/12]",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/home-office-75-vagas-para-trabalho-remoto-internacional-0612/",
+      "data": "2026-12-06T22:00:00+00:00"
+    },
+    {
+      "titulo": "Play Store oferece apps pagos de graça por tempo limitado; baixe agora",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/play-store-oferece-apps-pagos-de-de-graca-por-tempo-limitado-baixe-agora/",
+      "data": "2026-12-06T21:00:00+00:00"
+    },
+    {
+      "titulo": "Review Cartão microSD XC SanDisk de 512 GB para Switch 2 | Excelente, mas necessário?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/review-cartao-microsd-xc-sandisk-para-switch-2/",
+      "data": "2026-12-06T21:00:00+00:00"
+    },
+    {
+      "titulo": "Quanto custa o km rodado no carro elétrico mais econômico do Brasil?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/quanto-custa-o-km-rodado-no-carro-eletrico-mais-economico-do-brasil/",
+      "data": "2026-12-06T20:02:00+00:00"
+    },
+    {
+      "titulo": "Como agendar mensagens no WhatsApp pelo Android, iPhone e PC",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/como-agendar-programar-envio-mensagens-whatsapp-android-iphone-pc/",
+      "data": "2026-12-06T19:30:00+00:00"
+    },
     {
       "titulo": "Câmeras do Motorola Signature 27 impressionam, mas há um problema",
       "fonte": "Canaltech",
@@ -74,22 +116,10 @@
       "data": "2026-12-06T16:33:35+00:00"
     },
     {
-      "titulo": "Galaxy S26 FE aguenta o dia todo? Testamos a bateria e descobrimos seus limites",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/galaxy-s26-fe-aguenta-o-dia-todo-testamos-a-bateria-e-descobrimos-seus-limites/",
-      "data": "2026-12-06T16:30:00+00:00"
-    },
-    {
       "titulo": "Epic Games libera novo jogo grátis no celular! Resgate agora no Android (06)",
       "fonte": "TecMundo",
       "link": "https://www.estadao.com.br/tecmundo/voxel/epic-games-libera-novo-jogo-gratis-no-celular-resgate-agora-no-android-06/",
       "data": "2026-12-06T16:15:00+00:00"
-    },
-    {
-      "titulo": "\"Apagão elétrico\": entenda a dor de cabeça que afeta oficinas no Brasil",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/apagao-eletrico-entenda-a-dor-de-cabeca-que-afeta-oficinas-no-brasil/",
-      "data": "2026-12-06T16:04:00+00:00"
     },
     {
       "titulo": "Entusiasta transforma mesa de centro em data center de 9 TB para abandonar serviços de armazenamento em nuvem",
@@ -110,18 +140,6 @@
       "data": "2026-12-06T15:20:19+00:00"
     },
     {
-      "titulo": "O que significam as siglas HX, HS, U e LP nas CPUs AMD para notebooks?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/o-que-significam-siglas-hx-hs-u-e-lp-cpus-amd-notebooks/",
-      "data": "2026-12-06T15:00:00+00:00"
-    },
-    {
-      "titulo": "Como transformar fotos e vídeos em figurinhas com áudio no WhatsApp",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/whatsapp-como-transformar-fotos-videos-figurinhas-audio/",
-      "data": "2026-12-06T14:30:05+00:00"
-    },
-    {
       "titulo": "Halo Studios não deverá ser fechada após nova desenvolvedora ficar responsável pela franquia",
       "fonte": "TecMundo",
       "link": "https://www.estadao.com.br/tecmundo/voxel/halo-studios-nao-devera-ser-fechada-apos-nova-desenvolvedora-ficar-responsavel-pela-franquia/",
@@ -132,24 +150,6 @@
       "fonte": "TecMundo",
       "link": "https://www.estadao.com.br/tecmundo/voxel/futebol-freestyle-2-no-game-pass-lego-star-wars-baratinho-e-mais-veja-as-indicacoes-de-games/",
       "data": "2026-12-06T14:00:00+00:00"
-    },
-    {
-      "titulo": "Microsoft confirma falha que faz PCs com Windows 11 reiniciarem sem parar",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/microsoft-confirma-falha-que-faz-pcs-com-windows-11-reiniciarem-sem-parar/",
-      "data": "2026-12-06T13:00:00+00:00"
-    },
-    {
-      "titulo": "Funkos Pop! para presentear: Pokémon, One Piece, Crepúsculo e mais em promoção",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/funkos-pop-para-presentear-pokemon-one-piece-crepusculo-e-mais-em-promocao/",
-      "data": "2026-12-06T12:15:00+00:00"
-    },
-    {
-      "titulo": "PS Plus vale a pena? Entenda antes de assinar o serviço",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/ps-plus-em-2026-planos-beneficios-e-qual-vale-a-pena/",
-      "data": "2026-12-05T22:15:00+00:00"
     },
     {
       "titulo": "Apple pode voltar com o titânio nos iPhones",
