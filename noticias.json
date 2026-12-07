@@ -1,6 +1,24 @@
 {
-  "atualizado_em": "2026-12-07T01:19:37.128962+00:00",
+  "atualizado_em": "2026-12-07T10:00:18.400286+00:00",
   "noticias": [
+    {
+      "titulo": "Motorola Signature 27 passa de 34 horas longe da tomada; veja teste",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/motorola-signature-27-passa-de-34-horas-longe-da-tomada-veja-teste/",
+      "data": "2026-12-07T09:30:04+00:00"
+    },
+    {
+      "titulo": "Criminosos usam falsas ferramentas automotivas no GitHub para aplicar golpes",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/criminosos-usam-falsas-ferramentas-automotivas-no-github-para-aplicar-golpes/",
+      "data": "2026-12-07T09:00:00+00:00"
+    },
+    {
+      "titulo": "OpenAI afirma que o governo dos EUA quer supervisionar a criptografia das empresas de IA",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/openai-afirma-que-o-governo-dos-eua-quer-supervisionar-a-criptografia-das-empresas-de-ia/",
+      "data": "2026-12-07T01:24:00+00:00"
+    },
     {
       "titulo": "Path of Exile 2, Stage Tour e mais! Veja os lançamentos de games da semana",
       "fonte": "TecMundo",
@@ -98,12 +116,6 @@
       "data": "2026-12-06T17:15:00+00:00"
     },
     {
-      "titulo": "Como transformar um roteiro em vídeo para o YouTube usando IA?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/como-transformar-roteiro-em-video-para-youtube-usando-ia/",
-      "data": "2026-12-06T17:00:00+00:00"
-    },
-    {
       "titulo": "Oxford escolhe ‘Slopaganda’ como Palavra do Ano de 2026 em alerta sobre propaganda gerada por IA",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/tecnologia/oxford-escolhe-slopaganda-como-palavra-do-ano-de-2026-em-alerta-sobre-propaganda-gerada-por-ia/",
@@ -138,18 +150,6 @@
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/sua-banda-larga-esta-lenta-brasil-tera-velocimetro-oficial/",
       "data": "2026-12-06T15:20:19+00:00"
-    },
-    {
-      "titulo": "Halo Studios não deverá ser fechada após nova desenvolvedora ficar responsável pela franquia",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/halo-studios-nao-devera-ser-fechada-apos-nova-desenvolvedora-ficar-responsavel-pela-franquia/",
-      "data": "2026-12-06T14:15:00+00:00"
-    },
-    {
-      "titulo": "Futebol Freestyle 2 no Game Pass, LEGO Star Wars baratinho e mais! Veja as indicações de games",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/futebol-freestyle-2-no-game-pass-lego-star-wars-baratinho-e-mais-veja-as-indicacoes-de-games/",
-      "data": "2026-12-06T14:00:00+00:00"
     },
     {
       "titulo": "Apple pode voltar com o titânio nos iPhones",
