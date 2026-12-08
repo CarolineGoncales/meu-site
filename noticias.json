@@ -1,6 +1,12 @@
 {
-  "atualizado_em": "2026-12-07T23:53:58.980285+00:00",
+  "atualizado_em": "2026-12-08T08:48:52.917422+00:00",
   "noticias": [
+    {
+      "titulo": "Fotógrafo responsável pelo papel de parede do Windows XP morre aos 84 anos",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/stem/fotografo-responsavel-pelo-papel-de-parede-do-windows-xp-morre-aos-84-anos/",
+      "data": "2026-12-08T01:30:00+00:00"
+    },
     {
       "titulo": "CEO da Epic Games volta a defender IA e afirma que empresa ‘está comprometida’ com a tecnologia",
       "fonte": "TecMundo",
@@ -62,12 +68,6 @@
       "data": "2026-12-07T20:35:37+00:00"
     },
     {
-      "titulo": "Android: 5 jogos grátis em alta para baixar na Play Store esta semana (07)",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/android-5-jogos-gratis-em-alta-para-baixar-na-play-store-esta-semana-07/",
-      "data": "2026-12-07T20:15:00+00:00"
-    },
-    {
       "titulo": "Por que algumas placas de vídeo possuem um pequeno botão físico?",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/tecnologia/por-que-algumas-placas-de-video-possuem-um-pequeno-botao-fisico/",
@@ -90,12 +90,6 @@
       "fonte": "Canaltech",
       "link": "https://canaltech.com.br/apps/google-fotos-libera-retrospectiva-de-2026-com-selfies-e-viagens-favoritas/",
       "data": "2026-12-07T20:00:04+00:00"
-    },
-    {
-      "titulo": "Galaxy A58 vaza com visual sem muitas novidades e corpo mais espesso",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/galaxy-a58-vaza-com-visual-sem-muitas-novidades-e-corpo-mais-espesso/",
-      "data": "2026-12-07T20:00:00+00:00"
     },
     {
       "titulo": "Brasil cria novas regras para acabar com bagunça de fios nos postes",
@@ -180,6 +174,12 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/artigos/8bitdo-ultimate-3-mode-ofertas-12-12x/",
       "data": "2026-12-07T16:58:54+00:00"
+    },
+    {
+      "titulo": "Quando o azar custa caro: gamer derruba RTX 5090 banhada a ouro antes do primeiro uso",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/derruba-rtx-5090-banhada-ouro/",
+      "data": "2026-12-07T16:37:39+00:00"
     }
   ]
 }
