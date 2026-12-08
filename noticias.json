@@ -1,185 +1,185 @@
 {
-  "atualizado_em": "2026-12-08T08:48:52.917422+00:00",
+  "atualizado_em": "2026-12-08T20:58:42.559242+00:00",
   "noticias": [
     {
-      "titulo": "Fotógrafo responsável pelo papel de parede do Windows XP morre aos 84 anos",
+      "titulo": "Black November coloca à prova a capacidade de resistir aos ataques cibernéticos",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/seguranca/black-november-coloca-a-prova-a-capacidade-de-resistir-aos-ataques-ciberneticos/",
+      "data": "2026-12-08T20:45:05+00:00"
+    },
+    {
+      "titulo": "Presidente da Microsoft diz que IA está ‘saindo dos trilhos’ e pede regulação",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/stem/fotografo-responsavel-pelo-papel-de-parede-do-windows-xp-morre-aos-84-anos/",
-      "data": "2026-12-08T01:30:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/big-techs/presidente-da-microsoft-diz-que-ia-esta-saindo-dos-trilhos-e-pede-regulacao/",
+      "data": "2026-12-08T20:30:00+00:00"
     },
     {
-      "titulo": "CEO da Epic Games volta a defender IA e afirma que empresa ‘está comprometida’ com a tecnologia",
+      "titulo": "BYD Song Pro fica com preços no chão em dezembro; veja condições",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/byd-song-pro-fica-com-precos-no-chao-em-dezembro-veja-condicoes/",
+      "data": "2026-12-08T20:03:00+00:00"
+    },
+    {
+      "titulo": "GTA 6 agora roda em smart TVs da Samsung sem console",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/gta-6-agora-roda-em-smart-tvs-da-samsung-sem-console/",
+      "data": "2026-12-08T20:02:27+00:00"
+    },
+    {
+      "titulo": "Motorola signature 27: conheça os diferenciais do smartphone mais avançado da Motorola",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/publieditoriais/motorola-signature-27-conheca-os-diferenciais-do-smartphone-mais-avancado-da-motorola/",
+      "data": "2026-12-08T20:00:13+00:00"
+    },
+    {
+      "titulo": "WhatsApp ganha ferramenta de IA para identificar possíveis golpes em conversas",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/ceo-da-epic-games-volta-a-defender-ia-e-afirma-que-empresa-esta-comprometida-com-a-tecnologia/",
-      "data": "2026-12-07T23:15:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/whatsapp-ganha-ferramenta-de-ia-para-identificar-possiveis-golpes-em-conversas/",
+      "data": "2026-12-08T20:00:00+00:00"
     },
     {
-      "titulo": "EUA divulga relatório apontando que ‘exploração’ da Lua pode render mais de US$ 300 bi até 2050",
+      "titulo": "Presidente da Motorola comemora Signature 27 e mira duopólio de Apple e Samsung",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/presidente-da-motorola-comemora-signature-27-e-mira-duopolio-de-apple-e-samsung/",
+      "data": "2026-12-08T19:43:39+00:00"
+    },
+    {
+      "titulo": "Na era da IA, profissionais de TI estão mais estressados e com mais trabalho",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/na-era-da-ia-profissionais-de-ti-estao-mais-estressados-e-com-mais-trabalho/",
+      "data": "2026-12-08T19:37:36+00:00"
+    },
+    {
+      "titulo": "GTA VI já pode ser jogado em smart TVs Samsung sem precisar de um console",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/gta-vi-samsung-smart-tv/",
+      "data": "2026-12-08T19:35:00+00:00"
+    },
+    {
+      "titulo": "Micron abandona chips NAND de celulares para focar em data centers",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/micron-abandona-chips-nand-de-celulares-para-focar-em-data-centers/",
+      "data": "2026-12-08T19:19:21+00:00"
+    },
+    {
+      "titulo": "GTA 6 tem podcast que menciona Michael, Trevor e Franklin, protagonistas de GTA 5; confira",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/stem/eua-divulga-relatorio-apontando-que-exploracao-da-lua-pode-render-mais-de-us-300-bi-ate-2050/",
-      "data": "2026-12-07T23:00:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-tem-podcast-que-menciona-michael-trevor-e-franklin-protagonistas-de-gta-5-confira/",
+      "data": "2026-12-08T19:15:00+00:00"
     },
     {
-      "titulo": "Moto G86 (512 GB) com POLED de 120 Hz despenca 45% antes do Natal",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/moto-g86-512-gb-com-poled-de-120-hz-despenca-45-antes-do-natal/",
-      "data": "2026-12-07T22:07:19+00:00"
-    },
-    {
-      "titulo": "Especificações dos Intel Core 2000 \"Raptor Lake Next\" desktop e mobile vazam",
+      "titulo": "WhatsApp pode estar acabando com armazenamento do seu telefone; veja como impedir",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/especificacoes-dos-intel-core-2000-raptor-lake-next-desktop-e-mobile-vazam/",
-      "data": "2026-12-07T22:05:03+00:00"
+      "link": "https://canaltech.com.br/apps/whatsapp-pode-estar-acabando-com-armazenamento-do-seu-telefone-veja-como-impedir/",
+      "data": "2026-12-08T19:03:00+00:00"
     },
     {
-      "titulo": "YouTube vai identificar músicas que imitam vozes com IA e bloquear monetização",
+      "titulo": "Diretor de Vingadores desmente teoria maluca sobre Doutor Destino",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/diretor-de-vingadores-desmente-teoria-maluca-sobre-doutor-destino/",
+      "data": "2026-12-08T19:01:00+00:00"
+    },
+    {
+      "titulo": "Apple Watch é alvo de investigação nos EUA por ‘escutar o usuário o tempo todo'",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/youtube-vai-identificar-musicas-que-imitam-vozes-com-ia-e-bloquear-monetizacao/",
-      "data": "2026-12-07T22:00:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/big-techs/apple-watch-e-alvo-de-investigacao-nos-eua-por-escutar-o-usuario-o-tempo-todo/",
+      "data": "2026-12-08T19:00:00+00:00"
     },
     {
-      "titulo": "Governo propõe taxação de Big Techs em novo pacote fiscal; entenda",
+      "titulo": "Amazon 12.12: JBL Tune Flex 2 aparece com 44% de desconto em promoção e se destaca pelo custo-benefício",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/amazon-12-12-jbl-tune-flex-2-aparece-com-44-de-desconto-em-promocao-e-se-destaca-pelo-custo-beneficio/",
+      "data": "2026-12-08T18:55:40+00:00"
+    },
+    {
+      "titulo": "Google lança Nano Banana 3, que permite editar cada objeto de uma imagem",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/google-lanca-nano-banana-3-que-agora-permite-editar-objetos-separadamente/",
+      "data": "2026-12-08T18:31:18+00:00"
+    },
+    {
+      "titulo": "30 presentes tech para Natal que não parecem lembrancinhas",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/produtos/30-presentes-tech-para-natal-que-nao-parecem-lembrancinhas/",
+      "data": "2026-12-08T18:27:16+00:00"
+    },
+    {
+      "titulo": "Controle gamer com tecnologia anti-drift cai de preço nas Ofertas 12.12 da Amazon",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/artigos/controle-gamer-anti-drift-cai-de-preco/",
+      "data": "2026-12-08T18:07:48+00:00"
+    },
+    {
+      "titulo": "5 ótimas opções de motos menos badaladas que Honda e Yamaha",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/5-otimas-opcoes-de-motos-menos-badaladas-que-honda-e-yamaha/",
+      "data": "2026-12-08T18:05:00+00:00"
+    },
+    {
+      "titulo": "Google dobra preços de API do Gemini 4 Carbon e Argon; confira os valores",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/big-techs/governo-propoe-taxacao-de-big-techs-em-novo-pacote-fiscal-entenda/",
-      "data": "2026-12-07T21:18:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/google-dobra-precos-de-api-do-gemini-4-carbon-e-argon-confira-os-valores/",
+      "data": "2026-12-08T18:00:00+00:00"
     },
     {
-      "titulo": "Missões silenciosas de GTA 6 foram as mais difíceis de criar, segundo Rockstar",
+      "titulo": "Canva lança IA para criar posts e apresentações editáveis de graça",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/internet-e-redes-sociais/canva-lanca-ia-para-criar-posts-e-apresentacoes-editaveis-de-graca/",
+      "data": "2026-12-08T18:00:00+00:00"
+    },
+    {
+      "titulo": "Anatel suspeita de rede comum por trás de TV boxes piratas",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/anatel-suspeita-de-rede-comum-por-tras-de-tv-boxes-piratas/",
+      "data": "2026-12-08T17:55:45+00:00"
+    },
+    {
+      "titulo": "Receber entregas via iFood sem acessar o app? Conheça o Envios iFood",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/receber-entregas-via-ifood-sem-acessar-o-app-conheca-o-envios-ifood/",
+      "data": "2026-12-08T17:54:13+00:00"
+    },
+    {
+      "titulo": "Lembrancinha de Natal em promoção",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/missoes-silenciosas-de-gta-6-foram-as-mais-dificeis-de-criar-segundo-rockstar/",
-      "data": "2026-12-07T21:15:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/lembrancinha-de-natal-em-promocao/",
+      "data": "2026-12-08T17:53:00+00:00"
     },
     {
-      "titulo": "Google Fotos lança retrospectiva com as imagens mais marcantes de 2026; confira",
+      "titulo": "Frank Miller morre aos 69 anos: confira 8 HQs para conhecer seu legado",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/frank-miller-8-hqs-essenciais-para-conhecer-a-obra-do-lendario-quadrinista/",
+      "data": "2026-12-08T17:25:30+00:00"
+    },
+    {
+      "titulo": "Modder cria PS2 portátil com hardware original após três anos de desenvolvimento e mais de mil horas de uso",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/ps2-portatil-com-hardware-original/",
+      "data": "2026-12-08T17:03:50+00:00"
+    },
+    {
+      "titulo": "Google anuncia Nano Banana 3 com maior controle sobre a criação de imagens",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/google-fotos-lanca-retrospectiva-com-as-imagens-mais-marcantes-de-2026-confira/",
-      "data": "2026-12-07T21:00:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/google-anuncia-nano-banana-3-com-maior-controle-sobre-a-criacao-de-imagens/",
+      "data": "2026-12-08T17:01:00+00:00"
     },
     {
-      "titulo": "Sony lança novo modelo de PlayStation Portal com armazenamento interno",
+      "titulo": "Google lança Nano Banana 3 com edição de imagens mais precisa e novos recursos",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/sony-lanca-novo-modelo-de-playstation-portal-com-armazenamento-interno/",
-      "data": "2026-12-07T20:48:00+00:00"
+      "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-nano-banana-3-com-edicao-de-imagens-mais-precisa-e-novos-recursos/",
+      "data": "2026-12-08T17:00:05+00:00"
     },
     {
-      "titulo": "Motorola Edge 70 Fusion Plus (512 GB) volta ao preço da Black no Magalu",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/motorola-edge-70-fusion-plus-512-gb-volta-ao-preco-da-black-no-magalu/",
-      "data": "2026-12-07T20:35:37+00:00"
-    },
-    {
-      "titulo": "Por que algumas placas de vídeo possuem um pequeno botão físico?",
+      "titulo": "Meta leva Muse ao Apple CarPlay e amplia disputa com ChatGPT e Gemini",
       "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/por-que-algumas-placas-de-video-possuem-um-pequeno-botao-fisico/",
-      "data": "2026-12-07T20:11:07+00:00"
+      "link": "https://www.hardware.com.br/tecnologia/meta-leva-muse-apple-carplay/",
+      "data": "2026-12-08T16:40:01+00:00"
     },
     {
-      "titulo": "Corsair interrompe venda de water coolers por risco de vazamento de líquido",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/corsair-interrompe-venda-de-water-coolers-por-risco-de-vazamento-de-liquido/",
-      "data": "2026-12-07T20:04:00+00:00"
-    },
-    {
-      "titulo": "BYD derruba preço e SUV elétrico sai mais barato que Yaris Cross",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/byd-derruba-preco-e-suv-eletrico-sai-mais-barato-que-yaris-cross/",
-      "data": "2026-12-07T20:02:00+00:00"
-    },
-    {
-      "titulo": "Google Fotos libera retrospectiva de 2026 com selfies e viagens favoritas",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/google-fotos-libera-retrospectiva-de-2026-com-selfies-e-viagens-favoritas/",
-      "data": "2026-12-07T20:00:04+00:00"
-    },
-    {
-      "titulo": "Brasil cria novas regras para acabar com bagunça de fios nos postes",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/telecom/brasil-cria-novas-regras-para-acabar-com-bagunca-de-fios-nos-postes/",
-      "data": "2026-12-07T19:55:23+00:00"
-    },
-    {
-      "titulo": "iPhone 16 Plus recebe um dos melhores descontos registrados em até 12x sem juros",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/iphone-16-plus-recebe-um-dos-melhores-descontos-registrados-em-ate-12x-sem-juros/",
-      "data": "2026-12-07T19:39:41+00:00"
-    },
-    {
-      "titulo": "Mercado Pago libera dólar digital sem IOF para usar no cartão",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/mercado-pago-libera-dolar-digital-sem-iof-para-usar-no-cartao/",
-      "data": "2026-12-07T19:38:23+00:00"
-    },
-    {
-      "titulo": "Próximo Mortal Kombat não será um reboot, mas resposta de Ed Boon deixa futuro em aberto",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/proximo-mortal-kombat-nao-sera-um-reboot-mas-resposta-de-ed-boon-deixa-futuro-em-aberto/",
-      "data": "2026-12-07T19:16:00+00:00"
-    },
-    {
-      "titulo": "Procurando um presente de Natal? JBL Tune 730BT está pela metade do preço na Amazon",
+      "titulo": "Valve desativa matchmaking online de Portal 2 após alertas sobre ataques de malware",
       "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/jbl-tune-730bt-esta-pela-metade-do-preco-na-amazon/",
-      "data": "2026-12-07T19:08:50+00:00"
-    },
-    {
-      "titulo": "Driver open source promete liberar o potencial das GPUs Nvidia no Windows",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/driver-open-source-promete-liberar-o-potencial-das-gpus-nvidia-no-windows/",
-      "data": "2026-12-07T19:08:18+00:00"
-    },
-    {
-      "titulo": "Comprou iPhone parcelado? Apple poderá restringir apps se você atrasar pagamento",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/apple-estreia-financiamento-que-pode-restringir-apps-do-iphone-se-a-parcela-atrasar/",
-      "data": "2026-12-07T19:04:00+00:00"
-    },
-    {
-      "titulo": "7 coisas que o Meta Muse pode fazer por você e talvez você ainda não saiba",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/7-coisas-que-o-meta-muse-pode-fazer/",
-      "data": "2026-12-07T19:00:25+00:00"
-    },
-    {
-      "titulo": "Esta fonte para computador quer dificultar o trabalho da IA",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/universidade-australiana-lanca-fonte-para-dificultar-raspagem-de-textos-por-ia/",
-      "data": "2026-12-07T18:51:28+00:00"
-    },
-    {
-      "titulo": "O que é Dolby Atmos? Entenda como aproveitar a tecnologia de imersão em áudio",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/responde/o-que-e-o-dolby-atmos-como-ouvir-alem-do-cinema/",
-      "data": "2026-12-07T18:49:32+00:00"
-    },
-    {
-      "titulo": "Natal 12.12: LEGOs de Ayrton Senna tem descontos de até 53% na Amazon",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/legos-de-ayrton-senna-tem-descontos-de-ate-53-na-amazon/",
-      "data": "2026-12-07T18:44:27+00:00"
-    },
-    {
-      "titulo": "A crise continua: Samsung aumenta preços de memórias DRAM em mais 20%",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/samsung-aumenta-precos-de-memorias-dram-em-mais-20/",
-      "data": "2026-12-07T18:10:47+00:00"
-    },
-    {
-      "titulo": "New York Times compra o Letterboxd por R$ 1,9 bilhão",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/new-york-times-compra-o-letterboxd-por-r-19-bilhao/",
-      "data": "2026-12-07T18:10:24+00:00"
-    },
-    {
-      "titulo": "Controle 8BitDo Ultimate 3-Mode com tecnologia anti-drift fica mais barato nas Ofertas 12.12 da Amazon",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/artigos/8bitdo-ultimate-3-mode-ofertas-12-12x/",
-      "data": "2026-12-07T16:58:54+00:00"
-    },
-    {
-      "titulo": "Quando o azar custa caro: gamer derruba RTX 5090 banhada a ouro antes do primeiro uso",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/derruba-rtx-5090-banhada-ouro/",
-      "data": "2026-12-07T16:37:39+00:00"
+      "link": "https://www.hardware.com.br/games/valve-desativa-matchmaking-online-de-portal-2-apos-alertas-sobre-ataques-malware/",
+      "data": "2026-12-08T16:36:21+00:00"
     }
   ]
 }
