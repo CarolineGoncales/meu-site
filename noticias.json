@@ -1,23 +1,131 @@
 {
-  "atualizado_em": "2026-12-08T20:58:42.559242+00:00",
+  "atualizado_em": "2026-12-09T05:17:37.754024+00:00",
   "noticias": [
     {
-      "titulo": "Black November coloca à prova a capacidade de resistir aos ataques cibernéticos",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/seguranca/black-november-coloca-a-prova-a-capacidade-de-resistir-aos-ataques-ciberneticos/",
-      "data": "2026-12-08T20:45:05+00:00"
+      "titulo": "TVs brasileiras ganham novo app do Instagram",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/tvs-brasileiras-ganham-novo-app-do-instagram/",
+      "data": "2026-12-09T02:54:40+00:00"
     },
     {
-      "titulo": "Presidente da Microsoft diz que IA está ‘saindo dos trilhos’ e pede regulação",
+      "titulo": "Nova atualização de GTA 6 corrige travamentos de progresso e falhas no autosave",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/nova-atualizacao-de-gta-6-corrige-travamentos-de-progresso-e-falhas-no-autosave/",
+      "data": "2026-12-09T00:21:00+00:00"
+    },
+    {
+      "titulo": "Melhor monitor 4K: 10 modelos para comprar em 2026",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-monitor-4k/",
+      "data": "2026-12-08T23:33:06+00:00"
+    },
+    {
+      "titulo": "Melhor mouse ergonômico em 2026: 10 modelos para produtividade prolongada",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-mouse-ergonomico/",
+      "data": "2026-12-08T23:14:44+00:00"
+    },
+    {
+      "titulo": "WhatsApp testa ferramenta com IA para apagar prints e liberar espaço no celular",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/whatsapp-testa-ferramenta-com-ia-para-apagar-prints-e-liberar-espaco-no-celular/",
+      "data": "2026-12-08T23:01:00+00:00"
+    },
+    {
+      "titulo": "Apple estuda utilizar fungos para criar capas de iPhone que simulam couro animal",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/big-techs/presidente-da-microsoft-diz-que-ia-esta-saindo-dos-trilhos-e-pede-regulacao/",
-      "data": "2026-12-08T20:30:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/apple-estuda-utilizar-fungos-para-criar-capas-de-iphone-que-simulam-couro-animal/",
+      "data": "2026-12-08T23:00:00+00:00"
     },
     {
-      "titulo": "BYD Song Pro fica com preços no chão em dezembro; veja condições",
+      "titulo": "Brasil e Emirados Árabes Unidos assinam memorando de cooperação em cibersegurança",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/brasil-e-emirados-arabes-unidos-assinam-memorando-de-cooperacao-em-ciberseguranca/",
+      "data": "2026-12-08T22:44:00+00:00"
+    },
+    {
+      "titulo": "Pirataria pode fazer Rockstar antecipar lançamento de GTA 6 para PC",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/byd-song-pro-fica-com-precos-no-chao-em-dezembro-veja-condicoes/",
-      "data": "2026-12-08T20:03:00+00:00"
+      "link": "https://canaltech.com.br/games/pirataria-pode-fazer-rockstar-antecipar-lancamento-de-gta-6-para-pc/",
+      "data": "2026-12-08T22:42:00+00:00"
+    },
+    {
+      "titulo": "Palworld e mais jogos da Steam com até 95% OFF na Nuuvem",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/palworld-e-mais-jogos-da-steam-com-ate-95-off-na-nuuvem/",
+      "data": "2026-12-08T22:30:00+00:00"
+    },
+    {
+      "titulo": "Projeto prevê taxa de 5% sobre receitas de big techs no Brasil",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/projeto-preve-taxa-de-5-sobre-receitas-de-big-techs-no-brasil/",
+      "data": "2026-12-08T22:24:44+00:00"
+    },
+    {
+      "titulo": "Presente de Natal: TV TCL C7L de 65” tem 25% OFF no Magalu",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/presente-de-natal-tv-tcl-c7l-de-65-tem-25-off-no-magalu/",
+      "data": "2026-12-08T22:15:55+00:00"
+    },
+    {
+      "titulo": "Uber lança retrospectiva 2026 com suas viagens e características no app",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/uber-lanca-retrospectiva-2026-com-suas-viagens-e-caracteristicas-no-app/",
+      "data": "2026-12-08T22:00:00+00:00"
+    },
+    {
+      "titulo": "Instagram vai alertar pais se adolescentes interagirem com contas suspeitas de sextorsão",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/instagram-vai-alertar-pais-se-adolescentes-interagirem-com-contas-suspeitas-de-sextorsao/",
+      "data": "2026-12-08T22:00:00+00:00"
+    },
+    {
+      "titulo": "Vingadores: Doutor Destino ganha cena completa do reencontro entre Steve Rogers e Thor",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/vingadores-doutor-destino-ganha-cena-completa-do-reencontro-entre-steve-rogers-e-thor/",
+      "data": "2026-12-08T21:47:00+00:00"
+    },
+    {
+      "titulo": "The Game Awards 2026 abre votação final do prêmio popular; veja os 5 finalistas e como votar",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/the-game-awards-2026-abre-votacao-final-do-premio-popular-veja-os-5-finalistas-e-como-votar/",
+      "data": "2026-12-08T21:18:00+00:00"
+    },
+    {
+      "titulo": "Jogo do Homem de Ferro pode ter usado IA generativa, revela descrição apagada da Steam",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/jogo-do-homem-de-ferro-pode-ter-usado-ia-generativa-revela-descricao-apagada-da-steam/",
+      "data": "2026-12-08T21:15:00+00:00"
+    },
+    {
+      "titulo": "Como jogar GTA 6 sem console: XBOX libera streaming em Smart TVs Samsung",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/como-jogar-gta-6-sem-console-xbox-libera-streaming-em-smart-tvs-samsung/",
+      "data": "2026-12-08T21:13:04+00:00"
+    },
+    {
+      "titulo": "Microsoft admite que Windows 11 exige mais RAM do que deveria",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/microsoft-admite-que-windows-11-exige-mais-ram-do-que-deveria/",
+      "data": "2026-12-08T21:12:05+00:00"
+    },
+    {
+      "titulo": "Gigantes de IA se unem para padronizar contexto e habilidades de agentes",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/gigantes-de-ia-se-unem-para-padronizar-contexto-e-habilidades-de-agentes/",
+      "data": "2026-12-08T21:01:00+00:00"
+    },
+    {
+      "titulo": "EUA acusam empresa de ajudar a contrabandear chips da Nvidia para a China",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/big-techs/eua-acusam-empresa-de-ajudar-a-contrabandear-chips-da-nvidia-para-a-china/",
+      "data": "2026-12-08T21:00:00+00:00"
+    },
+    {
+      "titulo": "Cupom Remessa Online | 30% off - Dezembro 2026",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/cupons/cupom-remessa-online/",
+      "data": "2026-12-08T20:55:00+00:00"
     },
     {
       "titulo": "GTA 6 agora roda em smart TVs da Samsung sem console",
@@ -32,58 +140,10 @@
       "data": "2026-12-08T20:00:13+00:00"
     },
     {
-      "titulo": "WhatsApp ganha ferramenta de IA para identificar possíveis golpes em conversas",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/whatsapp-ganha-ferramenta-de-ia-para-identificar-possiveis-golpes-em-conversas/",
-      "data": "2026-12-08T20:00:00+00:00"
-    },
-    {
-      "titulo": "Presidente da Motorola comemora Signature 27 e mira duopólio de Apple e Samsung",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/presidente-da-motorola-comemora-signature-27-e-mira-duopolio-de-apple-e-samsung/",
-      "data": "2026-12-08T19:43:39+00:00"
-    },
-    {
-      "titulo": "Na era da IA, profissionais de TI estão mais estressados e com mais trabalho",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/na-era-da-ia-profissionais-de-ti-estao-mais-estressados-e-com-mais-trabalho/",
-      "data": "2026-12-08T19:37:36+00:00"
-    },
-    {
       "titulo": "GTA VI já pode ser jogado em smart TVs Samsung sem precisar de um console",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/noticias/gta-vi-samsung-smart-tv/",
       "data": "2026-12-08T19:35:00+00:00"
-    },
-    {
-      "titulo": "Micron abandona chips NAND de celulares para focar em data centers",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/micron-abandona-chips-nand-de-celulares-para-focar-em-data-centers/",
-      "data": "2026-12-08T19:19:21+00:00"
-    },
-    {
-      "titulo": "GTA 6 tem podcast que menciona Michael, Trevor e Franklin, protagonistas de GTA 5; confira",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-tem-podcast-que-menciona-michael-trevor-e-franklin-protagonistas-de-gta-5-confira/",
-      "data": "2026-12-08T19:15:00+00:00"
-    },
-    {
-      "titulo": "WhatsApp pode estar acabando com armazenamento do seu telefone; veja como impedir",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/whatsapp-pode-estar-acabando-com-armazenamento-do-seu-telefone-veja-como-impedir/",
-      "data": "2026-12-08T19:03:00+00:00"
-    },
-    {
-      "titulo": "Diretor de Vingadores desmente teoria maluca sobre Doutor Destino",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/diretor-de-vingadores-desmente-teoria-maluca-sobre-doutor-destino/",
-      "data": "2026-12-08T19:01:00+00:00"
-    },
-    {
-      "titulo": "Apple Watch é alvo de investigação nos EUA por ‘escutar o usuário o tempo todo'",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/big-techs/apple-watch-e-alvo-de-investigacao-nos-eua-por-escutar-o-usuario-o-tempo-todo/",
-      "data": "2026-12-08T19:00:00+00:00"
     },
     {
       "titulo": "Amazon 12.12: JBL Tune Flex 2 aparece com 44% de desconto em promoção e se destaca pelo custo-benefício",
@@ -92,58 +152,10 @@
       "data": "2026-12-08T18:55:40+00:00"
     },
     {
-      "titulo": "Google lança Nano Banana 3, que permite editar cada objeto de uma imagem",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/google-lanca-nano-banana-3-que-agora-permite-editar-objetos-separadamente/",
-      "data": "2026-12-08T18:31:18+00:00"
-    },
-    {
-      "titulo": "30 presentes tech para Natal que não parecem lembrancinhas",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/produtos/30-presentes-tech-para-natal-que-nao-parecem-lembrancinhas/",
-      "data": "2026-12-08T18:27:16+00:00"
-    },
-    {
       "titulo": "Controle gamer com tecnologia anti-drift cai de preço nas Ofertas 12.12 da Amazon",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/artigos/controle-gamer-anti-drift-cai-de-preco/",
       "data": "2026-12-08T18:07:48+00:00"
-    },
-    {
-      "titulo": "5 ótimas opções de motos menos badaladas que Honda e Yamaha",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/5-otimas-opcoes-de-motos-menos-badaladas-que-honda-e-yamaha/",
-      "data": "2026-12-08T18:05:00+00:00"
-    },
-    {
-      "titulo": "Google dobra preços de API do Gemini 4 Carbon e Argon; confira os valores",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/google-dobra-precos-de-api-do-gemini-4-carbon-e-argon-confira-os-valores/",
-      "data": "2026-12-08T18:00:00+00:00"
-    },
-    {
-      "titulo": "Canva lança IA para criar posts e apresentações editáveis de graça",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/internet-e-redes-sociais/canva-lanca-ia-para-criar-posts-e-apresentacoes-editaveis-de-graca/",
-      "data": "2026-12-08T18:00:00+00:00"
-    },
-    {
-      "titulo": "Anatel suspeita de rede comum por trás de TV boxes piratas",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/anatel-suspeita-de-rede-comum-por-tras-de-tv-boxes-piratas/",
-      "data": "2026-12-08T17:55:45+00:00"
-    },
-    {
-      "titulo": "Receber entregas via iFood sem acessar o app? Conheça o Envios iFood",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/receber-entregas-via-ifood-sem-acessar-o-app-conheca-o-envios-ifood/",
-      "data": "2026-12-08T17:54:13+00:00"
-    },
-    {
-      "titulo": "Lembrancinha de Natal em promoção",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/lembrancinha-de-natal-em-promocao/",
-      "data": "2026-12-08T17:53:00+00:00"
     },
     {
       "titulo": "Frank Miller morre aos 69 anos: confira 8 HQs para conhecer seu legado",
@@ -156,18 +168,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/tecnologia/ps2-portatil-com-hardware-original/",
       "data": "2026-12-08T17:03:50+00:00"
-    },
-    {
-      "titulo": "Google anuncia Nano Banana 3 com maior controle sobre a criação de imagens",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/google-anuncia-nano-banana-3-com-maior-controle-sobre-a-criacao-de-imagens/",
-      "data": "2026-12-08T17:01:00+00:00"
-    },
-    {
-      "titulo": "Google lança Nano Banana 3 com edição de imagens mais precisa e novos recursos",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-nano-banana-3-com-edicao-de-imagens-mais-precisa-e-novos-recursos/",
-      "data": "2026-12-08T17:00:05+00:00"
     },
     {
       "titulo": "Meta leva Muse ao Apple CarPlay e amplia disputa com ChatGPT e Gemini",
