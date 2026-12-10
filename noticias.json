@@ -1,17 +1,131 @@
 {
-  "atualizado_em": "2026-12-09T19:10:43.519449+00:00",
+  "atualizado_em": "2026-12-10T08:25:19.463662+00:00",
   "noticias": [
+    {
+      "titulo": "Poluição de data centers já é monitorada do espaço, diz MIT",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/stem/poluicao-de-data-centers-ja-e-monitorada-do-espaco-diz-mit/",
+      "data": "2026-12-10T01:00:00+00:00"
+    },
+    {
+      "titulo": "Samsung zoa problemas do iPhone Duo e mostra tela quebrando em novo comercial",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/samsung-zoa-problemas-do-iphone-duo-e-mostra-tela-quebrando-em-novo-comercial/",
+      "data": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "titulo": "IA consegue assistir a vídeos? Entenda como modelos analisam imagens",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/ia-em-videos-como-funciona-usos-limites-e-futuro/",
+      "data": "2026-12-09T23:30:00+00:00"
+    },
+    {
+      "titulo": "Quando GTA 6 será lançado no PC? Movimentação na Steam sugere anúncio no The Game Awards 2026",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/quando-gta-6-sera-lancado-no-pc-movimentacao-na-steam-sugere-anuncio-no-the-game-awards-2026/",
+      "data": "2026-12-09T23:15:00+00:00"
+    },
+    {
+      "titulo": "WhatsApp prepara criptografia pós-quântica para reforçar segurança das mensagens",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/whatsapp-prepara-criptografia-pos-quantica-para-reforcar-seguranca-das-mensagens/",
+      "data": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "titulo": "Star Wars: Galactic Racer e mais jogos de Xbox com até 95% OFF; confira",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/star-wars-galactic-racer-e-mais-jogos-de-xbox-com-ate-95-off-confira/",
+      "data": "2026-12-09T22:30:00+00:00"
+    },
+    {
+      "titulo": "GTA 6, Resident Evil Veronica, Witcher 4 e mais: os jogos que podem aparecer no The Game Awards 2026",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-resident-evil-veronica-witcher-4-e-mais-os-jogos-que-podem-aparecer-no-the-game-awards-2026/",
+      "data": "2026-12-09T22:00:00+00:00"
+    },
+    {
+      "titulo": "Rockstar não tem pressa para GTA 6 Online e pode lançar modo no fim de 2027",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/rockstar-nao-tem-pressa-para-gta-6-online-e-pode-lancar-modo-no-fim-de-2027/",
+      "data": "2026-12-09T21:20:01+00:00"
+    },
+    {
+      "titulo": "Play Store libera 5 jogos grátis por tempo limitado! Resgate agora (09)",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/play-store-libera-5-jogos-gratis-por-tempo-limitado-resgate-agora-09/",
+      "data": "2026-12-09T21:15:00+00:00"
+    },
+    {
+      "titulo": "Intel revela falha no Hyper-Threading de CPUs Core de 12ª a 14ª geração; entenda",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/intel-revela-falha-no-hyper-threading-de-cpus-core-de-12-a-14-geracao-entenda/",
+      "data": "2026-12-09T21:06:00+00:00"
+    },
+    {
+      "titulo": "ChatGPT testa anúncios com chatbots de marcas no Brasil",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/",
+      "data": "2026-12-09T21:01:00+00:00"
+    },
+    {
+      "titulo": "TV 4K TCL QLED 65″ ganha 39% de desconto antes das festas de fim de ano",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/tv-4k-tcl-qled-65-ganha-39-de-desconto-antes-das-festas-de-fim-de-ano/",
+      "data": "2026-12-09T20:27:33+00:00"
+    },
+    {
+      "titulo": "Microsoft alerta que IAs estão começando a pensar em uma linguagem que humanos não conseguem entender",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/microsoft-alerta-que-ias-estao-comecando-a-pensar-em-uma-linguagem-que-humanos-nao-conseguem-entender/",
+      "data": "2026-12-09T20:06:08+00:00"
+    },
+    {
+      "titulo": "Fiat \"derrete\" preços da Titano em dezembro; veja condições",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/fiat-derrete-precos-da-titano-em-dezembro-veja-condicoes/",
+      "data": "2026-12-09T20:03:00+00:00"
+    },
+    {
+      "titulo": "Nova série de Fallout ganha 1º trailer e data de estreia no Prime Video",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/nova-serie-de-fallout-ganha-1-trailer-e-data-de-estreia-no-prime-video/",
+      "data": "2026-12-09T20:02:00+00:00"
+    },
+    {
+      "titulo": "Fim de uma era no YouTube: plataforma de clipes Vevo vai fechar em 2027",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/fim-de-uma-era-no-youtube-plataforma-de-clipes-vevo-vai-fechar-em-2027/",
+      "data": "2026-12-09T20:02:00+00:00"
+    },
+    {
+      "titulo": "Nintendo Switch 2 com EA FC 27 tem oferta em até 12x sem juros para o Natal",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/nintendo-switch-2-com-ea-fc-27-tem-oferta-em-ate-12x-sem-juros-para-o-natal/",
+      "data": "2026-12-09T19:47:45+00:00"
+    },
+    {
+      "titulo": "Vivo vende iPhone 15 por R$ 3.249 em promoção de Natal; veja quem pode comprar",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/vivo-vende-iphone-15-por-r-3249-em-promocao-de-natal-veja-quem-pode-comprar/",
+      "data": "2026-12-09T19:34:48+00:00"
+    },
+    {
+      "titulo": "Google entra na onda de agentes fofinhos e lança Gemini Minis",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/google-entra-na-onda-de-agentes-fofinhos-e-lanca-gemini-minis/",
+      "data": "2026-12-09T19:14:05+00:00"
+    },
+    {
+      "titulo": "Liquida de Natal: iPhone Air (512 GB) cai 51% no menor preço registrado",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/liquida-de-natal-iphone-air-512-gb-cai-51-no-menor-preco-registrado/",
+      "data": "2026-12-09T19:07:22+00:00"
+    },
     {
       "titulo": "Windows 11 fica mais \"inteligente\" e decide sozinho entre hibernar e suspensão; veja motivo",
       "fonte": "Canaltech",
       "link": "https://canaltech.com.br/software/windows-11-fica-mais-inteligente-e-decide-sozinho-entre-hibernar-e-suspensao-veja-motivo/",
       "data": "2026-12-09T19:04:00+00:00"
-    },
-    {
-      "titulo": "Xiaomi lança cobertor que aquece cada lado da cama em temperatura diferente",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/produtos/xiaomi-lanca-cobertor-que-aquece-cada-lado-da-cama-em-temperatura-diferente/",
-      "data": "2026-12-09T19:03:18+00:00"
     },
     {
       "titulo": "Amazon 12.12: Power Bank I2GO de 10.000mAh com carregamento rápido está pela metade do preço",
@@ -26,12 +140,6 @@
       "data": "2026-12-09T18:45:58+00:00"
     },
     {
-      "titulo": "Samsung provoca Apple ao mostrar tela do iPhone Duo rachando em comerciais do Fold 8",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/samsung-provoca-apple-ao-mostrar-tela-do-iphone-duo-rachando-em-comerciais-do-fold-8/",
-      "data": "2026-12-09T18:34:22+00:00"
-    },
-    {
       "titulo": "Microsoft desiste de migração forçada para o Novo Outlook em 2027",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/microsoft-desiste-de-migracao-forcada-para-o-novo-outlook-em-2027/",
@@ -44,7 +152,7 @@
       "data": "2026-12-09T18:10:27+00:00"
     },
     {
-      "titulo": "Samsung tira sarro de tela rachada do iPhone Duo em novo comercial",
+      "titulo": "Samsung tira sarro do iPhone Duo em novo comercial",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/samsung-tira-sarro-de-tela-rachada-do-iphone-duo-em-novo-comercial/",
       "data": "2026-12-09T18:08:48+00:00"
@@ -56,58 +164,10 @@
       "data": "2026-12-09T18:05:24+00:00"
     },
     {
-      "titulo": "Quem passa mal no carro pode ter novo aliado contra o enjoo; saiba mais",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/quem-passa-mal-no-carro-pode-ter-novo-aliado-contra-o-enjoo-saiba-mais/",
-      "data": "2026-12-09T18:04:00+00:00"
-    },
-    {
-      "titulo": "Godzilla x Kong: Supernova ganha 1º trailer e provoca estreia de SpaceGodzilla",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/godzilla-x-kong-supernova-ganha-1-trailer-e-provoca-estreia-de-spacegodzilla/",
-      "data": "2026-12-09T18:02:00+00:00"
-    },
-    {
-      "titulo": "Copa do Mundo, 67 e trend dos anos 80: Google revela principais buscas no Brasil",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/internet-e-redes-sociais/copa-do-mundo-67-e-trend-dos-anos-80-google-revela-principais-buscas-no-brasil/",
-      "data": "2026-12-09T18:01:00+00:00"
-    },
-    {
-      "titulo": "Namorada cria app no estilo GTA 6 para enviar ‘missões’ da vida real ao namorado; veja como usar",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/namorada-cria-app-no-estilo-gta-6-para-enviar-missoes-da-vida-real-ao-namorado-veja-como-usar/",
-      "data": "2026-12-09T18:00:00+00:00"
-    },
-    {
-      "titulo": "Reino Unido anuncia plano para reforçar a segurança contra ataques cibernéticos",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/reino-unido-anuncia-plano-para-reforcar-a-seguranca-contra-ataques-ciberneticos/",
-      "data": "2026-12-09T17:30:00+00:00"
-    },
-    {
-      "titulo": "Nem só de GTA 6 viveu 2026: veja os jogos que dominaram as buscas no Google",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/nem-so-de-gta-6-viveu-2026-veja-os-jogos-que-dominaram-as-buscas-no-google/",
-      "data": "2026-12-09T17:14:00+00:00"
-    },
-    {
       "titulo": "Preço de chips de memória cai pela primeira vez em quase dois anos",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/preco-de-chips-de-memoria-cai-pela-primeira-vez-em-quase-dois-anos/",
       "data": "2026-12-09T17:01:10+00:00"
-    },
-    {
-      "titulo": "YouTube libera detector de deepfake facial no app para qualquer usuário",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/software/youtube-libera-detector-de-deepfake-facial-no-app-para-qualquer-usuario/",
-      "data": "2026-12-09T17:01:00+00:00"
-    },
-    {
-      "titulo": "Patente da Apple reforça chances de um iPhone feito todo de vidro",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/patente-da-apple-reforca-chances-de-um-iphone-feito-todo-de-vidro/",
-      "data": "2026-12-09T17:00:00+00:00"
     },
     {
       "titulo": "Jogador compra PS5 Pro da própria Sony e descobre que aparelho está banido",
@@ -120,66 +180,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/tecnologia/14-thermal-pads-em-ssd-m-2/",
       "data": "2026-12-09T16:26:17+00:00"
-    },
-    {
-      "titulo": "Agente Gemini chega ao Google Workspace: o que o novo assistente de IA pode fazer?",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/gemini-agent-chega-ao-google-workspace-o-que-novo-assisntente-ia-pode-fazer/",
-      "data": "2026-12-09T16:17:00+00:00"
-    },
-    {
-      "titulo": "Quebra-cabeça do Grogu com 500 peças por R$ 13 no cupom: o mimo de Star Wars mais fofo para montar e para dar de presente neste Natal",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/quebra-cabeca-do-grogu-com-500-pecas-por-r-13-no-cupom-o-mimo-de-star-wars-mais-fofo-para-montar-e-para-dar-de-presente-neste-natal/",
-      "data": "2026-12-09T16:00:21+00:00"
-    },
-    {
-      "titulo": "ChatGPT Dots ganham endereço de e-mail próprio para receber tarefas",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/chatgpt-dots-ganham-endereco-de-e-mail-proprio-para-receber-tarefas/",
-      "data": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "titulo": "Gov.br registra 300 milhões de documentos assinados só em 2026",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/gov-br-registra-300-milhoes-de-documentos-assinados-so-em-2026/",
-      "data": "2026-12-09T15:51:22+00:00"
-    },
-    {
-      "titulo": "Anthropic proíbe Claude de pesquisar formas de quebrar criptografia após encontrar falhas graves",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/anthropic-bloqueia-claude-criptografia/",
-      "data": "2026-12-09T15:41:30+00:00"
-    },
-    {
-      "titulo": "Google revela os usos de IA mais buscados no Brasil em 2026",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/google-revela-os-usos-de-ia-mais-buscados-no-brasil-em-2026/",
-      "data": "2026-12-09T15:30:38+00:00"
-    },
-    {
-      "titulo": "Raio x localiza 535 data centers espalhados pelo país",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/brasil-tem-535-data-centers-instalados-por-128-municipios/",
-      "data": "2026-12-09T15:30:00+00:00"
-    },
-    {
-      "titulo": "Promoção: Nintendo Switch tem menor preço em meses e parcela em 12x",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/promocao-nintendo-switch-tem-menor-preco-em-meses-e-parcela-em-12x/",
-      "data": "2026-12-09T15:27:59+00:00"
-    },
-    {
-      "titulo": "Google libera retrospectiva 2026; confira os prompts de IA mais buscados no Brasil",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/google-libera-retrospectiva-2026-confira-os-prompts-de-ia-mais-buscados-no-brasil/",
-      "data": "2026-12-09T15:00:00+00:00"
-    },
-    {
-      "titulo": "Spotify faz demissão em massa de 400 funcionários em reestruturação",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/big-techs/spotify-faz-demissao-em-massa-de-400-funcionarios-em-reestruturacao/",
-      "data": "2026-12-09T14:58:00+00:00"
     }
   ]
 }
