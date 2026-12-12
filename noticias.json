@@ -1,6 +1,162 @@
 {
-  "atualizado_em": "2026-12-11T17:15:15.818692+00:00",
+  "atualizado_em": "2026-12-12T08:53:00.779194+00:00",
   "noticias": [
+    {
+      "titulo": "Home office: 145 vagas para trabalho remoto [11/12]",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/home-office-145-vagas-para-trabalho-remoto-1112/",
+      "data": "2026-12-12T00:00:00+00:00"
+    },
+    {
+      "titulo": "Leapmotor B10 ganha versão elétrica topo de linha com recarga em 18 min",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/leapmotor-b10-ganha-versao-eletrica-topo-de-linha-com-recarga-em-18-min/",
+      "data": "2026-12-11T23:31:00+00:00"
+    },
+    {
+      "titulo": "Muse, Dots e companhia: o que são os tamagotchis de IA?",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/tamagotchi-de-ia-como-funciona-exemplos-riscos-e-seguranca/",
+      "data": "2026-12-11T23:15:00+00:00"
+    },
+    {
+      "titulo": "Engenheiro pede demissão do Google por medo do ritmo de evolução da IA",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/engenheiro-pede-demissao-do-google-por-medo-do-ritmo-de-evolucao-da-ia/",
+      "data": "2026-12-11T23:00:00+00:00"
+    },
+    {
+      "titulo": "Dispatch e mais jogos para Switch com até 90% OFF na eShop",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/dispatch-e-mais-jogos-para-switch-com-ate-90-off-na-eshop/",
+      "data": "2026-12-11T22:30:00+00:00"
+    },
+    {
+      "titulo": "Skull & Bones, EA Sports FC 27 e mais jogos grátis deste fim de semana",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/skull-bones-ea-sports-fc-27-e-mais-jogos-gratis-deste-fim-de-semana/",
+      "data": "2026-12-11T22:05:08+00:00"
+    },
+    {
+      "titulo": "5 usados bons e baratos para comprar a partir de R$ 40 mil",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/5-usados-bons-e-baratos-para-comprar-a-partir-de-r-40-mil/",
+      "data": "2026-12-11T22:02:00+00:00"
+    },
+    {
+      "titulo": "Meta Muse ultrapassa barreiras CAPTCHA sem ajuda humana",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/meta-muse-ultrapassa-barreiras-captcha-sem-ajuda-humana/",
+      "data": "2026-12-11T22:00:00+00:00"
+    },
+    {
+      "titulo": "CAIXA sofre ataque cibernético com desvio financeiro e aciona Polícia Federal",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/caixa-sofre-ataque-cibernetico-com-desvio-financeiro-e-aciona-policia-federal/",
+      "data": "2026-12-11T21:48:00+00:00"
+    },
+    {
+      "titulo": "Lançamento: Huawei FreeBuds SE 5 MAX tem desconto especial para o 12.12",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/lancamento-huawei-freebuds-se-5-max-tem-desconto-especial-para-o-12-12/",
+      "data": "2026-12-11T21:30:56+00:00"
+    },
+    {
+      "titulo": "OpenAI lança GPT-6.3 Astra com compreensão nativa de áudio e vídeo",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/openai-lanca-gpt-63-astra-com-compreensao-nativa-de-audio-e-video/",
+      "data": "2026-12-11T21:30:00+00:00"
+    },
+    {
+      "titulo": "App do Banco do Brasil caiu? Clientes reclamam de instabilidade nesta sexta (11)",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/app-do-banco-do-brasil-caiu-clientes-reclamam-de-instabilidade-nesta-sexta-11/",
+      "data": "2026-12-11T21:17:00+00:00"
+    },
+    {
+      "titulo": "Cameron Diaz tem Dia Ruim na Netflix: veja mais 12 estreias para assistir no fim de semana",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/cameron-diaz-tem-dia-ruim-na-netflix-veja-mais-12-estreias-para-assistir-no-fim-de-semana/",
+      "data": "2026-12-11T21:02:00+00:00"
+    },
+    {
+      "titulo": "Uma capa para cada pessoa: YouTube libera thumbnails dinâmicas para seus vídeos",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/uma-capa-para-cada-pessoa-youtube-libera-thumbnails-dinamicas-para-seus-videos/",
+      "data": "2026-12-11T21:00:12+00:00"
+    },
+    {
+      "titulo": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/",
+      "data": "2026-12-11T21:00:00+00:00"
+    },
+    {
+      "titulo": "Liquida de Natal: Galaxy Watch 9 (44 mm) despenca 52% no Mercado Livre",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/liquida-de-natal-galaxy-watch-9-44-mm-despenca-52-no-mercado-livre/",
+      "data": "2026-12-11T20:52:36+00:00"
+    },
+    {
+      "titulo": "Sony libera retrospectiva de 2026 para jogadores de PS5 e PS4; veja o passo a passo",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/sony-libera-retrospectiva-de-2026-para-jogadores-de-ps5-e-ps4-veja-o-passo-a-passo/",
+      "data": "2026-12-11T20:34:00+00:00"
+    },
+    {
+      "titulo": "Novo OnePlus pode surpreender com resfriamento inédito para evitar superaquecimento",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/novo-oneplus-pode-surpreender-com-resfriamento-inedito-para-evitar-superaquecimento/",
+      "data": "2026-12-11T20:22:56+00:00"
+    },
+    {
+      "titulo": "Microsoft apresenta os novos papéis de parede oficiais do Windows",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/microsoft-apresenta-os-novos-papeis-de-parede-oficiais-do-windows/",
+      "data": "2026-12-11T19:59:44+00:00"
+    },
+    {
+      "titulo": "Como baixar um vídeo do Twitter (X)",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/responde/como-baixar-videos-do-x-twitter-pelo-celular-ou-pc/",
+      "data": "2026-12-11T19:50:22+00:00"
+    },
+    {
+      "titulo": "TIM perde 1,7 milhão de clientes em 12 meses; Claro e Vivo crescem",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/tim-perde-17-milhao-de-clientes-em-12-meses-claro-e-vivo-crescem/",
+      "data": "2026-12-11T19:50:21+00:00"
+    },
+    {
+      "titulo": "Laboratório na China restringe IA por riscos a sistemas de criptografia",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/laboratorio-na-china-restringe-ia-por-riscos-a-criptografia-da-internet/",
+      "data": "2026-12-11T19:24:49+00:00"
+    },
+    {
+      "titulo": "Amazon 12.12: Bundle do Nintendo Switch 2 com Sports Resort está com 16% de desconto",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/amazon-1212-bundle-nintendo-switch-2-sports-resort-desconto/",
+      "data": "2026-12-11T18:29:12+00:00"
+    },
+    {
+      "titulo": "Amazônia brasileira estreia conexão com cabo submarino",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/amazonia-brasileira-estreia-conexao-com-cabo-submarino/",
+      "data": "2026-12-11T18:19:37+00:00"
+    },
+    {
+      "titulo": "FromSoftware anuncia Armored Core: Prisoner’s Vigil com modo cooperativo e crossplay para 2027",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/fromsoftware-armored-core-prisoners-vigil/",
+      "data": "2026-12-11T18:10:56+00:00"
+    },
+    {
+      "titulo": "Zorin OS 18.2: distro Linux para quem quer sair do Windows tem nova versão",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/zorin-os-18-2-distro-linux-para-quem-quer-sair-do-windows-tem-nova-versao/",
+      "data": "2026-12-11T18:04:13+00:00"
+    },
     {
       "titulo": "Por que o Ray Tracing pesa tanto no desempenho dos jogos? Entenda como a tecnologia funciona",
       "fonte": "Hardware.com.br",
@@ -14,172 +170,16 @@
       "data": "2026-12-11T17:13:21+00:00"
     },
     {
-      "titulo": "CEO da Anthropic critica posição de Zuckerberg e Huang sobre riscos da IA",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/ceo-da-anthropic-critica-posicao-de-zuckerberg-e-huang-sobre-riscos-da-ia/",
-      "data": "2026-12-11T17:00:00+00:00"
-    },
-    {
-      "titulo": "Huawei Watch GT Runner 2 despenca de preço e fica R$ 1.200 mais barato",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartwatch/huawei-watch-gt-runner-2-despenca-de-preco-e-fica-r-1200-mais-barato/",
-      "data": "2026-12-11T16:47:31+00:00"
-    },
-    {
-      "titulo": "12 anúncios surpreendentes do The Game Awards 2026",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/12-anuncios-surpreendentes-do-the-game-awards-2026/",
-      "data": "2026-12-11T16:44:00+00:00"
-    },
-    {
-      "titulo": "Xiaomi anuncia óculos inteligentes AI Glasses Pro com câmera 4K",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/xiaomi-anuncia-oculos-inteligentes-ai-glasses-pro-com-camera-4k/",
-      "data": "2026-12-11T16:30:00+00:00"
-    },
-    {
-      "titulo": "Microsoft reage a pedido de boicote do Xbox no TGA 2026 e diz levar direitos humanos ‘a sério’",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/levamos-direitos-humanos-a-serio-microsoft-reage-a-pedido-de-boicote-do-xbox-no-tga-2026/",
-      "data": "2026-12-11T16:15:00+00:00"
-    },
-    {
       "titulo": "Após 23 anos, o lendário “GTA dos Simpsons” está oficialmente de volta",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/gta-dos-simpsons-oficialmente-de-volta/",
       "data": "2026-12-11T16:13:38+00:00"
     },
     {
-      "titulo": "BYD quer picape menor que a Mako para desbancar a Strada",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/byd-quer-picape-menor-que-a-mako-para-desbancar-a-strada/",
-      "data": "2026-12-11T16:10:06+00:00"
-    },
-    {
-      "titulo": "Quem está confirmado no elenco de The Witcher 4?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/quem-esta-confirmado-no-elenco-de-the-witcher-4/",
-      "data": "2026-12-11T16:04:00+00:00"
-    },
-    {
       "titulo": "Smart TV LG de 43″ com IA, HDR e Alexa entra em oferta por menos de R$ 1.710 em promoção",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/hardware-indica/smart-tv-lg-de-43-com-ia-hdr-e-alexa-entra-em-oferta-por-menos-de-r-1-6150-em-promocao/",
       "data": "2026-12-11T16:00:47+00:00"
-    },
-    {
-      "titulo": "Novo jogo de Bioshock vai ‘definir sua própria era’, diz diretor Rod Ferguson em entrevista ao Voxl",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/novo-jogo-de-bioshock-vai-definir-sua-propria-era-diz-diretor-rod-ferguson-em-entrevista-ao-voxl/",
-      "data": "2026-12-11T16:00:00+00:00"
-    },
-    {
-      "titulo": "Huawei Watch GT 7 com GPS e bateria de 21 dias está com R$ 900 de desconto",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartwatch/huawei-watch-gt-7-com-gps-e-bateria-de-21-dias-esta-com-r-900-de-desconto/",
-      "data": "2026-12-11T15:30:22+00:00"
-    },
-    {
-      "titulo": "LEGO Classic Caixa Média de Peças Criativas: 51% de desconto e uma ótima ideia para presente",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/lego-classic-caixa-media-de-pecas-criativas-42-de-desconto-e-uma-otima-ideia-para-o-dia-das-criancas/",
-      "data": "2026-12-11T15:30:05+00:00"
-    },
-    {
-      "titulo": "Galaxy Tab S12 Ultra atinge R$ 3,7 mil de desconto no esquenta 12.12 do Magalu",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/galaxy-tab-s12-ultra-atinge-r-37-mil-de-desconto-no-esquenta-12-12-do-magalu/",
-      "data": "2026-12-11T15:25:19+00:00"
-    },
-    {
-      "titulo": "Meu PC roda Final Fantasy VII Revelation? Veja requisitos, preços, data e tudo sobre",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/meu-pc-roda-final-fantasy-vii-revelation-veja-requisitos-precos-data-e-tudo-sobre/",
-      "data": "2026-12-11T15:15:00+00:00"
-    },
-    {
-      "titulo": "AMD RDNA 5 pode mudar estrutura de cache e acabar com o Infinity Cache",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/amd-rdna-5-pode-mudar-estrutura-de-cache-e-acabar-com-o-infinity-cache/",
-      "data": "2026-12-11T15:07:00+00:00"
-    },
-    {
-      "titulo": "Mais retrospectivas: iFood, Uber e Wellhub lançam resumos anuais",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/mais-retrospectivas-ifood-uber-e-wellhub-lancam-resumos-anuais/",
-      "data": "2026-12-11T15:02:00+00:00"
-    },
-    {
-      "titulo": "JBL Tune 530BT, campeão de vendas da Amazon, sai por R$185: Sem fio e até 76 horas de bateria",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/jbl-tune-530bt-o-fone-aberto-mais-vendido-da-amazon-esta-com-40-de-desconto/",
-      "data": "2026-12-11T15:00:51+00:00"
-    },
-    {
-      "titulo": "‘Levamos muito a sério a privacidade’, diz Spotify sobre Audio Twin ser anônimo",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/levamos-muito-a-serio-a-privacidade-diz-spotify-sobre-audio-twin-ser-anonimo/",
-      "data": "2026-12-11T15:00:00+00:00"
-    },
-    {
-      "titulo": "ChatGPT percebe sinais de AVC durante conversa sobre computador e pode ter salvado uma vida",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/chatgpt-percebe-sinais-de-avc/",
-      "data": "2026-12-11T14:56:31+00:00"
-    },
-    {
-      "titulo": "Natal Tech: Galaxy Tab S12 Plus está 30% mais barato na Amazon",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/natal-tech-galaxy-tab-s12-plus-esta-30-mais-barato-na-amazon/",
-      "data": "2026-12-11T14:42:44+00:00"
-    },
-    {
-      "titulo": "Apple pode lançar quatro iPhones Pro em 2027",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/apple-pode-lancar-quatro-iphones-pro-em-2027/",
-      "data": "2026-12-11T14:39:09+00:00"
-    },
-    {
-      "titulo": "Nova vulnerabilidade crítica do Windows está sendo explorada por hackers em onda massiva de ataques",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/vulnerabilidade-critica-windows-sendo-explorada-por-hackers/",
-      "data": "2026-12-11T14:38:26+00:00"
-    },
-    {
-      "titulo": "Série de Tomb Raider terá história independente dos novos jogos da franquia",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/serie-de-tomb-raider-tera-historia-independente-dos-novos-jogos-da-franquia/",
-      "data": "2026-12-11T14:34:00+00:00"
-    },
-    {
-      "titulo": "Soundbar Samsung com subwoofer sai 43% mais barata para o fim de ano na Amazon",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/soundbar-samsung-com-subwoofer-sai-43-mais-barata-para-o-fim-de-ano-na-amazon/",
-      "data": "2026-12-11T14:10:38+00:00"
-    },
-    {
-      "titulo": "Opera ganha suporte ao WebMCP para facilitar a navegação por agentes de IA",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/opera-ganha-suporte-ao-webmcp-para-facilitar-a-navegacao-por-agentes-de-ia/",
-      "data": "2026-12-11T14:00:00+00:00"
-    },
-    {
-      "titulo": "Promoções de Natal em presentes para crianças",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/promocoes-de-natal-em-presentes-para-criancas/",
-      "data": "2026-12-11T13:50:00+00:00"
-    },
-    {
-      "titulo": "Tablet Vaio TL10 com bateria de longa duração baixa 30% na Amazon",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/tablet-vaio-tl10-com-bateria-de-longa-duracao-baixa-30-na-amazon/",
-      "data": "2026-12-11T13:39:30+00:00"
-    },
-    {
-      "titulo": "Paciência, Campo Minado e mais: os jogos do Windows não eram só diversão",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/paciencia-campo-minado-e-mais-os-jogos-do-windows-nao-eram-so-diversao/",
-      "data": "2026-12-11T13:36:40+00:00"
     }
   ]
 }
