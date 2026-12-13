@@ -1,59 +1,149 @@
 {
-  "atualizado_em": "2026-12-12T08:53:00.779194+00:00",
+  "atualizado_em": "2026-12-13T00:41:10.740475+00:00",
   "noticias": [
     {
-      "titulo": "Home office: 145 vagas para trabalho remoto [11/12]",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/home-office-145-vagas-para-trabalho-remoto-1112/",
-      "data": "2026-12-12T00:00:00+00:00"
-    },
-    {
-      "titulo": "Leapmotor B10 ganha versão elétrica topo de linha com recarga em 18 min",
+      "titulo": "A história de O Longo Dia das Bruxas e como a HQ pode inspirar Batman: Parte 2",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/leapmotor-b10-ganha-versao-eletrica-topo-de-linha-com-recarga-em-18-min/",
-      "data": "2026-12-11T23:31:00+00:00"
+      "link": "https://canaltech.com.br/entretenimento/como-longo-dia-das-bruxas-pode-inspirar-batman-parte-2/",
+      "data": "2026-12-12T23:00:08+00:00"
     },
     {
-      "titulo": "Muse, Dots e companhia: o que são os tamagotchis de IA?",
+      "titulo": "Big techs oferecem vagas de emprego no Brasil; veja lista com oportunidades abertas",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/tamagotchi-de-ia-como-funciona-exemplos-riscos-e-seguranca/",
-      "data": "2026-12-11T23:15:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/big-techs/big-techs-oferecem-vagas-de-emprego-no-brasil-veja-lista-com-oportunidades-abertas/",
+      "data": "2026-12-12T23:00:00+00:00"
     },
     {
-      "titulo": "Engenheiro pede demissão do Google por medo do ritmo de evolução da IA",
+      "titulo": "7 jogos de filmes que são melhores do que você imagina",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/engenheiro-pede-demissao-do-google-por-medo-do-ritmo-de-evolucao-da-ia/",
-      "data": "2026-12-11T23:00:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/voxel/jogos-baseados-em-filmes-7-adaptacoes-que-valem-a-pena/",
+      "data": "2026-12-12T22:15:00+00:00"
     },
     {
-      "titulo": "Dispatch e mais jogos para Switch com até 90% OFF na eShop",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/dispatch-e-mais-jogos-para-switch-com-ate-90-off-na-eshop/",
-      "data": "2026-12-11T22:30:00+00:00"
-    },
-    {
-      "titulo": "Skull & Bones, EA Sports FC 27 e mais jogos grátis deste fim de semana",
+      "titulo": "\"Detalhe\" mostra hora exata de trocar o pneu, mesmo sem estar careca",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/skull-bones-ea-sports-fc-27-e-mais-jogos-gratis-deste-fim-de-semana/",
-      "data": "2026-12-11T22:05:08+00:00"
+      "link": "https://canaltech.com.br/carros/detalhe-mostra-hora-exata-de-trocar-o-pneu-mesmo-sem-estar-careca/",
+      "data": "2026-12-12T22:06:00+00:00"
     },
     {
-      "titulo": "5 usados bons e baratos para comprar a partir de R$ 40 mil",
+      "titulo": "Soundbar compacta, TVs da Philips e tablet: os lançamentos de produtos da semana",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/soundbar-compacta-tvs-da-philips-e-tablet-os-lancamentos-de-produtos-da-semana/",
+      "data": "2026-12-12T21:00:00+00:00"
+    },
+    {
+      "titulo": "8 jogos que têm o clima de Natal para aproveitar nas festas",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/5-usados-bons-e-baratos-para-comprar-a-partir-de-r-40-mil/",
-      "data": "2026-12-11T22:02:00+00:00"
+      "link": "https://canaltech.com.br/games/jogos-com-clima-de-natal/",
+      "data": "2026-12-12T21:00:00+00:00"
     },
     {
-      "titulo": "Meta Muse ultrapassa barreiras CAPTCHA sem ajuda humana",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/meta-muse-ultrapassa-barreiras-captcha-sem-ajuda-humana/",
-      "data": "2026-12-11T22:00:00+00:00"
+      "titulo": "Como personalizar o ChatGPT para ter respostas melhores e sem enrolação",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/como-personalizar-chatgpt-ter-respostas-melhores/",
+      "data": "2026-12-12T20:00:08+00:00"
     },
     {
-      "titulo": "CAIXA sofre ataque cibernético com desvio financeiro e aciona Polícia Federal",
+      "titulo": "Anthropic desembolsa bilhões em acordo sobre livros pirateados usados para treinar IA",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/anthropic-desembolsa-bilhoes-em-acordo-sobre-livros-pirateados-usados-para-treinar-ia/",
+      "data": "2026-12-12T19:58:58+00:00"
+    },
+    {
+      "titulo": "Usar emuladores de games é crime no Brasil? Veja o que diz a lei",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/usar-emuladores-games-e-crime-no-brasil/",
+      "data": "2026-12-12T19:30:00+00:00"
+    },
+    {
+      "titulo": "Posso usar só um combustível em carro flex ou estraga?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/posso-usar-so-um-combustivel-em-carro-flex-ou-estraga/",
+      "data": "2026-12-12T19:02:00+00:00"
+    },
+    {
+      "titulo": "5 coisas que você não deveria colocar na máquina de lavar",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/eletro/5-coisas-que-voce-nao-deveria-colocar-na-maquina-de-lavar/",
+      "data": "2026-12-12T18:30:00+00:00"
+    },
+    {
+      "titulo": "GTA 6 no PC: Ports feitos por fãs estão longe de ameaçar os planos da Rockstar",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/gta-6-ports-feitos-por-fas-estao-longe-de-ameacar-os-planos-da-rockstar/",
+      "data": "2026-12-12T18:16:20+00:00"
+    },
+    {
+      "titulo": "Botão secreto no Google Maps ajuda a não se perder dentro de shoppings e aeroportos",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/google-maps-botao-secreto-para-nao-se-perder-shoppings-e-aeroportos/",
+      "data": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "titulo": "Por menos de R$ 200, este controle sem fio da 8BitDo é uma ótima alternativa ao controle do Xbox para PC",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/8bitdo-ultimate-2c-wireless-oferta-amazon/",
+      "data": "2026-12-12T17:36:24+00:00"
+    },
+    {
+      "titulo": "O inimigo silencioso dos colecionadores de videogames: gamer mostra o estado de seus cartuchos antigos",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/umidade-mofo-cartuchos-videogames-antigos/",
+      "data": "2026-12-12T17:18:07+00:00"
+    },
+    {
+      "titulo": "Após 200 horas em GTA 6, gamer brasileiro lista o que a Rockstar deveria melhorar em futuras atualizações",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/gta-6-jogador-brasileiro-5-melhorias-rockstar/",
+      "data": "2026-12-12T17:06:42+00:00"
+    },
+    {
+      "titulo": "Apple TV 4K agora roda jogos de PS2, até mesmo em modelos mais antigos",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/apple-tv-4k-agora-roda-jogos-de-ps2/",
+      "data": "2026-12-12T16:51:51+00:00"
+    },
+    {
+      "titulo": "Marvel’s Iron Man pode ter utilizado IA, revela aviso polêmico no Steam",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/marvels-iron-man-ia-no-steam/",
+      "data": "2026-12-12T16:39:16+00:00"
+    },
+    {
+      "titulo": "Como encontrar o OVNI e ser abduzido por alienígenas em GTA 6? Confira o guia",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/caixa-sofre-ataque-cibernetico-com-desvio-financeiro-e-aciona-policia-federal/",
-      "data": "2026-12-11T21:48:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/voxel/como-encontrar-o-ovni-e-ser-abduzido-por-alienigenas-em-gta-6-confira-o-guia/",
+      "data": "2026-12-12T16:00:00+00:00"
+    },
+    {
+      "titulo": "Microsoft promete melhorar o desempenho de jogos no Windows 11 em 2027 sem exigir upgrades de hardware",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/microsoft-promete-melhorar-o-desempenho-de-jogos-no-windows-11-em-2027/",
+      "data": "2026-12-12T15:36:03+00:00"
+    },
+    {
+      "titulo": "Promoções de Natal em presentes para o amor da sua vida",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/promocoes-de-natal-em-presentes-para-o-amor-da-sua-vida/",
+      "data": "2026-12-12T14:45:00+00:00"
+    },
+    {
+      "titulo": "Control Resonant e mais jogos para PC com até 93% OFF na Steam",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/control-resonant-e-mais-jogos-para-pc-com-ate-93-off-na-steam/",
+      "data": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "titulo": "Meta lança versão paga do Edits para concorrer com CapCut",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/meta-lanca-versao-paga-do-edits-para-concorrer-com-capcut/",
+      "data": "2026-12-12T13:00:00+00:00"
+    },
+    {
+      "titulo": "Destaques do 12.12 de Natal com ofertas e cupons",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/destaques-do-1212-de-natal-com-ofertas-e-cupons/",
+      "data": "2026-12-12T13:00:00+00:00"
     },
     {
       "titulo": "Lançamento: Huawei FreeBuds SE 5 MAX tem desconto especial para o 12.12",
@@ -62,52 +152,10 @@
       "data": "2026-12-11T21:30:56+00:00"
     },
     {
-      "titulo": "OpenAI lança GPT-6.3 Astra com compreensão nativa de áudio e vídeo",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/openai-lanca-gpt-63-astra-com-compreensao-nativa-de-audio-e-video/",
-      "data": "2026-12-11T21:30:00+00:00"
-    },
-    {
-      "titulo": "App do Banco do Brasil caiu? Clientes reclamam de instabilidade nesta sexta (11)",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/app-do-banco-do-brasil-caiu-clientes-reclamam-de-instabilidade-nesta-sexta-11/",
-      "data": "2026-12-11T21:17:00+00:00"
-    },
-    {
-      "titulo": "Cameron Diaz tem Dia Ruim na Netflix: veja mais 12 estreias para assistir no fim de semana",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/cameron-diaz-tem-dia-ruim-na-netflix-veja-mais-12-estreias-para-assistir-no-fim-de-semana/",
-      "data": "2026-12-11T21:02:00+00:00"
-    },
-    {
-      "titulo": "Uma capa para cada pessoa: YouTube libera thumbnails dinâmicas para seus vídeos",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/uma-capa-para-cada-pessoa-youtube-libera-thumbnails-dinamicas-para-seus-videos/",
-      "data": "2026-12-11T21:00:12+00:00"
-    },
-    {
-      "titulo": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/",
-      "data": "2026-12-11T21:00:00+00:00"
-    },
-    {
       "titulo": "Liquida de Natal: Galaxy Watch 9 (44 mm) despenca 52% no Mercado Livre",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/achados/liquida-de-natal-galaxy-watch-9-44-mm-despenca-52-no-mercado-livre/",
       "data": "2026-12-11T20:52:36+00:00"
-    },
-    {
-      "titulo": "Sony libera retrospectiva de 2026 para jogadores de PS5 e PS4; veja o passo a passo",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/sony-libera-retrospectiva-de-2026-para-jogadores-de-ps5-e-ps4-veja-o-passo-a-passo/",
-      "data": "2026-12-11T20:34:00+00:00"
-    },
-    {
-      "titulo": "Novo OnePlus pode surpreender com resfriamento inédito para evitar superaquecimento",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/novo-oneplus-pode-surpreender-com-resfriamento-inedito-para-evitar-superaquecimento/",
-      "data": "2026-12-11T20:22:56+00:00"
     },
     {
       "titulo": "Microsoft apresenta os novos papéis de parede oficiais do Windows",
@@ -132,54 +180,6 @@
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/laboratorio-na-china-restringe-ia-por-riscos-a-criptografia-da-internet/",
       "data": "2026-12-11T19:24:49+00:00"
-    },
-    {
-      "titulo": "Amazon 12.12: Bundle do Nintendo Switch 2 com Sports Resort está com 16% de desconto",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/amazon-1212-bundle-nintendo-switch-2-sports-resort-desconto/",
-      "data": "2026-12-11T18:29:12+00:00"
-    },
-    {
-      "titulo": "Amazônia brasileira estreia conexão com cabo submarino",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/amazonia-brasileira-estreia-conexao-com-cabo-submarino/",
-      "data": "2026-12-11T18:19:37+00:00"
-    },
-    {
-      "titulo": "FromSoftware anuncia Armored Core: Prisoner’s Vigil com modo cooperativo e crossplay para 2027",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/fromsoftware-armored-core-prisoners-vigil/",
-      "data": "2026-12-11T18:10:56+00:00"
-    },
-    {
-      "titulo": "Zorin OS 18.2: distro Linux para quem quer sair do Windows tem nova versão",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/zorin-os-18-2-distro-linux-para-quem-quer-sair-do-windows-tem-nova-versao/",
-      "data": "2026-12-11T18:04:13+00:00"
-    },
-    {
-      "titulo": "Por que o Ray Tracing pesa tanto no desempenho dos jogos? Entenda como a tecnologia funciona",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/por-que-o-ray-tracing-pesa-tanto-no-desempenho-dos-jogos/",
-      "data": "2026-12-11T17:14:56+00:00"
-    },
-    {
-      "titulo": "Oferta 12.12: Smart TV LG 4K de 55 polegadas está com 21% de desconto na Amazon",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/smart-tv-lg-4k-de-55-polegadas-esta-com-21-de-desconto-na-amazon/",
-      "data": "2026-12-11T17:13:21+00:00"
-    },
-    {
-      "titulo": "Após 23 anos, o lendário “GTA dos Simpsons” está oficialmente de volta",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/gta-dos-simpsons-oficialmente-de-volta/",
-      "data": "2026-12-11T16:13:38+00:00"
-    },
-    {
-      "titulo": "Smart TV LG de 43″ com IA, HDR e Alexa entra em oferta por menos de R$ 1.710 em promoção",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/smart-tv-lg-de-43-com-ia-hdr-e-alexa-entra-em-oferta-por-menos-de-r-1-6150-em-promocao/",
-      "data": "2026-12-11T16:00:47+00:00"
     }
   ]
 }
