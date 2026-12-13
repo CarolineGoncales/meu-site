@@ -1,11 +1,77 @@
 {
-  "atualizado_em": "2026-12-13T00:41:10.740475+00:00",
+  "atualizado_em": "2026-12-13T13:57:12.381973+00:00",
   "noticias": [
     {
-      "titulo": "A história de O Longo Dia das Bruxas e como a HQ pode inspirar Batman: Parte 2",
+      "titulo": "Logitech G515 LIGHTSPEED com 33% de desconto: teclado gamer mecânico sem fio ultrafino",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/logitech-g515-lightspeed-com-40-de-desconto-teclado-gamer-mecanico-sem-fio-ultrafino/",
+      "data": "2026-12-13T13:30:15+00:00"
+    },
+    {
+      "titulo": "5 apps para gerenciamento de rotina que você pode criar com o Muse",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/como-longo-dia-das-bruxas-pode-inspirar-batman-parte-2/",
-      "data": "2026-12-12T23:00:08+00:00"
+      "link": "https://canaltech.com.br/apps/criar-apps-para-gerenciar-rotina-com-o-muse/",
+      "data": "2026-12-13T13:30:00+00:00"
+    },
+    {
+      "titulo": "Pelos de cães e gatos podem estragar máquina de lavar? Fabricante responde",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/eletro/pelos-de-caes-e-gatos-podem-estragar-maquina-de-lavar-fabricante-responde/",
+      "data": "2026-12-13T13:00:00+00:00"
+    },
+    {
+      "titulo": "CD Projekt aposta em IA, mas garante que The Witcher 4 e Cyberpunk 2 serão criados por humanos",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/the-witcher-4-nao-usara-ia-cyberpunk/",
+      "data": "2026-12-13T12:45:45+00:00"
+    },
+    {
+      "titulo": "Porque a Nintendo é tão cara? Entenda de uma vez por todas",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/porque-a-nintendo-e-tao-cara/",
+      "data": "2026-12-13T12:30:00+00:00"
+    },
+    {
+      "titulo": "Fone Galaxy Buds4 com R$ 600 de desconto na Samsung",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/fone-galaxy-buds4-com-r-600-de-desconto-na-samsung/",
+      "data": "2026-12-13T12:15:00+00:00"
+    },
+    {
+      "titulo": "O que acontece com a bateria do carro elétrico no calor?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/o-que-acontece-com-a-bateria-do-carro-eletrico-no-calor/",
+      "data": "2026-12-13T12:06:00+00:00"
+    },
+    {
+      "titulo": "7 melhores filmes de suspense dos anos 1970 que são obras-primas",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/melhores-filmes-suspense-anos-1970-obras-primas/",
+      "data": "2026-12-13T11:30:07+00:00"
+    },
+    {
+      "titulo": "O que é Dreamwalking no MCU e por que fãs acham que ela está no novo Vingadores?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/o-que-e-dreamwalking-no-mcu/",
+      "data": "2026-12-13T11:00:08+00:00"
+    },
+    {
+      "titulo": "GTA: confira lista com 10 referências e easter eggs escondidos no game",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/gta-confira-lista-com-10-referencias-e-easter-eggs-escondidos-no-game/",
+      "data": "2026-12-13T11:00:00+00:00"
+    },
+    {
+      "titulo": "Como identificar câmeras escondidas no Airbnb e hotéis?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/como-identificar-cameras-escondidas-no-airbnb-e-hoteis/",
+      "data": "2026-12-13T11:00:00+00:00"
+    },
+    {
+      "titulo": "Lavar roupa com água quente ou fria: qual opção limpa melhor e gasta menos?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/eletro/lavar-roupa-com-agua-quente-ou-fria-qual-opcao-limpa-melhor-e-gasta-menos/",
+      "data": "2026-12-13T10:00:00+00:00"
     },
     {
       "titulo": "Big techs oferecem vagas de emprego no Brasil; veja lista com oportunidades abertas",
@@ -20,28 +86,10 @@
       "data": "2026-12-12T22:15:00+00:00"
     },
     {
-      "titulo": "\"Detalhe\" mostra hora exata de trocar o pneu, mesmo sem estar careca",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/detalhe-mostra-hora-exata-de-trocar-o-pneu-mesmo-sem-estar-careca/",
-      "data": "2026-12-12T22:06:00+00:00"
-    },
-    {
       "titulo": "Soundbar compacta, TVs da Philips e tablet: os lançamentos de produtos da semana",
       "fonte": "TecMundo",
       "link": "https://www.estadao.com.br/tecmundo/produto-e-review/soundbar-compacta-tvs-da-philips-e-tablet-os-lancamentos-de-produtos-da-semana/",
       "data": "2026-12-12T21:00:00+00:00"
-    },
-    {
-      "titulo": "8 jogos que têm o clima de Natal para aproveitar nas festas",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/jogos-com-clima-de-natal/",
-      "data": "2026-12-12T21:00:00+00:00"
-    },
-    {
-      "titulo": "Como personalizar o ChatGPT para ter respostas melhores e sem enrolação",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/como-personalizar-chatgpt-ter-respostas-melhores/",
-      "data": "2026-12-12T20:00:08+00:00"
     },
     {
       "titulo": "Anthropic desembolsa bilhões em acordo sobre livros pirateados usados para treinar IA",
@@ -50,34 +98,10 @@
       "data": "2026-12-12T19:58:58+00:00"
     },
     {
-      "titulo": "Usar emuladores de games é crime no Brasil? Veja o que diz a lei",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/usar-emuladores-games-e-crime-no-brasil/",
-      "data": "2026-12-12T19:30:00+00:00"
-    },
-    {
-      "titulo": "Posso usar só um combustível em carro flex ou estraga?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/posso-usar-so-um-combustivel-em-carro-flex-ou-estraga/",
-      "data": "2026-12-12T19:02:00+00:00"
-    },
-    {
-      "titulo": "5 coisas que você não deveria colocar na máquina de lavar",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/eletro/5-coisas-que-voce-nao-deveria-colocar-na-maquina-de-lavar/",
-      "data": "2026-12-12T18:30:00+00:00"
-    },
-    {
       "titulo": "GTA 6 no PC: Ports feitos por fãs estão longe de ameaçar os planos da Rockstar",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/gta-6-ports-feitos-por-fas-estao-longe-de-ameacar-os-planos-da-rockstar/",
       "data": "2026-12-12T18:16:20+00:00"
-    },
-    {
-      "titulo": "Botão secreto no Google Maps ajuda a não se perder dentro de shoppings e aeroportos",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/google-maps-botao-secreto-para-nao-se-perder-shoppings-e-aeroportos/",
-      "data": "2026-12-12T18:00:00+00:00"
     },
     {
       "titulo": "Por menos de R$ 200, este controle sem fio da 8BitDo é uma ótima alternativa ao controle do Xbox para PC",
@@ -104,22 +128,10 @@
       "data": "2026-12-12T16:51:51+00:00"
     },
     {
-      "titulo": "Marvel’s Iron Man pode ter utilizado IA, revela aviso polêmico no Steam",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/marvels-iron-man-ia-no-steam/",
-      "data": "2026-12-12T16:39:16+00:00"
-    },
-    {
       "titulo": "Como encontrar o OVNI e ser abduzido por alienígenas em GTA 6? Confira o guia",
       "fonte": "TecMundo",
       "link": "https://www.estadao.com.br/tecmundo/voxel/como-encontrar-o-ovni-e-ser-abduzido-por-alienigenas-em-gta-6-confira-o-guia/",
       "data": "2026-12-12T16:00:00+00:00"
-    },
-    {
-      "titulo": "Microsoft promete melhorar o desempenho de jogos no Windows 11 em 2027 sem exigir upgrades de hardware",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/microsoft-promete-melhorar-o-desempenho-de-jogos-no-windows-11-em-2027/",
-      "data": "2026-12-12T15:36:03+00:00"
     },
     {
       "titulo": "Promoções de Natal em presentes para o amor da sua vida",
@@ -132,18 +144,6 @@
       "fonte": "TecMundo",
       "link": "https://www.estadao.com.br/tecmundo/voxel/control-resonant-e-mais-jogos-para-pc-com-ate-93-off-na-steam/",
       "data": "2026-12-12T14:00:00+00:00"
-    },
-    {
-      "titulo": "Meta lança versão paga do Edits para concorrer com CapCut",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/meta-lanca-versao-paga-do-edits-para-concorrer-com-capcut/",
-      "data": "2026-12-12T13:00:00+00:00"
-    },
-    {
-      "titulo": "Destaques do 12.12 de Natal com ofertas e cupons",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/destaques-do-1212-de-natal-com-ofertas-e-cupons/",
-      "data": "2026-12-12T13:00:00+00:00"
     },
     {
       "titulo": "Lançamento: Huawei FreeBuds SE 5 MAX tem desconto especial para o 12.12",
