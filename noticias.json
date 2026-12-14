@@ -1,185 +1,185 @@
 {
-  "atualizado_em": "2026-12-14T04:45:29.852313+00:00",
+  "atualizado_em": "2026-12-14T21:46:44.197735+00:00",
   "noticias": [
     {
-      "titulo": "O que são os Sentinelas? Conheça a história dos robôs caçadores de mutantes da Marvel",
+      "titulo": "Cinemas preveem caos histórico com estreia de Vingadores e Duna 3 no mesmo dia",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/o-que-sao-os-sentinelas-robos-cacadores-de-mutantes-marvel/",
-      "data": "2026-12-13T23:00:00+00:00"
+      "link": "https://canaltech.com.br/entretenimento/cinemas-preveem-caos-historico-com-estreia-de-vingadores-e-duna-3-no-mesmo-dia/",
+      "data": "2026-12-14T21:34:00+00:00"
     },
     {
-      "titulo": "Home office: 80 vagas para trabalho remoto internacional [13/12]",
+      "titulo": "Google lança agente proativo do Gemini para rivalizar com Dot e Meta Muse",
       "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/home-office-80-vagas-para-trabalho-remoto-internacional-1312/",
-      "data": "2026-12-13T22:30:00+00:00"
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/google-lanca-agente-proativo-do-gemini-para-rivalizar-com-dot-e-meta-muse/",
+      "data": "2026-12-14T21:30:00+00:00"
     },
     {
-      "titulo": "Silver Palace e mais! Veja os lançamentos de games da semana",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/silver-palace-e-mais-veja-os-lancamentos-de-games-da-semana/",
-      "data": "2026-12-13T22:30:00+00:00"
-    },
-    {
-      "titulo": "Quanto custaria um Hyundai i30 hoje, com a inflação?",
+      "titulo": "Vazamento na loja do XBOX engana fãs sobre estreia de Star Wars: KOTOR Remake",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/quanto-custaria-um-hyundai-i30-hoje-com-a-inflacao/",
-      "data": "2026-12-13T22:01:00+00:00"
+      "link": "https://canaltech.com.br/games/vazamento-na-loja-do-xbox-engana-fas-sobre-estreia-de-star-wars-kotor-remake/",
+      "data": "2026-12-14T21:18:00+00:00"
     },
     {
-      "titulo": "4 lojas de jogos de PC que não existem mais",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/lojas-de-jogos-de-pc-que-nao-existem-mais/",
-      "data": "2026-12-13T21:00:07+00:00"
-    },
-    {
-      "titulo": "Amazon 12.12: Mesa digitalizadora XPPen Artist Pro 14 (Gen 2) entra em oferta com 16% de desconto na Amazon",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/amazon-12-12-mesa-digitalizadora-xppen-artist-pro-14/",
-      "data": "2026-12-13T20:07:23+00:00"
-    },
-    {
-      "titulo": "Como o Brasil caminha para ser um dos três países com mais desenvolvedores no GitHub",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/mercado/como-o-brasil-caminha-para-ser-um-dos-tres-paises-com-mais-desenvolvedores-no-github/",
-      "data": "2026-12-13T20:00:00+00:00"
-    },
-    {
-      "titulo": "Setup inteligente? Chips com NPU já invadiram todos seus hardwares",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/setup-inteligente-chips-com-npu/",
-      "data": "2026-12-13T19:30:00+00:00"
-    },
-    {
-      "titulo": "Amazon 12.12: Impressora 3D Flashforge AD5X com suporte a quatro cores entra em oferta",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/amazon-12-12-impressora-3d-flashforge-ad5x-com-suporte-a-quatro-cores-entra-em-oferta/",
-      "data": "2026-12-13T19:26:04+00:00"
-    },
-    {
-      "titulo": "Nissan prepara \"aposentadoria\" de 11 carros; veja o motivo",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/nissan-prepara-aposentadoria-de-11-carros-veja-o-motivo/",
-      "data": "2026-12-13T19:02:00+00:00"
-    },
-    {
-      "titulo": "Quanto custaria um Galaxy S3 hoje, corrigido pela inflação?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/quanto-custaria-um-galaxy-s3-hoje-corrigido-pela-inflacao/",
-      "data": "2026-12-13T18:30:00+00:00"
-    },
-    {
-      "titulo": "7 dicas que transformam o ChatGPT em um assistente completo no Android",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/software/dicas-transformar-chatgpt-em-assistente-completo-android/",
-      "data": "2026-12-13T18:00:00+00:00"
-    },
-    {
-      "titulo": "GTA VI já foi zerado no PC por jogadores usando ports não oficiais",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/gta-vi-pc-nao-oficial-ja-permite-zerar-antes-do-lancamento/",
-      "data": "2026-12-13T17:24:48+00:00"
-    },
-    {
-      "titulo": "“Ainda sem Devil May Cry 6?”: diretor de Clair Obscur cobra a Capcom",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/ainda-sem-devil-may-cry-6/",
-      "data": "2026-12-13T17:21:40+00:00"
-    },
-    {
-      "titulo": "10 melhores jogos de mundo aberto para o PS5",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/jogos-de-mundo-aberto-no-ps5-10-melhores-para-jogar/",
-      "data": "2026-12-13T17:15:00+00:00"
-    },
-    {
-      "titulo": "GTA 6 acelera o fim da geração PS4 e impulsiona a procura pelo PS5",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/gta-6-acelera-o-fim-da-geracao-ps4/",
-      "data": "2026-12-13T16:17:21+00:00"
-    },
-    {
-      "titulo": "Epic Games libera novo jogo grátis no celular! Resgate agora no Android (12)",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/epic-games-libera-novo-jogo-gratis-no-celular-resgate-agora-no-android-12/",
-      "data": "2026-12-13T16:00:00+00:00"
-    },
-    {
-      "titulo": "Não é CGI: CD Projekt diz que o gameplay de The Witcher 4 vai se parecer com o trailer cinemático",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/nao-e-cgi-gameplay-de-the-witcher-4-vai-parecer-com-o-trailer/",
-      "data": "2026-12-13T15:48:36+00:00"
-    },
-    {
-      "titulo": "Anker Soundcore P30i com 49% OFF: Fone com ANC inteligente, bateria de 45h e 4 opções de cores",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/anker-soundcore-p30i-com-46-off-fone-com-anc-inteligente-bateria-de-45h-e-4-opcoes-de-cores/",
-      "data": "2026-12-13T15:30:01+00:00"
-    },
-    {
-      "titulo": "Steam no banco dos réus: Valve enfrentará julgamento por suposto monopólio em 2027",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/valve-julgamento-por-monopolio/",
-      "data": "2026-12-13T15:10:45+00:00"
-    },
-    {
-      "titulo": "Cineasta usa IA para gerar filme alternativo do Batman em apenas 14 dias; assista",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/cineasta-usa-ia-para-gerar-filme-alternativo-do-batman-em-apenas-14-dias-assista/",
-      "data": "2026-12-13T15:00:00+00:00"
-    },
-    {
-      "titulo": "Roupas de Natal e Ano Novo em promoção",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/roupas-de-natal-e-ano-novo-em-promocao/",
-      "data": "2026-12-13T14:45:00+00:00"
-    },
-    {
-      "titulo": "BioShock: Legacy no Game Pass, Cyberpunk 2077 muito barato e mais! Veja as indicações de games",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/voxel/bioshock-legacy-no-game-pass-cyberpunk-2077-muito-barato-e-mais-veja-as-indicacoes-de-games/",
-      "data": "2026-12-13T14:00:00+00:00"
-    },
-    {
-      "titulo": "Fone Galaxy Buds4 com R$ 600 de desconto na Samsung",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/fone-galaxy-buds4-com-r-600-de-desconto-na-samsung/",
-      "data": "2026-12-13T12:15:00+00:00"
-    },
-    {
-      "titulo": "Lançamento: Huawei FreeBuds SE 5 MAX tem desconto especial para o 12.12",
+      "titulo": "Garmin Forerunner 965 para atletas aparece em oferta no Magalu",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/lancamento-huawei-freebuds-se-5-max-tem-desconto-especial-para-o-12-12/",
-      "data": "2026-12-11T21:30:56+00:00"
+      "link": "https://tecnoblog.net/achados/garmin-forerunner-965-para-atletas-aparece-em-oferta-no-magalu/",
+      "data": "2026-12-14T21:07:07+00:00"
     },
     {
-      "titulo": "Liquida de Natal: Galaxy Watch 9 (44 mm) despenca 52% no Mercado Livre",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/liquida-de-natal-galaxy-watch-9-44-mm-despenca-52-no-mercado-livre/",
-      "data": "2026-12-11T20:52:36+00:00"
+      "titulo": "Suprema Corte dos EUA mantém restrição ao recurso de oxímetro do Apple Watch",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/big-techs/suprema-corte-dos-eua-mantem-restricao-ao-recurso-de-oximetro-do-apple-watch/",
+      "data": "2026-12-14T21:00:00+00:00"
     },
     {
-      "titulo": "Microsoft apresenta os novos papéis de parede oficiais do Windows",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/microsoft-apresenta-os-novos-papeis-de-parede-oficiais-do-windows/",
-      "data": "2026-12-11T19:59:44+00:00"
+      "titulo": "Claude agora consegue criar widgets para a tela inicial do seu celular",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/claude-agora-consegue-criar-widgets-para-a-tela-inicial-do-seu-celular/",
+      "data": "2026-12-14T21:00:00+00:00"
     },
     {
-      "titulo": "Como baixar um vídeo do Twitter (X)",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/responde/como-baixar-videos-do-x-twitter-pelo-celular-ou-pc/",
-      "data": "2026-12-11T19:50:22+00:00"
+      "titulo": "Apple forma jovens brasileiros em curso gratuito com vantagens pouco conhecidas",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/mercado/apple-forma-jovens-brasileiros-em-curso-gratuito-com-vantagens-pouco-conhecidas/",
+      "data": "2026-12-14T20:52:28+00:00"
     },
     {
-      "titulo": "TIM perde 1,7 milhão de clientes em 12 meses; Claro e Vivo crescem",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/tim-perde-17-milhao-de-clientes-em-12-meses-claro-e-vivo-crescem/",
-      "data": "2026-12-11T19:50:21+00:00"
+      "titulo": "Apple lança iOS 27.3 com novidades no app Saúde, Siri AI, Safari e mais; confira",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/apple-lanca-ios-273-com-novidades-no-app-saude-siri-ai-safari-e-mais-confira/",
+      "data": "2026-12-14T20:45:00+00:00"
     },
     {
-      "titulo": "Laboratório na China restringe IA por riscos a sistemas de criptografia",
+      "titulo": "Romance brasileiro lidera vendas de livros em 2026; veja o ranking",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/e-reader/romance-brasileiro-lidera-vendas-de-livros-em-2026-veja-o-ranking/",
+      "data": "2026-12-14T20:42:59+00:00"
+    },
+    {
+      "titulo": "Presentão: Acer Aspire Go 16 com tela de 120 Hz tem desconto de R$ 2,5 mil",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/laboratorio-na-china-restringe-ia-por-riscos-a-criptografia-da-internet/",
-      "data": "2026-12-11T19:24:49+00:00"
+      "link": "https://tecnoblog.net/achados/presentao-acer-aspire-go-16-com-tela-de-120-hz-tem-desconto-de-r-25-mil/",
+      "data": "2026-12-14T20:32:58+00:00"
+    },
+    {
+      "titulo": "Ex-devs da BioWare querem preencher vazio de Mass Effect com o RPG Exodus",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/ex-devs-da-bioware-querem-preencher-vazio-de-mass-effect-com-o-rpg-exodus/",
+      "data": "2026-12-14T20:17:00+00:00"
+    },
+    {
+      "titulo": "James Webb flagra planetas “bebês” “brincando” de estrelas pela 1ª vez",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/ciencia-e-espaco/james-webb-flagra-planetas-bebes-brincando-de-estrelas-pela-1-vez/",
+      "data": "2026-12-14T20:08:00+00:00"
+    },
+    {
+      "titulo": "Renault mantém preços no chão e vende SUV elétrico pelo valor do BYD Dolphin",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/renault-mantem-precos-no-chao-e-vende-suv-eletrico-pelo-valor-do-byd-dolphin/",
+      "data": "2026-12-14T20:05:00+00:00"
+    },
+    {
+      "titulo": "LG revela rosto de robô humanoide que será apresentado na CES 2027; veja",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/produto-e-review/lg-revela-rosto-de-robo-humanoide-que-sera-apresentado-na-ces-2027-veja/",
+      "data": "2026-12-14T20:00:00+00:00"
+    },
+    {
+      "titulo": "Gemini repete ChatGPT e integra agente de IA para trabalhar sozinho",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/gemini-repete-chatgpt-e-integra-agente-de-ia-para-trabalhar-sozinho/",
+      "data": "2026-12-14T19:58:40+00:00"
+    },
+    {
+      "titulo": "ChatGPT agora pode usar PCs por comandos de voz de forma natural",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/openai-chatgpt-skydive-lancamento/",
+      "data": "2026-12-14T19:41:00+00:00"
+    },
+    {
+      "titulo": "Diretor de The Witcher 4 afirma que escolha de Lady Gaga não foi mera jogada de publicidade",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/diretor-de-the-witcher-4-afirma-que-escolha-de-lady-gaga-nao-foi-mera-jogada-de-publicidade/",
+      "data": "2026-12-14T19:30:00+00:00"
+    },
+    {
+      "titulo": "Motorola Razr 27 está a caminho do Brasil",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/motorola-razr-27-esta-a-caminho-do-brasil/",
+      "data": "2026-12-14T18:47:48+00:00"
+    },
+    {
+      "titulo": "Wall Street prevê queda de até 50% nos preços de memória RAM e NAND nos próximos dois anos",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/wall-street-preve-queda-de-ate-50-nos-precos-de-memoria-ram-e-nand-nos-proximos-dois-anos/",
+      "data": "2026-12-14T18:43:23+00:00"
+    },
+    {
+      "titulo": "Nova versão do Zabbix traz mais recursos e soluções para monitoramento de mercado",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/publieditoriais/nova-versao-do-zabbix-traz-mais-recursos-e-solucoes-para-monitoramento-de-mercado/",
+      "data": "2026-12-14T18:41:32+00:00"
+    },
+    {
+      "titulo": "GTA 6: Xbox reconhece que jogadores estão sendo ‘suspensos injustamente’ por conquista com palavrões",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-xbox-reconhece-que-jogadores-estao-sendo-suspensos-injustamente-por-conquista-com-palavroes/",
+      "data": "2026-12-14T18:30:00+00:00"
+    },
+    {
+      "titulo": "Meta planejou destruir milhões de livros para treinar IA",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/meta-planejou-destruir-milhoes-de-livros-para-treinar-ia/",
+      "data": "2026-12-14T18:20:14+00:00"
+    },
+    {
+      "titulo": "DualSense Edge está com 22% de desconto na Amazon e é uma opção superior ao controle tradicional do PS5",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/dualsense-edge-22-desconto-amazonopcao-superior-controle-tradicional-ps5/",
+      "data": "2026-12-14T18:18:15+00:00"
+    },
+    {
+      "titulo": "JBL fala do sucesso dos “paredões” e anuncia linha Cove no Brasil",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/jbl-se-surpreende-com-sucesso-dos-paredoes-no-brasil/",
+      "data": "2026-12-14T18:15:28+00:00"
+    },
+    {
+      "titulo": "Fechadura inteligente da Intelbras está com desconto na Amazon e pode facilitar a segurança da sua casa",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/fechadura-inteligente-da-intelbras-esta-com-desconto-na-amazon-e-pode-facilitar-a-seguranca-da-sua-casa/",
+      "data": "2026-12-14T18:08:54+00:00"
+    },
+    {
+      "titulo": "Galaxy S26 FE filma em 8K e sai 46% mais barato para o Natal",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/galaxy-s26-fe-filma-em-8k-e-sai-46-mais-barato-para-o-natal/",
+      "data": "2026-12-14T17:59:57+00:00"
+    },
+    {
+      "titulo": "Custos para manter a Wikipedia triplicaram devido à inteligência artificial, chegando a US$ 13 milhões",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/custos-para-manter-a-wikipedia-triplicaram-devido-a-inteligencia-artificial/",
+      "data": "2026-12-14T17:38:07+00:00"
+    },
+    {
+      "titulo": "PlayStation PULSE Explore: fones sem fio da Sony estão com desconto",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/artigos/playstation-pulse-explore-com-desconto/",
+      "data": "2026-12-14T17:15:04+00:00"
+    },
+    {
+      "titulo": "De Naruto a jogos 3D: 9 criações impressionantes do GPT-6.3 Astra",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/criacoes-gpt-6-3-astra/",
+      "data": "2026-12-14T16:45:32+00:00"
+    },
+    {
+      "titulo": "Promoções de Natal em tênis",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/promocoes-de-natal-em-tenis/",
+      "data": "2026-12-14T16:12:00+00:00"
     }
   ]
 }
