@@ -1,6 +1,84 @@
 {
-  "atualizado_em": "2026-12-17T06:20:54.123532+00:00",
+  "atualizado_em": "2026-12-17T13:33:17.637615+00:00",
   "noticias": [
+    {
+      "titulo": "LEGO Creator 3 em 1 Câmera Retrô por menos de R$ 113: o presente de Natal com cara de nostalgia que vira câmera, filmadora e TV",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/lego-creator-3-em-1-camera-retro-por-menos-de-r-113-o-presente-de-natal-com-cara-de-nostalgia-que-vira-camera-filmadora-e-tv/",
+      "data": "2026-12-17T13:30:55+00:00"
+    },
+    {
+      "titulo": "Headset sem fio PlayStation PULSE Elite cai de preço e vira opção perfeita para quem odeia fios",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/artigos/pulse-elite-cai-de-preco-amazon/",
+      "data": "2026-12-17T13:07:05+00:00"
+    },
+    {
+      "titulo": "Galaxy S25 (256 GB) cai de preço com cupom em oferta no Magazine Luiza",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/galaxy-s25-256-gb-cai-de-preco-com-cupom-em-oferta-no-magazine-luiza/",
+      "data": "2026-12-17T12:57:03+00:00"
+    },
+    {
+      "titulo": "YouTube passa a exigir assinatura para recurso nas TVs que já é gratuito no PC",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/youtube-exigir-assinatura-tvs/",
+      "data": "2026-12-17T12:38:55+00:00"
+    },
+    {
+      "titulo": "Google passa a exigir login após 3 páginas de busca no modo anônimo",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/google-passa-a-exigir-login-apos-3-paginas-de-busca-no-modo-anonimo/",
+      "data": "2026-12-17T12:30:45+00:00"
+    },
+    {
+      "titulo": "Ridge Racer 2 de fliperama chega aos consoles pela 1ª vez após 32 anos",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/ridge-racer-2-de-fliperama-chega-aos-consoles-pela-1-vez-apos-32-anos/",
+      "data": "2026-12-17T12:23:00+00:00"
+    },
+    {
+      "titulo": "Google apresenta Gemini Titanium, IA de cibersegurança tão poderosa que terá acesso restrito",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/google-apresenta-gemini-titanium/",
+      "data": "2026-12-17T12:19:27+00:00"
+    },
+    {
+      "titulo": "Nissan confirma dois carros elétricos para o Brasil em 2027",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/nissan-confirma-dois-carros-eletricos-para-o-brasil-em-2027/",
+      "data": "2026-12-17T12:02:00+00:00"
+    },
+    {
+      "titulo": "Galaxy S27 Ultra pode ter módulo de câmeras ainda maior",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/galaxy-s27-ultra-pode-ter-modulo-de-cameras-ainda-maior/",
+      "data": "2026-12-17T12:00:57+00:00"
+    },
+    {
+      "titulo": "Duas RTX 4090 e 128 GB de RAM: conheça o aquecedor de água mais inusitado do mercado",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/rtx-4090-128-gb-ram-aquecedor-agua/",
+      "data": "2026-12-17T11:45:36+00:00"
+    },
+    {
+      "titulo": "\"Alexa com relógio\" começa a ser vendida no Brasil; veja preço da Echo Time",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/alexa-com-relogio-comeca-a-ser-vendida-no-brasil-veja-preco-da-echo-time/",
+      "data": "2026-12-17T11:37:54+00:00"
+    },
+    {
+      "titulo": "Ator de Vingadores: Doutor Destino revela que jogou GTA 6 meses antes do lançamento graças à Sony",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/vingadores-doutor-destino-jogou-gta-6/",
+      "data": "2026-12-17T11:20:20+00:00"
+    },
+    {
+      "titulo": "Chegada do Argo X aposenta SUV híbrido da Fiat",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/chegada-do-argo-x-aposenta-suv-hibrido-da-fiat/",
+      "data": "2026-12-17T10:06:00+00:00"
+    },
     {
       "titulo": "Polícia recupera mais de US$ 200 milhões em chips roubados da Nvidia",
       "fonte": "Tecnoblog",
@@ -38,46 +116,10 @@
       "data": "2026-12-16T21:37:00+00:00"
     },
     {
-      "titulo": "Muse, da Meta, vai conversar por voz em português e reagir em tempo real",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/",
-      "data": "2026-12-16T21:03:04+00:00"
-    },
-    {
-      "titulo": "Por que o WhatsApp pode protagonizar a próxima transformação do varejo brasileiro",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/mercado/por-que-o-whatsapp-pode-protagonizar-a-proxima-transformacao-do-varejo-brasileiro/",
-      "data": "2026-12-16T21:00:00+00:00"
-    },
-    {
       "titulo": "Gigantes chinesas apostam no Brasil para crescer em robô aspirador",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/gigantes-chinesas-apostam-no-brasil-para-crescer-em-robo-aspirador/",
       "data": "2026-12-16T20:48:59+00:00"
-    },
-    {
-      "titulo": "Como hackers usam IA para roubar dados íntimos e extorquir vítimas",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/seguranca/como-hackers-usam-ia-para-roubar-dados-intimos-e-extorquir-vitimas/",
-      "data": "2026-12-16T20:10:00+00:00"
-    },
-    {
-      "titulo": "Dunesday, lançamento simultâneo de Vingadores e Duna, vai repetir o fenômeno Barbenheimer?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/dunesday-lancamento-simultaneo-de-vingadores-e-duna-vai-repetir-o-fenomeno-barbenheimer/",
-      "data": "2026-12-16T20:01:00+00:00"
-    },
-    {
-      "titulo": "SUV chinês com pegada esportiva fica no precinho em dezembro; veja condições",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/suv-chines-com-pegada-esportiva-fica-no-precinho-em-dezembro-veja-condicoes/",
-      "data": "2026-12-16T20:01:00+00:00"
-    },
-    {
-      "titulo": "LG leva tecnologia dos celulares para carros e consegue 5G mais rápido",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/telecom/lg-leva-tecnologia-dos-celulares-para-carros-e-consegue-5g-mais-rapido/",
-      "data": "2026-12-16T19:53:52+00:00"
     },
     {
       "titulo": "Google começa a exibir anúncios nos resumos de IA no Brasil",
@@ -102,48 +144,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/noticias/jogos-como-tetris-e-nethack-sabotam-ciberataques-com-ia/",
       "data": "2026-12-16T18:34:48+00:00"
-    },
-    {
-      "titulo": "O que significa smart no ar-condicionado? Veja os recursos que tornam o AC inteligente de verdade",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/responde/o-que-significa-smart-no-ar-condicionado-veja-os-recursos-que-tornam-o-ac-inteligente-de-verdade/",
-      "data": "2026-12-16T18:28:47+00:00"
-    },
-    {
-      "titulo": "Mini console retrô com jogos de Super Nintendo e 2 controles está saindo por menos de R$ 285 na Amazon",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/mini-console-retro-com-jogos-de-super-nintendo-e-2-controles-esta-saindo-por-menos-de-r-285-na-amazon/",
-      "data": "2026-12-16T18:18:28+00:00"
-    },
-    {
-      "titulo": "Smart TV TCL 55″ 4K QLED com até 120 Hz e recursos gamer cai de preço na Amazon",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/artigos/smart-tv-tcl-55-4k-qled-cai-de-preco/",
-      "data": "2026-12-16T18:07:18+00:00"
-    },
-    {
-      "titulo": "Apple adia recursos controversos de IA para o Apple Watch após preocupações com privacidade",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/apple-adia-recursos-controversos-de-ia-para-o-apple-watch-apos-preocupacoes-com-privacidade/",
-      "data": "2026-12-16T17:11:39+00:00"
-    },
-    {
-      "titulo": "LG anuncia TV gigante de 116 polegadas com “quarta cor” para oferecer imagens mais realistas",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/lg-tv-116-polegadas-com-quarta-cor/",
-      "data": "2026-12-16T17:02:18+00:00"
-    },
-    {
-      "titulo": "Salão de cabeleireiro no Japão ainda usa o lendário Apple iMac G3 de 1999 no caixa",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/imac-g3-1999-salao-cabeleireiro-japao/",
-      "data": "2026-12-16T16:57:31+00:00"
-    },
-    {
-      "titulo": "Polícia recupera dois caminhões roubados com mais de US$ 200 milhões em chips da Nvidia",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/caminhoes-200-milhoes-chips-nvidia/",
-      "data": "2026-12-16T16:40:57+00:00"
     }
   ]
 }
