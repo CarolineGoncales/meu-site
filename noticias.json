@@ -1,23 +1,113 @@
 {
-  "atualizado_em": "2026-12-16T18:29:09.272252+00:00",
+  "atualizado_em": "2026-12-17T00:28:58.772410+00:00",
   "noticias": [
+    {
+      "titulo": "Polícia recupera mais de US$ 200 milhões em chips roubados da Nvidia",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/policia-recupera-mais-de-us-200-milhoes-em-chips-roubados-da-nvidia/",
+      "data": "2026-12-16T23:28:33+00:00"
+    },
+    {
+      "titulo": "Kevin Feige abre portas para retorno de James Gunn à Marvel após saída da DC",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/kevin-feige-abre-portas-para-retorno-de-james-gunn-a-marvel-apos-saida-da-dc/",
+      "data": "2026-12-16T23:03:00+00:00"
+    },
+    {
+      "titulo": "Meta vai limitar adolescentes a 2 horas por dia no Instagram",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/meta-vai-limitar-adolescentes-a-2-horas-por-dia-no-instagram/",
+      "data": "2026-12-16T22:52:15+00:00"
+    },
+    {
+      "titulo": "Ar-condicionado inteligente: 10 modelos com Wi-Fi, IA e controle por aplicativo",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-ar-condicionado-inteligente/",
+      "data": "2026-12-16T21:45:31+00:00"
+    },
+    {
+      "titulo": "Melhor monitor portátil: 7 modelos para comprar em 2026",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-monitor-portatil/",
+      "data": "2026-12-16T21:40:33+00:00"
+    },
+    {
+      "titulo": "AMD revela falhas graves em GPUs Radeon; modelos antigos não receberão correção",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/amd-revela-falhas-graves-em-gpus-radeon-modelos-antigos-nao-receberao-correcao/",
+      "data": "2026-12-16T21:37:00+00:00"
+    },
+    {
+      "titulo": "Muse, da Meta, vai conversar por voz em português e reagir em tempo real",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/muse-da-meta-vai-conversar-por-voz-em-portugues-e-reagir-em-tempo-real/",
+      "data": "2026-12-16T21:03:04+00:00"
+    },
+    {
+      "titulo": "Por que o WhatsApp pode protagonizar a próxima transformação do varejo brasileiro",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/mercado/por-que-o-whatsapp-pode-protagonizar-a-proxima-transformacao-do-varejo-brasileiro/",
+      "data": "2026-12-16T21:00:00+00:00"
+    },
+    {
+      "titulo": "Gigantes chinesas apostam no Brasil para crescer em robô aspirador",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/gigantes-chinesas-apostam-no-brasil-para-crescer-em-robo-aspirador/",
+      "data": "2026-12-16T20:48:59+00:00"
+    },
+    {
+      "titulo": "Como hackers usam IA para roubar dados íntimos e extorquir vítimas",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/seguranca/como-hackers-usam-ia-para-roubar-dados-intimos-e-extorquir-vitimas/",
+      "data": "2026-12-16T20:10:00+00:00"
+    },
+    {
+      "titulo": "Dunesday, lançamento simultâneo de Vingadores e Duna, vai repetir o fenômeno Barbenheimer?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/dunesday-lancamento-simultaneo-de-vingadores-e-duna-vai-repetir-o-fenomeno-barbenheimer/",
+      "data": "2026-12-16T20:01:00+00:00"
+    },
+    {
+      "titulo": "SUV chinês com pegada esportiva fica no precinho em dezembro; veja condições",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/suv-chines-com-pegada-esportiva-fica-no-precinho-em-dezembro-veja-condicoes/",
+      "data": "2026-12-16T20:01:00+00:00"
+    },
+    {
+      "titulo": "LG leva tecnologia dos celulares para carros e consegue 5G mais rápido",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/telecom/lg-leva-tecnologia-dos-celulares-para-carros-e-consegue-5g-mais-rapido/",
+      "data": "2026-12-16T19:53:52+00:00"
+    },
+    {
+      "titulo": "Google começa a exibir anúncios nos resumos de IA no Brasil",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/google-comeca-a-exibir-anuncios-nos-resumos-de-ia-no-brasil/",
+      "data": "2026-12-16T19:53:14+00:00"
+    },
+    {
+      "titulo": "Amazon 12.12: Monitor gamer LG UltraGear de 144Hz com tela IPS sai por menos de R$ 600",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/amazon-12-12-monitor-gamer-lg-ultragear-de-144hz-com-tela-ips-sai-por-menos-de-r-600/",
+      "data": "2026-12-16T19:27:49+00:00"
+    },
+    {
+      "titulo": "Meta libera modo de voz do Muse para brasileiros",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/meta-libera-modo-de-voz-do-muse-para-brasileiros/",
+      "data": "2026-12-16T19:14:02+00:00"
+    },
+    {
+      "titulo": "Jogos clássicos como Tetris e Pong conseguem atrasar ciberataques conduzidos por IA",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/jogos-como-tetris-e-nethack-sabotam-ciberataques-com-ia/",
+      "data": "2026-12-16T18:34:48+00:00"
+    },
     {
       "titulo": "O que significa smart no ar-condicionado? Veja os recursos que tornam o AC inteligente de verdade",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/responde/o-que-significa-smart-no-ar-condicionado-veja-os-recursos-que-tornam-o-ac-inteligente-de-verdade/",
       "data": "2026-12-16T18:28:47+00:00"
-    },
-    {
-      "titulo": "Motorola signature 27: conheça o sistema de câmeras que conquistou 173 pontos no DXOMARK",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/publieditoriais/motorola-signature-27-conheca-o-sistema-de-cameras-que-conquistou-173-pontos-no-dxomark/",
-      "data": "2026-12-16T18:19:07+00:00"
-    },
-    {
-      "titulo": "Malas e mochilas com até 40% OFF para viajar gastando menos",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/malas-e-mochilas-com-ate-40-off-para-viajar-gastando-menos/",
-      "data": "2026-12-16T18:19:00+00:00"
     },
     {
       "titulo": "Mini console retrô com jogos de Super Nintendo e 2 controles está saindo por menos de R$ 285 na Amazon",
@@ -26,40 +116,10 @@
       "data": "2026-12-16T18:18:28+00:00"
     },
     {
-      "titulo": "Google lança IA de cibersegurança com acesso restrito",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/google-lanca-ia-de-ciberseguranca-com-acesso-restrito/",
-      "data": "2026-12-16T18:12:52+00:00"
-    },
-    {
       "titulo": "Smart TV TCL 55″ 4K QLED com até 120 Hz e recursos gamer cai de preço na Amazon",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/artigos/smart-tv-tcl-55-4k-qled-cai-de-preco/",
       "data": "2026-12-16T18:07:18+00:00"
-    },
-    {
-      "titulo": "Vivo vira o jogo contra Claro e TIM e bate recorde de portabilidade",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/telecom/vivo-vira-o-jogo-contra-claro-e-tim-e-bate-recorde-de-portabilidade/",
-      "data": "2026-12-16T18:03:26+00:00"
-    },
-    {
-      "titulo": "Claude permite criar widgets personalizados no iPhone e Android",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/claude-permite-criar-widgets-personalizados-no-iphone-e-android/",
-      "data": "2026-12-16T17:48:48+00:00"
-    },
-    {
-      "titulo": "Relógio com \"hora atômica\" e carga solar chega às lojas; veja preço",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/produtos/relogio-com-hora-atomica-e-carga-solar-chega-as-lojas-veja-preco/",
-      "data": "2026-12-16T17:35:06+00:00"
-    },
-    {
-      "titulo": "Indicado ao GOTY, 007 First Light chega de graça ao catálogo do Amazon Luna",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/indicado-ao-goty-007-first-light-chega-de-graca-ao-catalogo-do-amazon-luna/",
-      "data": "2026-12-16T17:14:00+00:00"
     },
     {
       "titulo": "Apple adia recursos controversos de IA para o Apple Watch após preocupações com privacidade",
@@ -68,22 +128,10 @@
       "data": "2026-12-16T17:11:39+00:00"
     },
     {
-      "titulo": "Windows 11 não vai mais rodar em PCs antigos com BIOS a partir de 2027",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/software/windows-11-nao-vai-mais-rodar-em-pcs-antigos-com-bios-a-partir-de-2027/",
-      "data": "2026-12-16T17:03:00+00:00"
-    },
-    {
       "titulo": "LG anuncia TV gigante de 116 polegadas com “quarta cor” para oferecer imagens mais realistas",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/tecnologia/lg-tv-116-polegadas-com-quarta-cor/",
       "data": "2026-12-16T17:02:18+00:00"
-    },
-    {
-      "titulo": "Inteligência artificial entra na lista de critérios para escolher um computador",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/inteligencia-artificial-entra-na-lista-de-criterios-para-escolher-um-computador/",
-      "data": "2026-12-16T17:00:00+00:00"
     },
     {
       "titulo": "Salão de cabeleireiro no Japão ainda usa o lendário Apple iMac G3 de 1999 no caixa",
@@ -96,60 +144,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/tecnologia/caminhoes-200-milhoes-chips-nvidia/",
       "data": "2026-12-16T16:40:57+00:00"
-    },
-    {
-      "titulo": "Homem passa 15 meses criando rack de madeira sob medida para esconder seu servidor doméstico",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/rack-madeira-impressao-3d-servidor-domestico-homelab/",
-      "data": "2026-12-16T16:33:08+00:00"
-    },
-    {
-      "titulo": "Governo sanciona novo imposto sobre big techs; veja o que muda",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/comeca-a-valer-o-novo-imposto-sobre-big-techs-veja-o-que-muda/",
-      "data": "2026-12-16T16:32:13+00:00"
-    },
-    {
-      "titulo": "Fliperama da SNK foi criado para trocar jogos fácil, mas dono passou 30 anos com os mesmos 2 cartuchos (até a placa quebrar)",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/fliperama-neo-geo-mvs-1992-30-anos-defeito-placa/",
-      "data": "2026-12-16T16:21:38+00:00"
-    },
-    {
-      "titulo": "GPT-6.3 Astra consegue adivinhar PIN do celular só de observar você digitá-lo",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/gpt-63-astra-consegue-adivinhar-pin-do-celular-so-de-observar-voce-digita-lo/",
-      "data": "2026-12-16T16:02:00+00:00"
-    },
-    {
-      "titulo": "BYD prepara ofensiva híbrida flex no Brasil para encarar Polo, Toro e Strada",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/byd-prepara-ofensiva-hibrida-flex-no-brasil-para-encarar-polo-toro-e-strada/",
-      "data": "2026-12-16T16:02:00+00:00"
-    },
-    {
-      "titulo": "Oferta relâmpago: Galaxy A57 tem queda agressiva de 53% no Mercado Livre",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/oferta-relampago-galaxy-a57-tem-queda-agressiva-de-53-no-mercado-livre/",
-      "data": "2026-12-16T15:51:50+00:00"
-    },
-    {
-      "titulo": "O que é o alerta extremo da Defesa Civil que assustou moradores de SP nesta quarta (16)?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/o-que-e-o-alerta-extremo-da-defesa-civil-que-assustou-moradores-de-sp/",
-      "data": "2026-12-16T15:44:40+00:00"
-    },
-    {
-      "titulo": "Marcas de TV rastreiam testes e mudam imagem para melhorar resultados",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/marcas-de-tv-rastreiam-testes-e-mudam-imagem-para-melhorar-resultados/",
-      "data": "2026-12-16T15:36:50+00:00"
-    },
-    {
-      "titulo": "Galaxy Book 4 com 16 GB de RAM fica 39% mais barato no Magalu",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/galaxy-book-4-com-16-gb-de-ram-fica-39-mais-barato-no-magalu/",
-      "data": "2026-12-16T15:23:51+00:00"
     }
   ]
 }
