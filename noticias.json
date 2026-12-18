@@ -1,11 +1,101 @@
 {
-  "atualizado_em": "2026-12-18T19:05:17.064504+00:00",
+  "atualizado_em": "2026-12-18T22:55:48.350828+00:00",
   "noticias": [
     {
-      "titulo": "Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
+      "titulo": "Quanto custa abastecer o carro para viajar nas férias? Faça as contas",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/quanto-custa-abastecer-o-carro-para-viajar-nas-ferias-faca-as-contas/",
+      "data": "2026-12-18T22:02:00+00:00"
+    },
+    {
+      "titulo": "Garmin Forerunner 70 tem 32% de desconto em até 10x na Amazon",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas/",
-      "data": "2026-12-18T18:59:33+00:00"
+      "link": "https://tecnoblog.net/achados/garmin-forerunner-70-tem-32-de-desconto-em-ate-10x-na-amazon/",
+      "data": "2026-12-18T21:47:58+00:00"
+    },
+    {
+      "titulo": "YouTube Music estreia novo visual com capa do álbum em tela cheia; usuários reclamam",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/youtube-music-estreia-novo-visual-com-capa-do-album-em-tela-cheia-usuarios-reclamam/",
+      "data": "2026-12-18T21:37:00+00:00"
+    },
+    {
+      "titulo": "Novo Echo Dot com Alexa sai R$ 300 mais barato em até 10x com cupom",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/novo-echo-dot-com-alexa-sai-r-300-mais-barato-em-ate-10x-com-cupom/",
+      "data": "2026-12-18T20:52:07+00:00"
+    },
+    {
+      "titulo": "Chega pro Natal: Galaxy Z Fold 8 atinge menor preço que já vimos",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/chega-pro-natal-galaxy-z-fold-8-atinge-menor-preco-que-ja-vimos/",
+      "data": "2026-12-18T20:40:43+00:00"
+    },
+    {
+      "titulo": "Melhor monitor de 27 polegadas curvo em 2026: 10 modelos para maior imersão",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/monitor-27-polegadas-curvo/",
+      "data": "2026-12-18T20:26:29+00:00"
+    },
+    {
+      "titulo": "Melhor headset em 2026: 10 modelos para trabalho ou lazer",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-headset/",
+      "data": "2026-12-18T20:14:13+00:00"
+    },
+    {
+      "titulo": "Sem esperar a Retrospectiva: Spotify testa painel com seus hábitos musicais",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/sem-esperar-a-retrospectiva-spotify-testa-painel-com-seus-habitos-musicais/",
+      "data": "2026-12-18T20:06:00+00:00"
+    },
+    {
+      "titulo": "Fiat derrete preços e vende SUV esportivo pelo valor do Hyundai i20",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/fiat-derrete-precos-e-vende-suv-esportivo-pelo-valor-do-hyundai-i20/",
+      "data": "2026-12-18T20:05:00+00:00"
+    },
+    {
+      "titulo": "PS5 vai bem e Sony não tem pressa para lançar o PS6, diz CEO",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/ps5-vai-bem-e-sony-nao-tem-pressa-para-lancar-o-ps6-diz-ceo/",
+      "data": "2026-12-18T20:02:49+00:00"
+    },
+    {
+      "titulo": "Fone da Samsung vai pausar música automaticamente se você cair no sono",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/fone-de-ouvido/fone-da-samsung-vai-pausar-musica-automaticamente-se-voce-cair-no-sono/",
+      "data": "2026-12-18T20:00:34+00:00"
+    },
+    {
+      "titulo": "IO Interactive anuncia sequência de 007 First Light e descarta Robert Pattinson",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/io-interactive-anuncia-sequencia-de-007-first-light-e-descarta-robert-pattinson/",
+      "data": "2026-12-18T19:51:00+00:00"
+    },
+    {
+      "titulo": "Logitech MX Master 3S tem 30% de desconto na Amazon: mouse ideal para quem busca conforto e produtividade",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/logitech-mx-master-3s-desconto-na-amazon-mouse-conforto-e-produtividade/",
+      "data": "2026-12-18T19:39:27+00:00"
+    },
+    {
+      "titulo": "Como ver os livros do Kindle+ (antigo Kindle Unlimited)",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/responde/como-encontrar-livros-disponiveis-do-kindle-unlimited/",
+      "data": "2026-12-18T19:34:54+00:00"
+    },
+    {
+      "titulo": "Brasileiros querem tirar o Muse do WhatsApp, mas a Meta não deixa",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/",
+      "data": "2026-12-18T19:30:00+00:00"
+    },
+    {
+      "titulo": "10 presentes de Natal que todo mundo que trabalha em home office vai querer",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/produtos/10-presentes-de-natal-que-todo-mundo-que-trabalha-em-home-office-vai-querer/",
+      "data": "2026-12-18T19:18:59+00:00"
     },
     {
       "titulo": "Xiaomi revela Redmi Note 18 Pro Max com bateria tão grande quanto o nome",
@@ -14,70 +104,16 @@
       "data": "2026-12-18T18:45:19+00:00"
     },
     {
-      "titulo": "Mudança simples no Google Planilhas economiza tempo ao revisar tabelas grandes",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/mudanca-simples-no-google-planilhas-economiza-tempo-ao-revisar-tabelas-grandes/",
-      "data": "2026-12-18T18:34:00+00:00"
-    },
-    {
-      "titulo": "7 melhores DLCs grátis nos jogos em 2026",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/melhores-dlcs-gratis-jogos-2026/",
-      "data": "2026-12-18T18:30:00+00:00"
-    },
-    {
       "titulo": "PlayStation lança trailer destacando os diversos jogos que chegam ao PS5 em 2027",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/playstation-trailer-lancaentos-2027/",
       "data": "2026-12-18T18:13:40+00:00"
     },
     {
-      "titulo": "Coifa inteligente da Xiaomi consegue detectar vazamento de gás na cozinha",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/eletro/coifa-inteligente-da-xiaomi-consegue-detectar-vazamento-de-gas-na-cozinha/",
-      "data": "2026-12-18T18:11:45+00:00"
-    },
-    {
-      "titulo": "ChatGPT chega ao Apple Watch para disputar com a Siri",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/chatgpt-chega-ao-apple-watch-para-disputar-com-a-siri/",
-      "data": "2026-12-18T18:06:25+00:00"
-    },
-    {
-      "titulo": "Furar sinal vermelho de madrugada está liberado? Veja o que depende do Senado",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/furar-sinal-vermelho-de-madrugada-esta-liberado-veja-o-que-depende-do-senado/",
-      "data": "2026-12-18T18:00:09+00:00"
-    },
-    {
-      "titulo": "Deepfakes e a crise da confiança digital: por que precisamos repensar a autenticação?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/seguranca/deepfakes-e-a-crise-da-confianca-digital-por-que-precisamos-repensar-a-autenticacao/",
-      "data": "2026-12-18T18:00:00+00:00"
-    },
-    {
       "titulo": "Estoques da RTX 5090 aumentam 10 vezes nos EUA após suspensão de vendas para China",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/tecnologia/estoques-da-rtx-5090-aumentam-10-vezes-nos-eua-apos-suspensao-de-vendas-para-china/",
       "data": "2026-12-18T17:46:20+00:00"
-    },
-    {
-      "titulo": "LG é acusada de fazer TV \"trapacear\" em testes; rivais também foram citadas",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/tv/lg-e-acusada-de-fazer-tv-trapacear-em-testes-rivais-tambem-foram-citadas/",
-      "data": "2026-12-18T17:34:44+00:00"
-    },
-    {
-      "titulo": "Apple declara mais dois iPhones oficialmente obsoletos",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/apple-declara-mais-dois-iphones-oficialmente-obsoletos/",
-      "data": "2026-12-18T17:20:42+00:00"
-    },
-    {
-      "titulo": "Anna's Archive sai do ar e anuncia provável fim após bloqueio misterioso de servidores",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/annas-archive-sai-do-ar-e-anuncia-provavel-fim-apos-bloqueio-misterioso-de-servidores/",
-      "data": "2026-12-18T17:05:00+00:00"
     },
     {
       "titulo": "007 First Light ganha descontão na Amazon após anúncio de sequência",
@@ -98,27 +134,9 @@
       "data": "2026-12-18T16:00:24+00:00"
     },
     {
-      "titulo": "Apple e Micron fecham acordo de US$ 8,5 bilhões para produzir chips nos EUA",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/apple-e-micron-fecham-acordo-de-us-85-bilhoes-para-produzir-chips-nos-eua/",
-      "data": "2026-12-18T15:59:28+00:00"
-    },
-    {
-      "titulo": "IA na matemática é eleita descoberta científica do ano",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/ia-na-matematica-e-eleita-descoberta-cientifica-do-ano/",
-      "data": "2026-12-18T15:08:27+00:00"
-    },
-    {
-      "titulo": "Motorola Razr 60 cai para menos de R$ 2.900 em até 12x na Amazon",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/motorola-razr-60-cai-para-menos-de-r-2-900-em-ate-12x-na-amazon/",
-      "data": "2026-12-18T15:05:32+00:00"
-    },
-    {
       "titulo": "Descontão! Monitor Samsung Odyssey G5 34″ com tela curva QHD e 165Hz está com 55% de desconto",
       "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/descontao-monitor-samsung-odyssey-g5-34%e2%80%b3-com-tela-curva-qhd-e-165hz-esta-com-55-de-desconto/",
+      "link": "https://www.hardware.com.br/hardware-indica/descontao-monitor-samsung-odyssey-g5-34-com-tela-curva-qhd-e-165hz-esta-com-55-de-desconto/",
       "data": "2026-12-18T15:00:59+00:00"
     },
     {
@@ -126,24 +144,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/007-first-light-tera-sequencia/",
       "data": "2026-12-18T14:48:40+00:00"
-    },
-    {
-      "titulo": "Motorola Razr 70 tem promoção histórica com cupom no Magalu",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/motorola-razr-70-tem-promocao-historica-com-cupom-no-magalu/",
-      "data": "2026-12-18T14:47:02+00:00"
-    },
-    {
-      "titulo": "Antes de Lady Gaga em The Witcher 4: relembre 12 famosos que brilharam nos games",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/artigos/lady-gaga-the-witcher-4-famosos-games/",
-      "data": "2026-12-18T14:36:43+00:00"
-    },
-    {
-      "titulo": "iPhone 16 Plus (256 GB) tem a maior queda de preço que já vimos",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/iphone-16-plus-256-gb-tem-a-maior-queda-de-preco-vista-pela-curadoria/",
-      "data": "2026-12-18T14:28:56+00:00"
     }
   ]
 }
