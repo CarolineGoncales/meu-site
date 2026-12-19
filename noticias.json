@@ -1,6 +1,72 @@
 {
-  "atualizado_em": "2026-12-19T07:07:26.163046+00:00",
+  "atualizado_em": "2026-12-19T13:25:35.311855+00:00",
   "noticias": [
+    {
+      "titulo": "Itens colecionáveis de Duna: LEGO, funko Pop!, jogos de tabuleiro e mais",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/itens-colecionaveis-de-duna-lego-funko-pop-jogos-de-tabuleiro-e-mais/",
+      "data": "2026-12-19T13:15:00+00:00"
+    },
+    {
+      "titulo": "Vale a pena comprar webcam em 2027?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/produtos/vale-a-pena-comprar-webcam-em-2027/",
+      "data": "2026-12-19T13:00:00+00:00"
+    },
+    {
+      "titulo": "Teclado retroiluminado: quando esse recurso ajuda no cotidiano?",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/dell/teclado-retroiluminado-quando-esse-recurso-ajuda-no-cotidiano/",
+      "data": "2026-12-19T12:45:57+00:00"
+    },
+    {
+      "titulo": "Conexões de um notebook compacto: o que é útil no trabalho e nos estudos?",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/dell/conexoes-de-um-notebook-compacto-o-que-e-util-no-trabalho-e-nos-estudos/",
+      "data": "2026-12-19T12:41:12+00:00"
+    },
+    {
+      "titulo": "Como escolher armazenamento para fotos, documentos e aplicativos",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/dell/como-escolher-armazenamento-para-fotos-documentos-e-aplicativos/",
+      "data": "2026-12-19T12:36:46+00:00"
+    },
+    {
+      "titulo": "O que acontece quando você marca um e-mail como spam no Gmail?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/gmail-o-que-acontece-quando-marca-email-como-spam/",
+      "data": "2026-12-19T12:30:00+00:00"
+    },
+    {
+      "titulo": "Pragmata era tão ruim nos primeiros testes que até funcionários da Capcom criticaram o jogo",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/pragmata-muito-ruim-primeiros-testes/",
+      "data": "2026-12-19T12:20:15+00:00"
+    },
+    {
+      "titulo": "Sedan da Nissan fica no precinho e custa menos que um Polo Track",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/sedan-da-nissan-fica-no-precinho-e-custa-menos-que-um-polo-track/",
+      "data": "2026-12-19T12:02:00+00:00"
+    },
+    {
+      "titulo": "5 melhores jogos exclusivos de XBOX Series para jogar agora",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/xbox-series-melhores-jogos-exclusivos-para-jogar-agora/",
+      "data": "2026-12-19T11:30:00+00:00"
+    },
+    {
+      "titulo": "Testamos o JOVI Y600 Pro: bateria gigante de 10.000 mAh compensa o preço?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/testamos-o-jovi-y600-pro-bateria-gigante-de-10000-mah-compensa-o-preco/",
+      "data": "2026-12-19T11:00:00+00:00"
+    },
+    {
+      "titulo": "Da era dos Zettaflops aos Yottaflops: o próximo salto de escala e visão da inteligência artificial",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/da-era-dos-zettaflops-aos-yottaflops-o-proximo-salto-de-escala-e-visao-da-inteligencia-artificial/",
+      "data": "2026-12-19T10:00:05+00:00"
+    },
     {
       "titulo": "Dados vazados da Gol são usados por golpistas em cobrança falsa pelo WhatsApp",
       "fonte": "Canaltech",
@@ -14,22 +80,10 @@
       "data": "2026-12-18T23:00:00+00:00"
     },
     {
-      "titulo": "Quanto custa abastecer o carro para viajar nas férias? Faça as contas",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/quanto-custa-abastecer-o-carro-para-viajar-nas-ferias-faca-as-contas/",
-      "data": "2026-12-18T22:02:00+00:00"
-    },
-    {
       "titulo": "Garmin Forerunner 70 tem 32% de desconto em até 10x na Amazon",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/achados/garmin-forerunner-70-tem-32-de-desconto-em-ate-10x-na-amazon/",
       "data": "2026-12-18T21:47:58+00:00"
-    },
-    {
-      "titulo": "YouTube Music estreia novo visual com capa do álbum em tela cheia; usuários reclamam",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/youtube-music-estreia-novo-visual-com-capa-do-album-em-tela-cheia-usuarios-reclamam/",
-      "data": "2026-12-18T21:37:00+00:00"
     },
     {
       "titulo": "Novo Echo Dot com Alexa sai R$ 300 mais barato em até 10x com cupom",
@@ -56,34 +110,10 @@
       "data": "2026-12-18T20:14:13+00:00"
     },
     {
-      "titulo": "Sem esperar a Retrospectiva: Spotify testa painel com seus hábitos musicais",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/sem-esperar-a-retrospectiva-spotify-testa-painel-com-seus-habitos-musicais/",
-      "data": "2026-12-18T20:06:00+00:00"
-    },
-    {
-      "titulo": "Fiat derrete preços e vende SUV esportivo pelo valor do Hyundai i20",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/fiat-derrete-precos-e-vende-suv-esportivo-pelo-valor-do-hyundai-i20/",
-      "data": "2026-12-18T20:05:00+00:00"
-    },
-    {
       "titulo": "PS5 vai bem e Sony não tem pressa para lançar o PS6, diz CEO",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/ps5-vai-bem-e-sony-nao-tem-pressa-para-lancar-o-ps6-diz-ceo/",
       "data": "2026-12-18T20:02:49+00:00"
-    },
-    {
-      "titulo": "Fone da Samsung vai pausar música automaticamente se você cair no sono",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/fone-de-ouvido/fone-da-samsung-vai-pausar-musica-automaticamente-se-voce-cair-no-sono/",
-      "data": "2026-12-18T20:00:34+00:00"
-    },
-    {
-      "titulo": "IO Interactive anuncia sequência de 007 First Light e descarta Robert Pattinson",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/io-interactive-anuncia-sequencia-de-007-first-light-e-descarta-robert-pattinson/",
-      "data": "2026-12-18T19:51:00+00:00"
     },
     {
       "titulo": "Logitech MX Master 3S tem 30% de desconto na Amazon: mouse ideal para quem busca conforto e produtividade",
@@ -120,30 +150,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/artigos/007-first-light-descontao-na-amazon/",
       "data": "2026-12-18T16:45:02+00:00"
-    },
-    {
-      "titulo": "Por que as placas de vídeo possuem contatos dourados e eles podem se desgastar?",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/por-que-as-placas-de-video-possuem-contatos-dourados-e-eles-podem-se-desgastar/",
-      "data": "2026-12-18T16:29:04+00:00"
-    },
-    {
-      "titulo": "LEGOs de Star Wars em promoção: Yoda, Darth Vader, R2-D2 e a Millennium Falcon para completar sua coleção",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/legos-de-star-wars-em-promocao-yoda-darth-vader-r2-d2-e-a-millennium-falcon-para-completar-sua-colecao/",
-      "data": "2026-12-18T16:00:24+00:00"
-    },
-    {
-      "titulo": "Descontão! Monitor Samsung Odyssey G5 34″ com tela curva QHD e 165Hz está com 55% de desconto",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/descontao-monitor-samsung-odyssey-g5-34-com-tela-curva-qhd-e-165hz-esta-com-55-de-desconto/",
-      "data": "2026-12-18T15:00:59+00:00"
-    },
-    {
-      "titulo": "007 First Light terá sequência após vender mais de 5 milhões de cópias",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/007-first-light-tera-sequencia/",
-      "data": "2026-12-18T14:48:40+00:00"
     }
   ]
 }
