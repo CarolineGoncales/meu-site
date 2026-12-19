@@ -1,6 +1,48 @@
 {
-  "atualizado_em": "2026-12-19T17:44:16.346424+00:00",
+  "atualizado_em": "2026-12-19T20:38:39.531022+00:00",
   "noticias": [
+    {
+      "titulo": "\"Família X\" irá muito além do Argo no Brasil; saiba o que vem por aí",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/familia-x-ira-muito-alem-do-argo-no-brasil-saiba-o-que-vem-por-ai/",
+      "data": "2026-12-19T20:02:00+00:00"
+    },
+    {
+      "titulo": "ChatGPT: como desativar a troca automática de modelos e monitorar seu limite de uso",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/chatgpt-como-desativar-troca-automatica-de-modelos-monitorar-limite-uso/",
+      "data": "2026-12-19T19:30:00+00:00"
+    },
+    {
+      "titulo": "Lossless Scaling ganha nova versão do Frame Generation que promete reduzir ghosting e artefatos nos jogos",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/lossless-scaling-3-3-lsfg-4-0-frame-generation/",
+      "data": "2026-12-19T19:25:38+00:00"
+    },
+    {
+      "titulo": "Ainda vale a pena comprar Galaxy Watch 8 Classic em 2026? Veja quanto pagar",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartwatch/ainda-vale-a-pena-comprar-galaxy-watch-8-classic-em-2026-veja-quanto-pagar/",
+      "data": "2026-12-19T19:00:00+00:00"
+    },
+    {
+      "titulo": "O que é o Infinity Vision nos cinemas?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/o-que-e-o-infinity-vision-nos-cinemas/",
+      "data": "2026-12-19T18:30:00+00:00"
+    },
+    {
+      "titulo": "Como acontece o burn-in em monitores OLED e como evitá-lo?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/burn-in-monitores-como-acontece-como-evitar/",
+      "data": "2026-12-19T18:00:00+00:00"
+    },
+    {
+      "titulo": "GeForce NOW será o primeiro serviço de cloud gaming a ter suporte ao HDR10+",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/geforce-now-primeiro-servico-cloud-gaming-hdr10-gaming/",
+      "data": "2026-12-19T17:59:49+00:00"
+    },
     {
       "titulo": "Regulação dos streamings pode deixar Netflix, Prime Video e Disney+ mais caros?",
       "fonte": "Canaltech",
@@ -26,12 +68,6 @@
       "data": "2026-12-19T16:19:19+00:00"
     },
     {
-      "titulo": "Fabricante chinesa que \"sumiu\" do Brasil prepara surpresa no mercado de elétricos",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/fabricante-chinesa-que-sumiu-do-brasil-prepara-surpresa-no-mercado-de-eletricos/",
-      "data": "2026-12-19T16:05:05+00:00"
-    },
-    {
       "titulo": "Após quase 3 anos parada, fábrica brasileira de chips em Porto Alegre será reativada para produzir semicondutores de carros elétricos",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/noticia/fabrica-brasileira-chips-ceitec-carbeto-silicio-carros-eletricos/",
@@ -50,12 +86,6 @@
       "data": "2026-12-19T15:30:33+00:00"
     },
     {
-      "titulo": "Brasil não deveria ter pressa para implementar o 6G, diz MediaTek",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/telecom/brasil-nao-deveria-ter-pressa-para-implementar-o-6g-diz-mediatek/",
-      "data": "2026-12-19T15:00:00+00:00"
-    },
-    {
       "titulo": "Gigabyte revela placa-mãe com acabamento em madeira e três conectores de energia para os futuros processadores Intel",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/noticias/gigabyte-z990-aero-wood-intel-nova-lake/",
@@ -66,36 +96,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/hardware-indica/dualsense-do-wolverine-esta-com-desconto-na-amazon-nas-versoes-amarela-e-adamantium/",
       "data": "2026-12-19T14:30:25+00:00"
-    },
-    {
-      "titulo": "Homem monta PC com 8 placas de vídeo para rodar IA e precisa instalar um exaustor para lidar com o calor",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/pc-8-rtx-pro-6000-768-gb-vram-ia/",
-      "data": "2026-12-19T14:30:17+00:00"
-    },
-    {
-      "titulo": "Windows gamer: O que realmente funciona na hora de otimizar o SO",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/windows-gamer-como-otimizar-sistema-operacional/",
-      "data": "2026-12-19T14:30:00+00:00"
-    },
-    {
-      "titulo": "Como usar o Muse para as compras da Ceia de Natal e Ano Novo",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/como-usar-o-muse-para-as-compras-da-ceia-de-natal-e-ano-novo/",
-      "data": "2026-12-19T14:00:00+00:00"
-    },
-    {
-      "titulo": "5 livros de receitas inspirados no mundo geek: conheça os sabores de Stardew Valley, One Piece, Estudios Ghibli e mais!",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/5-livros-de-receitas-inspirados-no-mundo-geek-conheca-os-sabores-de-stardew-valley-one-piece-estudios-ghibli-e-mais/",
-      "data": "2026-12-19T13:30:39+00:00"
-    },
-    {
-      "titulo": "O Senhor dos Anéis: A Sociedade do Anel volta ao top 10 de sucesso no streaming",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/o-senhor-dos-aneis-a-sociedade-do-anel-volta-ao-top-10-de-sucesso-no-streaming/",
-      "data": "2026-12-19T13:30:00+00:00"
     },
     {
       "titulo": "Garmin Forerunner 70 tem 32% de desconto em até 10x na Amazon",
