@@ -1,6 +1,48 @@
 {
-  "atualizado_em": "2026-12-20T18:57:41.346313+00:00",
+  "atualizado_em": "2026-12-20T22:02:58.646275+00:00",
   "noticias": [
+    {
+      "titulo": "Quanto custaria um Dodge Journey hoje, com a inflação?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/quanto-custaria-um-dodge-journey-hoje-com-a-inflacao/",
+      "data": "2026-12-20T22:01:00+00:00"
+    },
+    {
+      "titulo": "30 achadinhos tech para casa, carro e escritório que valem conhecer",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/produtos/30-achadinhos-tech-para-casa-carro-e-escritorio-que-valem-conhecer/",
+      "data": "2026-12-20T21:00:00+00:00"
+    },
+    {
+      "titulo": "5 mitos sobre recarga de carros elétricos que podem custar caro",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/5-mitos-sobre-recarga-de-carros-eletricos-que-podem-custar-caro/",
+      "data": "2026-12-20T20:01:00+00:00"
+    },
+    {
+      "titulo": "CEO da Sony alerta que a IA pode tornar os conteúdos cada vez mais genéricos",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/ceo-sony-alerta-sobre-ia/",
+      "data": "2026-12-20T19:43:38+00:00"
+    },
+    {
+      "titulo": "Claude Duet vs. ChatGPT Dots: qual agente pessoal de IA é melhor?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/claude-duet-vs-chatgpt-dots-qual-agente-pessoal-ia-e-melhor/",
+      "data": "2026-12-20T19:30:04+00:00"
+    },
+    {
+      "titulo": "Crise de memória leva fabricante japonesas a vender PCs gamer novos com RAM recondicionada",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/pc-gamer-novo-com-ram-recondicionada-fabricante-japonesa-escassez/",
+      "data": "2026-12-20T19:12:40+00:00"
+    },
+    {
+      "titulo": "7 tecnologias que podem fazer você descobrir uma nova paixão ou hobby em 2027",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/produtos/tecnologias-que-podem-fazer-voce-descobrir-uma-nova-paixaohobby-em-2027/",
+      "data": "2026-12-20T19:00:04+00:00"
+    },
     {
       "titulo": "10 jogos que podiam ter chegado ao Nintendo Switch 2 em 2026",
       "fonte": "Canaltech",
@@ -26,28 +68,16 @@
       "data": "2026-12-20T17:16:39+00:00"
     },
     {
-      "titulo": "5 erros ao escolher ar-condicionado que podem sair caros na conta de luz",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/eletro/5-erros-ao-escolher-ar-condicionado-que-podem-sair-caros-na-conta-de-luz/",
-      "data": "2026-12-20T17:00:00+00:00"
-    },
-    {
       "titulo": "The Witcher 4 não vai diminuir a importância de Geralt para valorizar Ciri, garante CD Projekt Red",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/the-witcher-4-nao-importancia-de-geralt/",
       "data": "2026-12-20T16:52:12+00:00"
     },
     {
-      "titulo": "10 novidades que chegaram ao WhatsApp em 2026",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/whatsapp-novidades-lancadas-em-2026/",
-      "data": "2026-12-20T16:30:05+00:00"
-    },
-    {
-      "titulo": "SUV médio da Volkswagen fica \"no precinho\" e sai mais barato que Renault Kardian",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/suv-medio-da-volkswagen-fica-no-precinho-e-sai-mais-barato-que-renault-kardian/",
-      "data": "2026-12-20T16:02:00+00:00"
+      "titulo": "Até 66% de desconto! Galaxy Watch 8 despenca e coloca o modelo no topo do custo-benefício",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/artigos/55-de-desconto-galaxy-watch-8-despenca-e-coloca-o-modelo-no-topo-do-custo-beneficio/",
+      "data": "2026-12-20T16:00:53+00:00"
     },
     {
       "titulo": "Doom em um interruptor de luz? Modder consegue o feito com Android de 2014",
@@ -66,36 +96,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/hardware-indica/headset-xbox-edicao-limitada-forza-horizon-6-com-desconto-pintura-automotiva-resina-translucida-e-audio-espacial-na-sua-cabeca/",
       "data": "2026-12-20T15:30:05+00:00"
-    },
-    {
-      "titulo": "LEGO Pokémon com Venusaur, Charizard e Blastoise entra em oferta com 33% de desconto na Amazon",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/lego-pokemon-com-venusaur-charizard-e-blastoise-entra-em-oferta/",
-      "data": "2026-12-20T15:25:04+00:00"
-    },
-    {
-      "titulo": "Por que os chips da MediaTek ainda sofrem preconceito no Brasil?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/por-que-os-chips-da-mediatek-ainda-sofrem-preconceito-no-brasil/",
-      "data": "2026-12-20T15:00:00+00:00"
-    },
-    {
-      "titulo": "Próximo jogo dos criadores de Clair Obscur: Expedition 33 pode ter a Lua como cenário",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/clair-obscur-expedition-33-proximo-jogo/",
-      "data": "2026-12-20T14:34:29+00:00"
-    },
-    {
-      "titulo": "GTA 6 Online: quando o modo multiplayer vai estrear e o que já sabemos",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/gta-6-online-quando-estrear-o-que-ja-sabemos/",
-      "data": "2026-12-20T14:30:00+00:00"
-    },
-    {
-      "titulo": "Ator de Saros cogita abandonar os games devido à toxicidade dos jogadores: “Não gosto da comunidade”",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/ator-saros-abandonar-os-games-toxicidade/",
-      "data": "2026-12-20T13:32:29+00:00"
     },
     {
       "titulo": "Garmin Forerunner 70 tem 32% de desconto em até 10x na Amazon",
