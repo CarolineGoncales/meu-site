@@ -1,6 +1,12 @@
 {
-  "atualizado_em": "2026-12-21T23:41:33.860222+00:00",
+  "atualizado_em": "2026-12-22T04:36:10.801939+00:00",
   "noticias": [
+    {
+      "titulo": "Melhor monitor de 32 polegadas: 10 opções para comprar em 2026",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-monitor-32-polegadas/",
+      "data": "2026-12-21T23:42:35+00:00"
+    },
     {
       "titulo": "Ar-condicionado Samsung de 12.000 BTUs está mais barato no Mercado Livre",
       "fonte": "Tecnoblog",
@@ -108,12 +114,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/noticias/lixo-eletronico-placas-de-video-processadores-descartados/",
       "data": "2026-12-21T17:15:27+00:00"
-    },
-    {
-      "titulo": "ChatGPT repete Gemini e ganha vídeo no modo Live",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/chatgpt-repete-gemini-e-ganha-video-no-modo-live/",
-      "data": "2026-12-21T16:51:56+00:00"
     },
     {
       "titulo": "Homem transforma Raspberry Pi lançado há 14 anos em central de monitoramento para sua rede",
