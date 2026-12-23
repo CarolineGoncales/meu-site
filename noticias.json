@@ -1,6 +1,12 @@
 {
-  "atualizado_em": "2026-12-22T23:55:09.981173+00:00",
+  "atualizado_em": "2026-12-23T03:48:45.941517+00:00",
   "noticias": [
+    {
+      "titulo": "Amazon, Meli, Shopee e mais lojas têm 48 horas para derrubar anúncios",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/amazon-meli-shopee-e-mais-lojas-tem-48-horas-para-derrubar-anuncios/",
+      "data": "2026-12-23T03:32:19+00:00"
+    },
     {
       "titulo": "Chevrolet quer picape entre Montana e S10 para encarar Toro e Mako",
       "fonte": "Canaltech",
@@ -132,12 +138,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/hardware-indica/nao-perde-gopro-hero13-black-com-kit-de-acessorios-esta-com-16-de-desconto/",
       "data": "2026-12-22T16:00:28+00:00"
-    },
-    {
-      "titulo": "Samsung lança chip Exynos 2700, cotado para o Galaxy S27",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/samsung-lanca-chip-exynos-2700-cotado-para-o-galaxy-s27/",
-      "data": "2026-12-22T15:58:41+00:00"
     },
     {
       "titulo": "Monitor gamer LG UltraGear 24″ com 180Hz aparece em promoção por menos de R$665",
