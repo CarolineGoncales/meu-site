@@ -1,29 +1,113 @@
 {
-  "atualizado_em": "2026-12-23T18:00:03.524932+00:00",
+  "atualizado_em": "2026-12-23T22:37:59.806040+00:00",
   "noticias": [
     {
-      "titulo": "Não sabe qual carro comprar? IA gratuita ajuda na escolha",
+      "titulo": "Toyota derruba preços da nova Hilux mas não para todo mundo; confira",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/nao-sabe-qual-carro-comprar-ia-gratuita-ajuda-na-escolha/",
-      "data": "2026-12-23T17:57:00+00:00"
+      "link": "https://canaltech.com.br/carros/toyota-derruba-precos-da-nova-hilux-mas-nao-para-todo-mundo-confira/",
+      "data": "2026-12-23T22:02:00+00:00"
     },
     {
-      "titulo": "Sony pode usar IA para antecipar comandos no PlayStation",
+      "titulo": "Da conectividade à inteligência: Wi-Fi abraça a IA",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/da-conectividade-a-inteligencia-wi-fi-abraca-a-ia/",
+      "data": "2026-12-23T22:00:00+00:00"
+    },
+    {
+      "titulo": "Custo-benefício: Soundbar LG de 300 W com IA tem melhor preço no Meli",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/sony-pode-usar-ia-para-antecipar-comandos-no-playstation/",
-      "data": "2026-12-23T17:56:29+00:00"
+      "link": "https://tecnoblog.net/achados/custo-beneficio-soundbar-lg-de-300-w-com-ia-tem-melhor-preco-no-meli/",
+      "data": "2026-12-23T21:33:33+00:00"
     },
     {
-      "titulo": "Samsung e TCL preparam \"guerra das TVs\" para janeiro; veja o que esperar",
+      "titulo": "Microsoft quer que você compartilhe senhas e histórico do Edge com o Copilot",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/tv/samsung-e-tcl-preparam-guerra-das-tvs-para-janeiro-veja-o-que-esperar/",
-      "data": "2026-12-23T17:25:20+00:00"
+      "link": "https://canaltech.com.br/software/microsoft-quer-que-voce-compartilhe-senhas-e-historico-do-edge-com-o-copilot/",
+      "data": "2026-12-23T21:30:00+00:00"
     },
     {
-      "titulo": "Brasil atinge marca histórica em vendas de carros após 12 anos",
+      "titulo": "10 jogos antigos que continuam mais bonitos que os atuais",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/brasil-atinge-marca-historica-em-vendas-de-carros-apos-12-anos/",
-      "data": "2026-12-23T17:20:00+00:00"
+      "link": "https://canaltech.com.br/games/10-jogos-antigos-que-continuam-mais-bonitos-que-os-atuais/",
+      "data": "2026-12-23T21:23:00+00:00"
+    },
+    {
+      "titulo": "Soundbar Samsung 300 W sai por menos de R$ 1.000 em promoção",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/soundbar-samsung-300-w-sai-por-menos-de-r-1-000-em-promocao/",
+      "data": "2026-12-23T21:09:10+00:00"
+    },
+    {
+      "titulo": "Lenovo IdeaPad Slim 3i cai 36% para quem busca notebook bom e barato",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/lenovo-ideapad-slim-3i-cai-36-para-quem-busca-notebook-bom-e-barato/",
+      "data": "2026-12-23T20:38:14+00:00"
+    },
+    {
+      "titulo": "Claro, TIM e Vivo reforçam redes para as festas de fim de ano",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/claro-tim-e-vivo-reforcam-redes-para-as-festas-de-fim-de-ano/",
+      "data": "2026-12-23T20:31:25+00:00"
+    },
+    {
+      "titulo": "Novo modelo do Claude bloqueia problemas matemáticos complexos para evitar quebra de criptografia",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/claude-opus-5-6-censura-matematica-inutil-pesquisadores/",
+      "data": "2026-12-23T20:18:00+00:00"
+    },
+    {
+      "titulo": "Samsung prepara celular para mergulhos que pode dispensar câmera de ação",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/samsung-prepara-celular-para-mergulhos-que-pode-dispensar-camera-de-acao/",
+      "data": "2026-12-23T20:09:31+00:00"
+    },
+    {
+      "titulo": "Claude vai lembrar informações de login; entenda possíveis riscos",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/claude-vai-lembrar-informacoes-de-login-entenda-possiveis-riscos/",
+      "data": "2026-12-23T20:03:00+00:00"
+    },
+    {
+      "titulo": "Novo iPhone Duo terá mudança no design, diz leaker; veja o que deve mudar",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/novo-iphone-duo-tera-mudanca-no-design-diz-leaker-veja-o-que-deve-mudar/",
+      "data": "2026-12-23T20:02:51+00:00"
+    },
+    {
+      "titulo": "Galaxy Buds 3 FE sai quase pela metade do preço em oferta de fim de ano",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/galaxy-buds-3-fe-sai-quase-pela-metade-do-preco-em-oferta-de-fim-de-ano/",
+      "data": "2026-12-23T20:02:14+00:00"
+    },
+    {
+      "titulo": "Quais carros a Renault vai lançar no Brasil em 2027?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/quais-carros-a-renault-vai-lancar-no-brasil-em-2027/",
+      "data": "2026-12-23T20:02:00+00:00"
+    },
+    {
+      "titulo": "Calor faz venda de ar-condicionado saltar 85% na web; buscas sobem 30%",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/calor-faz-venda-de-ar-condicionado-saltar-85-na-web-buscas-sobem-30/",
+      "data": "2026-12-23T19:16:22+00:00"
+    },
+    {
+      "titulo": "Sony patenteia controle de PlayStation com IA capaz de antecipar pressionamentos de botões",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/controle-playstation-com-ia-inputs-antes-pressionar-botoes/",
+      "data": "2026-12-23T18:57:59+00:00"
+    },
+    {
+      "titulo": "Governo lança plataforma gratuita para encontrar editais de pesquisa",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/governo-lanca-plataforma-gratuita-para-encontrar-editais-de-pesquisa/",
+      "data": "2026-12-23T18:36:35+00:00"
+    },
+    {
+      "titulo": "Melhor monitor OLED: 10 modelos para comprar em 2026",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-monitor-oled/",
+      "data": "2026-12-23T18:22:03+00:00"
     },
     {
       "titulo": "Esses são os 10 piores jogos do ano, segundo as avaliações do Metacritic",
@@ -32,28 +116,10 @@
       "data": "2026-12-23T17:15:05+00:00"
     },
     {
-      "titulo": "O que é o Google Antigravity? Saiba o que a plataforma de agentes de IA consegue fazer",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-o-google-antigravity-saiba-o-que-a-plataforma-de-agentes-de-ia-consegue-fazer/",
-      "data": "2026-12-23T17:00:00+00:00"
-    },
-    {
-      "titulo": "Ator de GTA 6 revela ameaças de morte de fãs por causa de Lucia",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/ator-de-gta-6-revela-ameacas-de-morte-de-fas-por-causa-de-lucia/",
-      "data": "2026-12-23T16:48:00+00:00"
-    },
-    {
-      "titulo": "Melhor monitor IPS em 2026: 10 modelos para comprar",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/guias/melhor-monitor-ips/",
-      "data": "2026-12-23T16:45:58+00:00"
-    },
-    {
-      "titulo": "Em até 10x: iPad Pro 13” com chip M4 tem 41% OFF no Mercado Livre",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/em-ate-10x-ipad-pro-13-com-chip-m4-tem-41-off-no-mercado-livre/",
-      "data": "2026-12-23T16:16:32+00:00"
+      "titulo": "Este raro PS1 preto foi lançado pela Sony em 1996 para quem sonhava em desenvolver jogos; conheça sua história",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/ps1-net-yaroze-playstation-preto/",
+      "data": "2026-12-23T16:00:10+00:00"
     },
     {
       "titulo": "WAP Climatizador de Ar com 21% de desconto: vento geladinho em qualquer lugar",
@@ -74,76 +140,10 @@
       "data": "2026-12-23T15:59:09+00:00"
     },
     {
-      "titulo": "Esses foram os 10 carros mais roubados de 2026 em São Paulo",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/esses-foram-os-10-carros-mais-roubados-de-2026-em-sao-paulo/",
-      "data": "2026-12-23T15:54:00+00:00"
-    },
-    {
       "titulo": "Após sucesso de Crimson Desert, Pearl Abyss prepara até quatro novos jogos, incluindo um MMO",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/crimson-desert-pearl-abyss-quatro-novos-jogos/",
       "data": "2026-12-23T15:44:23+00:00"
-    },
-    {
-      "titulo": "Google admite que IA reduz acessos a sites e depois apaga post",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/internet-e-redes-sociais/google-admite-que-ia-reduz-acessos-a-sites-e-depois-apaga-post/",
-      "data": "2026-12-23T15:40:00+00:00"
-    },
-    {
-      "titulo": "The Legend of Zelda: Ocarina of Time edição limitada com desconto! Garanta sua versão de colecionador com capa Foil antes que acabe!",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/the-legend-of-zelda-ocarina-of-time-edicao-limitada-garanta-sua-versao-de-colecionador-com-capa-foil-antes-que-acabe/",
-      "data": "2026-12-23T15:30:06+00:00"
-    },
-    {
-      "titulo": "Daniel Radcliffe descarta voltar como Harry Potter: \"Não tenho vontade\"",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/daniel-radcliffe-descarta-voltar-como-harry-potter-nao-tenho-vontade/",
-      "data": "2026-12-23T15:24:00+00:00"
-    },
-    {
-      "titulo": "Smart TV Samsung OLED 55” de 120 Hz registra 32% OFF no Magazine Luiza",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/smart-tv-samsung-oled-55-de-120-hz-registra-32-off-no-magazine-luiza/",
-      "data": "2026-12-23T15:08:16+00:00"
-    },
-    {
-      "titulo": "Samsung Odyssey G5 27″ por R$954: mais imersão com tela curva QHD e 165Hz",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/samsung-odyssey-g5-27-com-24-off-mais-imersao-com-tela-curva-qhd-e-165hz/",
-      "data": "2026-12-23T15:00:06+00:00"
-    },
-    {
-      "titulo": "Lançamento: Garmin Forerunner 170 para corrida atinge 32% OFF no Meli",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/lancamento-garmin-forerunner-170-para-corrida-atinge-32-off-no-meli/",
-      "data": "2026-12-23T14:49:03+00:00"
-    },
-    {
-      "titulo": "Homem ganha 6 Raspberry Pi com apenas 1 GB de RAM cada e decidiu montar um cluster de servidores em casa",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/cluster-6-raspberry-pi-kubernetes/",
-      "data": "2026-12-23T14:30:40+00:00"
-    },
-    {
-      "titulo": "Claude copia ChatGPT e agora salva senhas de sites",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/claude-copia-chatgpt-e-agora-salva-senhas-de-sites/",
-      "data": "2026-12-23T14:28:06+00:00"
-    },
-    {
-      "titulo": "Chefe da Samsung revela planos para priorizar atuais donos de Galaxy",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/chefe-da-samsung-revela-planos-para-priorizar-atuais-donos-de-galaxy/",
-      "data": "2026-12-23T14:13:08+00:00"
-    },
-    {
-      "titulo": "49% OFF: Galaxy Watch 9 LTE (44 mm) tem melhor preço já visto no Magalu",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/49-off-galaxy-watch-9-lte-44-mm-tem-melhor-preco-ja-visto-no-magalu/",
-      "data": "2026-12-23T13:42:14+00:00"
     }
   ]
 }
