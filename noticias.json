@@ -1,6 +1,12 @@
 {
-  "atualizado_em": "2026-12-23T03:48:45.941517+00:00",
+  "atualizado_em": "2026-12-23T11:00:17.037842+00:00",
   "noticias": [
+    {
+      "titulo": "Não saia de férias antes de verificar esses 5 itens no carro",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/nao-saia-de-ferias-antes-de-verificar-esses-5-itens-no-carro/",
+      "data": "2026-12-23T09:57:00+00:00"
+    },
     {
       "titulo": "Amazon, Meli, Shopee e mais lojas têm 48 horas para derrubar anúncios",
       "fonte": "Tecnoblog",
@@ -96,12 +102,6 @@
       "fonte": "Canaltech",
       "link": "https://canaltech.com.br/games/super-mario-galaxy-2-ganha-port-nativo-para-pc-com-path-tracing-e-ultrawide/",
       "data": "2026-12-22T18:21:00+00:00"
-    },
-    {
-      "titulo": "Volkswagen lança sedan elétrico \"no precinho\", e com autonomia gigante",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/volkswagen-lanca-sedan-eletrico-no-precinho-e-com-autonomia-gigante/",
-      "data": "2026-12-22T18:13:00+00:00"
     },
     {
       "titulo": "Galaxy Z Flip 7 (256 GB) tem preço similar ao da Black November na Amazon",
