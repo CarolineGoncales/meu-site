@@ -1,149 +1,149 @@
 {
-  "atualizado_em": "2026-12-24T09:42:56.117438+00:00",
+  "atualizado_em": "2026-12-24T16:54:12.718676+00:00",
   "noticias": [
+    {
+      "titulo": "Como montar um karaokê em casa: JBL PartyBox Encore Essential 2 com 31% OFF já vem com dois microfones",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/como-montar-um-karaoke-em-casa-jbl-partybox-encore-essential-2-com-37-off-ja-vem-com-dois-microfones/",
+      "data": "2026-12-24T16:00:25+00:00"
+    },
+    {
+      "titulo": "7 consoles temáticos de Zelda mais bonitos",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/consoles-tematicos-zelda-mais-bonitos/",
+      "data": "2026-12-24T16:00:00+00:00"
+    },
+    {
+      "titulo": "Jogadores podem “sentir prazer” ao serem perseguidos por inimigos, aponta estudo",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/prazer-perseguidos-por-inimigos/",
+      "data": "2026-12-24T15:59:15+00:00"
+    },
+    {
+      "titulo": "Ar-condicionado Midea de 9.000 BTUs entra em oferta para o verão",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/ar-condicionado-midea-de-9-000-btus-entra-em-oferta-para-o-verao/",
+      "data": "2026-12-24T15:50:35+00:00"
+    },
+    {
+      "titulo": "The Witcher 4 quer “evitar os erros” que marcaram o lançamento de Cyberpunk 2077",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/the-witcher-4-quer-evitar-os-erros/",
+      "data": "2026-12-24T15:44:01+00:00"
+    },
+    {
+      "titulo": "Headphones i2GO em promoção: Bass 300 e 500 com até 40% e 42% de desconto",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/headphones-i2go-em-promocao-bass-300-e-500-com-ate-40-de-desconto/",
+      "data": "2026-12-24T15:30:48+00:00"
+    },
+    {
+      "titulo": "Comprador cai em golpe ao adquirir SSD NVMe de 4 TB; até benchmarks foram enganados",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/golpe-adquirir-ssd-falso/",
+      "data": "2026-12-24T15:08:43+00:00"
+    },
+    {
+      "titulo": "Posso dirigir com o porta-malas aberto? Veja o que diz a lei",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/posso-dirigir-com-o-porta-malas-aberto-veja-o-que-diz-a-lei/",
+      "data": "2026-12-24T15:04:00+00:00"
+    },
+    {
+      "titulo": "Base de carregamento Dualsense por menos de R$180: o acessório indispensável para quem tem PS5",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/base-de-carregamento-dualsense-o-acessorio-indispensavel-para-quem-tem-ps5/",
+      "data": "2026-12-24T15:00:03+00:00"
+    },
+    {
+      "titulo": "Ar-condicionado com IA já é mais buscado que modelo com Alexa",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/ar-condicionado-com-ia-ja-e-mais-buscado-que-modelo-com-alexa/",
+      "data": "2026-12-24T14:50:31+00:00"
+    },
+    {
+      "titulo": "Homem mostra a qualidade impressionante de uma TV de tubo da Panasonic rodando um clássico da SNK de 1998",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/tv-tubo-panasonic-neo-geo-snk/",
+      "data": "2026-12-24T14:39:40+00:00"
+    },
+    {
+      "titulo": "Para gamers: Acer Nitro V15 com GPU dedicada cai de preço na Amazon",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/para-gamers-acer-nitro-v15-com-gpu-dedicada-cai-de-preco-na-amazon/",
+      "data": "2026-12-24T14:39:07+00:00"
+    },
+    {
+      "titulo": "Melhor monitor 240 Hz: 10 opções para seu setup em 2027",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-monitor-240-hz/",
+      "data": "2026-12-24T14:33:12+00:00"
+    },
+    {
+      "titulo": "WhatsApp começa a adotar criptografia pós-quântica",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/whatsapp-comeca-a-liberar-criptografia-pos-quantica-para-mensagens/",
+      "data": "2026-12-24T14:25:54+00:00"
+    },
+    {
+      "titulo": "Fim do VODKA: criador de um dos ports não oficiais de GTA 6 para PC encerra projeto após pressão da Take-Two",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/gta-6-pc-vodka-descontinuado/",
+      "data": "2026-12-24T14:19:11+00:00"
+    },
+    {
+      "titulo": "Aproveite: Galaxy Watch Ultra 2 pela metade do preço em até 10x sem juros",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/aproveite-galaxy-watch-ultra-2-pela-metade-do-preco-em-ate-10x-sem-juros/",
+      "data": "2026-12-24T14:07:05+00:00"
+    },
+    {
+      "titulo": "10 presentes de amigo secreto até R$ 100 para fugir de canecas e meias",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/produtos/10-presentes-de-amigo-secreto-ate-r-100-para-fugir-de-canecas-e-meias/",
+      "data": "2026-12-24T14:00:00+00:00"
+    },
+    {
+      "titulo": "Monitor para designer: 10 modelos para edição gráfica em 2027",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/monitor-para-designer/",
+      "data": "2026-12-24T13:46:07+00:00"
+    },
+    {
+      "titulo": "Melhor monitor AOC em 2027: 10 opções para comprar",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-monitor-aoc/",
+      "data": "2026-12-24T13:37:17+00:00"
+    },
+    {
+      "titulo": "O que é plus addressing? Entenda como funcionam e aprenda a usar os apelidos do Gmail",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/internet-e-redes-sociais/gmail-o-que-e-plus-addressing-como-funciona/",
+      "data": "2026-12-24T13:00:00+00:00"
+    },
+    {
+      "titulo": "8 achadinhos tech da Xiaomi para dar de presente no Natal",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/produtos/8-achadinhos-tech-da-xiaomi-para-dar-de-presente-no-natal/",
+      "data": "2026-12-24T12:00:04+00:00"
+    },
+    {
+      "titulo": "10 animes de 2026 para você aproveitar antes do fim de ano",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/animes-imperdiveis-assistir-antes-fim-de-2026/",
+      "data": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "titulo": "Esqueceu o presente de Natal? Veja 7 ideias para quem ama carros",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/esqueceu-o-presente-de-natal-veja-7-ideias-para-quem-ama-carros/",
+      "data": "2026-12-24T10:05:03+00:00"
+    },
     {
       "titulo": "12 presentes feitos em impressora 3D para fugir do óbvio no Natal",
       "fonte": "Canaltech",
       "link": "https://canaltech.com.br/produtos/12-presentes-feitos-em-impressora-3d-para-fugir-do-obvio-no-natal/",
       "data": "2026-12-24T09:00:00+00:00"
-    },
-    {
-      "titulo": "Por que Vingadores: Guerras Secretas é a oportunidade ideal para reiniciar o MCU?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/por-que-vingadores-guerras-secretas-e-a-oportunidade-ideal-para-reiniciar-o-mcu/",
-      "data": "2026-12-23T22:47:00+00:00"
-    },
-    {
-      "titulo": "Toyota derruba preços da nova Hilux mas não para todo mundo; confira",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/toyota-derruba-precos-da-nova-hilux-mas-nao-para-todo-mundo-confira/",
-      "data": "2026-12-23T22:02:00+00:00"
-    },
-    {
-      "titulo": "Da conectividade à inteligência: Wi-Fi abraça a IA",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/da-conectividade-a-inteligencia-wi-fi-abraca-a-ia/",
-      "data": "2026-12-23T22:00:00+00:00"
-    },
-    {
-      "titulo": "Custo-benefício: Soundbar LG de 300 W com IA tem melhor preço no Meli",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/custo-beneficio-soundbar-lg-de-300-w-com-ia-tem-melhor-preco-no-meli/",
-      "data": "2026-12-23T21:33:33+00:00"
-    },
-    {
-      "titulo": "Microsoft quer que você compartilhe senhas e histórico do Edge com o Copilot",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/software/microsoft-quer-que-voce-compartilhe-senhas-e-historico-do-edge-com-o-copilot/",
-      "data": "2026-12-23T21:30:00+00:00"
-    },
-    {
-      "titulo": "10 jogos antigos que continuam mais bonitos que os atuais",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/10-jogos-antigos-que-continuam-mais-bonitos-que-os-atuais/",
-      "data": "2026-12-23T21:23:00+00:00"
-    },
-    {
-      "titulo": "Soundbar Samsung 300 W sai por menos de R$ 1.000 em promoção",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/soundbar-samsung-300-w-sai-por-menos-de-r-1-000-em-promocao/",
-      "data": "2026-12-23T21:09:10+00:00"
-    },
-    {
-      "titulo": "Lenovo IdeaPad Slim 3i cai 36% para quem busca notebook bom e barato",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/lenovo-ideapad-slim-3i-cai-36-para-quem-busca-notebook-bom-e-barato/",
-      "data": "2026-12-23T20:38:14+00:00"
-    },
-    {
-      "titulo": "Claro, TIM e Vivo reforçam redes para as festas de fim de ano",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/claro-tim-e-vivo-reforcam-redes-para-as-festas-de-fim-de-ano/",
-      "data": "2026-12-23T20:31:25+00:00"
-    },
-    {
-      "titulo": "Novo modelo do Claude bloqueia problemas matemáticos complexos para evitar quebra de criptografia",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/claude-opus-5-6-censura-matematica-inutil-pesquisadores/",
-      "data": "2026-12-23T20:18:00+00:00"
-    },
-    {
-      "titulo": "Samsung prepara celular para mergulhos que pode dispensar câmera de ação",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/samsung-prepara-celular-para-mergulhos-que-pode-dispensar-camera-de-acao/",
-      "data": "2026-12-23T20:09:31+00:00"
-    },
-    {
-      "titulo": "Claude vai lembrar informações de login; entenda possíveis riscos",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/claude-vai-lembrar-informacoes-de-login-entenda-possiveis-riscos/",
-      "data": "2026-12-23T20:03:00+00:00"
-    },
-    {
-      "titulo": "Galaxy Buds 3 FE sai quase pela metade do preço em oferta de fim de ano",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/galaxy-buds-3-fe-sai-quase-pela-metade-do-preco-em-oferta-de-fim-de-ano/",
-      "data": "2026-12-23T20:02:14+00:00"
-    },
-    {
-      "titulo": "Calor faz venda de ar-condicionado saltar 85% na web; buscas sobem 30%",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/calor-faz-venda-de-ar-condicionado-saltar-85-na-web-buscas-sobem-30/",
-      "data": "2026-12-23T19:16:22+00:00"
-    },
-    {
-      "titulo": "Sony patenteia controle de PlayStation com IA capaz de antecipar pressionamentos de botões",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/controle-playstation-com-ia-inputs-antes-pressionar-botoes/",
-      "data": "2026-12-23T18:57:59+00:00"
-    },
-    {
-      "titulo": "Governo lança plataforma gratuita para encontrar editais de pesquisa",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/governo-lanca-plataforma-gratuita-para-encontrar-editais-de-pesquisa/",
-      "data": "2026-12-23T18:36:35+00:00"
-    },
-    {
-      "titulo": "Melhor monitor OLED: 10 modelos para comprar em 2026",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/guias/melhor-monitor-oled/",
-      "data": "2026-12-23T18:22:03+00:00"
-    },
-    {
-      "titulo": "Esses são os 10 piores jogos do ano, segundo as avaliações do Metacritic",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/piores-jogos-2026-metacritic/",
-      "data": "2026-12-23T17:15:05+00:00"
-    },
-    {
-      "titulo": "Este raro PS1 preto foi lançado pela Sony em 1996 para quem sonhava em desenvolver jogos; conheça sua história",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/ps1-net-yaroze-playstation-preto/",
-      "data": "2026-12-23T16:00:10+00:00"
-    },
-    {
-      "titulo": "WAP Climatizador de Ar com 21% de desconto: vento geladinho em qualquer lugar",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/wap-climatizador-de-ar-com-32-de-desconto-vento-geladinho-em-qualquer-lugar/",
-      "data": "2026-12-23T16:00:04+00:00"
-    },
-    {
-      "titulo": "Take-Two intensifica guerra contra GTA 6 para PC e derruba mais de 2,4 mil repositórios",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/take-two-intensifica-guerra-contra-gta-6-para-pc/",
-      "data": "2026-12-23T15:59:42+00:00"
-    },
-    {
-      "titulo": "Domino’s tira sarro do PlayStation com pizza digital após polêmica sobre fim das mídias físicas",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/dominos-pizza-digital-natal-playstation/",
-      "data": "2026-12-23T15:59:09+00:00"
-    },
-    {
-      "titulo": "Após sucesso de Crimson Desert, Pearl Abyss prepara até quatro novos jogos, incluindo um MMO",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/crimson-desert-pearl-abyss-quatro-novos-jogos/",
-      "data": "2026-12-23T15:44:23+00:00"
     }
   ]
 }
