@@ -1,6 +1,54 @@
 {
-  "atualizado_em": "2026-12-24T16:54:12.718676+00:00",
+  "atualizado_em": "2026-12-24T21:42:57.917641+00:00",
   "noticias": [
+    {
+      "titulo": "O que é Vision AI Companion?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/o-que-e-vision-ai-companion/",
+      "data": "2026-12-24T21:00:03+00:00"
+    },
+    {
+      "titulo": "Quais carros a Hyundai vai lançar no Brasil em 2027?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/quais-carros-a-hyundai-vai-lancar-no-brasil-em-2027/",
+      "data": "2026-12-24T20:02:00+00:00"
+    },
+    {
+      "titulo": "10 melhores jogos brasileiros lançados em 2026",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/melhores-jogos-brasileiros-lancados-2026/",
+      "data": "2026-12-24T19:00:00+00:00"
+    },
+    {
+      "titulo": "Criador de Gears of War compara uso de IA nos games ao Ozempic em Hollywood: ‘Todo mundo está usando, mas ninguém admite’",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/criador-de-gears-of-war-compara-uso-de-ia-nos-games-ao-ozempic-em-hollywood/",
+      "data": "2026-12-24T18:44:14+00:00"
+    },
+    {
+      "titulo": "4 ótimos processadores para fazer overclock no PC gamer",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/otimos-processadores-para-fazer-overclock-pc-gamer/",
+      "data": "2026-12-24T18:00:00+00:00"
+    },
+    {
+      "titulo": "5 relógios inteligentes para comprar de última hora no Natal",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartwatch/5-relogios-inteligentes-para-comprar-de-ultima-hora-no-natal/",
+      "data": "2026-12-24T17:30:00+00:00"
+    },
+    {
+      "titulo": "Epic Games libera Sea of Stars: Sunset Edition de graça com DLC inclusa",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/epic-games-libera-sea-of-stars-sunset-edition-gratis-com-dlc-inclusa-por-tempo-limitado/",
+      "data": "2026-12-24T17:08:25+00:00"
+    },
+    {
+      "titulo": "WhatsApp tem atalho secreto para relatar problemas do app; saiba qual",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/whatsapp-tem-atalho-secreto-para-relatar-problemas/",
+      "data": "2026-12-24T17:00:07+00:00"
+    },
     {
       "titulo": "Como montar um karaokê em casa: JBL PartyBox Encore Essential 2 com 31% OFF já vem com dois microfones",
       "fonte": "Hardware.com.br",
@@ -62,12 +110,6 @@
       "data": "2026-12-24T14:50:31+00:00"
     },
     {
-      "titulo": "Homem mostra a qualidade impressionante de uma TV de tubo da Panasonic rodando um clássico da SNK de 1998",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/tv-tubo-panasonic-neo-geo-snk/",
-      "data": "2026-12-24T14:39:40+00:00"
-    },
-    {
       "titulo": "Para gamers: Acer Nitro V15 com GPU dedicada cai de preço na Amazon",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/achados/para-gamers-acer-nitro-v15-com-gpu-dedicada-cai-de-preco-na-amazon/",
@@ -86,22 +128,10 @@
       "data": "2026-12-24T14:25:54+00:00"
     },
     {
-      "titulo": "Fim do VODKA: criador de um dos ports não oficiais de GTA 6 para PC encerra projeto após pressão da Take-Two",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/gta-6-pc-vodka-descontinuado/",
-      "data": "2026-12-24T14:19:11+00:00"
-    },
-    {
       "titulo": "Aproveite: Galaxy Watch Ultra 2 pela metade do preço em até 10x sem juros",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/achados/aproveite-galaxy-watch-ultra-2-pela-metade-do-preco-em-ate-10x-sem-juros/",
       "data": "2026-12-24T14:07:05+00:00"
-    },
-    {
-      "titulo": "10 presentes de amigo secreto até R$ 100 para fugir de canecas e meias",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/produtos/10-presentes-de-amigo-secreto-ate-r-100-para-fugir-de-canecas-e-meias/",
-      "data": "2026-12-24T14:00:00+00:00"
     },
     {
       "titulo": "Monitor para designer: 10 modelos para edição gráfica em 2027",
@@ -114,36 +144,6 @@
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/guias/melhor-monitor-aoc/",
       "data": "2026-12-24T13:37:17+00:00"
-    },
-    {
-      "titulo": "O que é plus addressing? Entenda como funcionam e aprenda a usar os apelidos do Gmail",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/internet-e-redes-sociais/gmail-o-que-e-plus-addressing-como-funciona/",
-      "data": "2026-12-24T13:00:00+00:00"
-    },
-    {
-      "titulo": "8 achadinhos tech da Xiaomi para dar de presente no Natal",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/produtos/8-achadinhos-tech-da-xiaomi-para-dar-de-presente-no-natal/",
-      "data": "2026-12-24T12:00:04+00:00"
-    },
-    {
-      "titulo": "10 animes de 2026 para você aproveitar antes do fim de ano",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/animes-imperdiveis-assistir-antes-fim-de-2026/",
-      "data": "2026-12-24T11:00:00+00:00"
-    },
-    {
-      "titulo": "Esqueceu o presente de Natal? Veja 7 ideias para quem ama carros",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/esqueceu-o-presente-de-natal-veja-7-ideias-para-quem-ama-carros/",
-      "data": "2026-12-24T10:05:03+00:00"
-    },
-    {
-      "titulo": "12 presentes feitos em impressora 3D para fugir do óbvio no Natal",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/produtos/12-presentes-feitos-em-impressora-3d-para-fugir-do-obvio-no-natal/",
-      "data": "2026-12-24T09:00:00+00:00"
     }
   ]
 }
