@@ -1,6 +1,54 @@
 {
-  "atualizado_em": "2026-12-25T15:51:37.777718+00:00",
+  "atualizado_em": "2026-12-25T20:57:58.976802+00:00",
   "noticias": [
+    {
+      "titulo": "Quais carros a Ford vai lançar no Brasil em 2027?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/quais-carros-a-ford-vai-lancar-no-brasil-em-2027/",
+      "data": "2026-12-25T20:01:00+00:00"
+    },
+    {
+      "titulo": "12 arquivos para imprimir em 3D e deixar seu setup mais organizado",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/produtos/12-arquivos-para-imprimir-em-3d-e-deixar-seu-setup-mais-organizado/",
+      "data": "2026-12-25T19:00:00+00:00"
+    },
+    {
+      "titulo": "Celular gamer aguenta quantas horas de jogatina? Testamos a bateria",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/celular-gamer-aguenta-quantas-horas-de-jogatina-testamos-a-bateria/",
+      "data": "2026-12-25T18:00:07+00:00"
+    },
+    {
+      "titulo": "Galaxy S26 FE tem 3 câmeras, mas só uma se destaca; testamos",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/galaxy-s26-fe-tem-3-cameras-mas-so-uma-se-destaca-testamos/",
+      "data": "2026-12-25T18:00:04+00:00"
+    },
+    {
+      "titulo": "10 presentes tech de até R$ 200 no Mercado Livre para o Natal",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/produtos/x-presentes-tech-de-ate-r-200-no-mercado-livre-para-o-natal/",
+      "data": "2026-12-25T17:30:00+00:00"
+    },
+    {
+      "titulo": "O que acontece com sua conta do Google quando você morre?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/internet-e-redes-sociais/o-que-acontece-com-sua-conta-do-google-quando-voce-morre/",
+      "data": "2026-12-25T17:00:00+00:00"
+    },
+    {
+      "titulo": "Epic Games oferece DEATHLOOP de graça como jogo de Natal",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/epic-games-oferece-deathloop-de-graca-como-jogo-de-natal/",
+      "data": "2026-12-25T16:21:31+00:00"
+    },
+    {
+      "titulo": "8 conquistas mais difíceis dos games",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/conquistas-mais-dificeis-dos-videogames/",
+      "data": "2026-12-25T16:00:00+00:00"
+    },
     {
       "titulo": "Homem flagra seu Mac mini soltando fumaça e cobra explicações da Apple: “Poderia ter incendiado a casa inteira”",
       "fonte": "Hardware.com.br",
@@ -20,18 +68,6 @@
       "data": "2026-12-25T14:32:17+00:00"
     },
     {
-      "titulo": "5 tablets para presentear no Natal sem gastar como em um notebook",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/tablet/5-tablets-para-presentear-no-natal-sem-gastar-como-em-um-notebook/",
-      "data": "2026-12-25T14:00:07+00:00"
-    },
-    {
-      "titulo": "10 presentes de até R$ 300 na Amazon para o Natal",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/produtos/10-presentes-de-ate-r-300-na-amazon-para-o-natal/",
-      "data": "2026-12-25T14:00:04+00:00"
-    },
-    {
       "titulo": "Estudo encontra outros estudos com dados gerados “aleatoriamente”",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/estudo-encontra-outros-estudos-com-dados-gerados-aleatoriamente/",
@@ -44,40 +80,10 @@
       "data": "2026-12-25T13:09:00+00:00"
     },
     {
-      "titulo": "Suspender ou hibernar no Windows 11: entenda a diferença e quando usar cada modo",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/software/windows-11-suspender-ou-hibernar-entenda-diferenca-quando-usar/",
-      "data": "2026-12-25T13:00:00+00:00"
-    },
-    {
       "titulo": "IA é o “Ozempic” dos videogames, diz criador de Gears of War",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/ia-e-o-ozempic-dos-videogames-diz-criador-de-gears-of-war/",
       "data": "2026-12-25T12:51:48+00:00"
-    },
-    {
-      "titulo": "10 jogos inspirados em anime que brilharam em 2026",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/melhores-jogos-inspirados-em-anime-lancados-2026/",
-      "data": "2026-12-25T12:00:05+00:00"
-    },
-    {
-      "titulo": "Dos filmes para as séries: como as adaptações literárias encontraram na TV um novo caminho?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/dos-filmes-para-as-series-como-as-adaptacoes-literarias-encontraram-na-tv-um-novo-caminho/",
-      "data": "2026-12-25T11:00:05+00:00"
-    },
-    {
-      "titulo": "Parar no acostamento para atender o celular dá multa? Entenda o erro comum",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/parar-no-acostamento-para-atender-o-celular-da-multa-entenda-o-erro-comum/",
-      "data": "2026-12-25T10:01:00+00:00"
-    },
-    {
-      "titulo": "Como entrar no programa Beta do YouTube no Android e iOS",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/como-entrar-no-programa-beta-do-youtube-no-android-e-ios/",
-      "data": "2026-12-25T09:00:09+00:00"
     },
     {
       "titulo": "Criador de Gears of War compara uso de IA nos games ao Ozempic em Hollywood: ‘Todo mundo está usando, mas ninguém admite’",
@@ -114,12 +120,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/the-witcher-4-quer-evitar-os-erros/",
       "data": "2026-12-24T15:44:01+00:00"
-    },
-    {
-      "titulo": "Headphones i2GO em promoção: Bass 300 e 500 com até 40% e 42% de desconto",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/headphones-i2go-em-promocao-bass-300-e-500-com-ate-40-de-desconto/",
-      "data": "2026-12-24T15:30:48+00:00"
     },
     {
       "titulo": "Ar-condicionado com IA já é mais buscado que modelo com Alexa",
