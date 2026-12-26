@@ -1,6 +1,48 @@
 {
-  "atualizado_em": "2026-12-26T06:50:16.196817+00:00",
+  "atualizado_em": "2026-12-26T13:50:55.698351+00:00",
   "noticias": [
+    {
+      "titulo": "Como tirar o Muse do Instagram e do WhatsApp?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/como-tirar-muse-do-instagram-whatsapp/",
+      "data": "2026-12-26T13:00:00+00:00"
+    },
+    {
+      "titulo": "Usuário compra MacBook Air M4 por US$ 50 em brechó, mas decide devolvê-lo ao verdadeiro dono",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/macbook-air-m4-por-us-50/",
+      "data": "2026-12-26T12:39:15+00:00"
+    },
+    {
+      "titulo": "SSD Samsung 980 PRO chega a 0% de saúde antes de atingir um quarto da resistência anunciada",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/ssd-samsung-980-pro-0-de-saude/",
+      "data": "2026-12-26T12:07:47+00:00"
+    },
+    {
+      "titulo": "Como Asha Sharma se saiu como chefona do XBOX em 2026?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/como-asha-sharma-se-saiu-como-chefona-do-xbox-em-2026/",
+      "data": "2026-12-26T12:00:06+00:00"
+    },
+    {
+      "titulo": "10 melhores filmes lançados em 2026",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/melhores-filmes-lancados-em-2026/",
+      "data": "2026-12-26T11:00:00+00:00"
+    },
+    {
+      "titulo": "Cheiro de cigarro no carro não sai? Veja como eliminar de vez o mau odor",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/cheiro-de-cigarro-no-carro-nao-sai-veja-como-eliminar-de-vez-o-mau-odor/",
+      "data": "2026-12-26T10:01:00+00:00"
+    },
+    {
+      "titulo": "Como entrar no WhatsApp Beta e testar recursos antecipados",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/whatsapp-beta-como-entrar-testar-recursos-antecipados/",
+      "data": "2026-12-26T09:00:00+00:00"
+    },
     {
       "titulo": "10 melhores séries de super-heróis de todos os tempos",
       "fonte": "Canaltech",
@@ -18,36 +60,6 @@
       "fonte": "Canaltech",
       "link": "https://canaltech.com.br/carros/quais-carros-a-ford-vai-lancar-no-brasil-em-2027/",
       "data": "2026-12-25T20:01:00+00:00"
-    },
-    {
-      "titulo": "12 arquivos para imprimir em 3D e deixar seu setup mais organizado",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/produtos/12-arquivos-para-imprimir-em-3d-e-deixar-seu-setup-mais-organizado/",
-      "data": "2026-12-25T19:00:00+00:00"
-    },
-    {
-      "titulo": "Celular gamer aguenta quantas horas de jogatina? Testamos a bateria",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/celular-gamer-aguenta-quantas-horas-de-jogatina-testamos-a-bateria/",
-      "data": "2026-12-25T18:00:07+00:00"
-    },
-    {
-      "titulo": "Galaxy S26 FE tem 3 câmeras, mas só uma se destaca; testamos",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/galaxy-s26-fe-tem-3-cameras-mas-so-uma-se-destaca-testamos/",
-      "data": "2026-12-25T18:00:04+00:00"
-    },
-    {
-      "titulo": "10 presentes tech de até R$ 200 no Mercado Livre para o Natal",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/produtos/x-presentes-tech-de-ate-r-200-no-mercado-livre-para-o-natal/",
-      "data": "2026-12-25T17:30:00+00:00"
-    },
-    {
-      "titulo": "O que acontece com sua conta do Google quando você morre?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/internet-e-redes-sociais/o-que-acontece-com-sua-conta-do-google-quando-voce-morre/",
-      "data": "2026-12-25T17:00:00+00:00"
     },
     {
       "titulo": "Epic Games oferece DEATHLOOP de graça como jogo de Natal",
@@ -104,22 +116,10 @@
       "data": "2026-12-24T16:00:25+00:00"
     },
     {
-      "titulo": "Jogadores podem “sentir prazer” ao serem perseguidos por inimigos, aponta estudo",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/prazer-perseguidos-por-inimigos/",
-      "data": "2026-12-24T15:59:15+00:00"
-    },
-    {
       "titulo": "Ar-condicionado Midea de 9.000 BTUs entra em oferta para o verão",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/achados/ar-condicionado-midea-de-9-000-btus-entra-em-oferta-para-o-verao/",
       "data": "2026-12-24T15:50:35+00:00"
-    },
-    {
-      "titulo": "The Witcher 4 quer “evitar os erros” que marcaram o lançamento de Cyberpunk 2077",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/the-witcher-4-quer-evitar-os-erros/",
-      "data": "2026-12-24T15:44:01+00:00"
     },
     {
       "titulo": "Ar-condicionado com IA já é mais buscado que modelo com Alexa",
