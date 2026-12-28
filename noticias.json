@@ -1,149 +1,155 @@
 {
-  "atualizado_em": "2026-12-28T10:54:36.485230+00:00",
+  "atualizado_em": "2026-12-28T21:13:59.850470+00:00",
   "noticias": [
     {
-      "titulo": "Novo rumor aponta data de lançamento do iPhone 18; veja",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/novo-rumor-aponta-data-de-lancamento-do-iphone-18-veja/",
-      "data": "2026-12-28T10:13:09+00:00"
-    },
-    {
-      "titulo": "10 carros híbridos que devem ser lançados no Brasil em 2027",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/10-carros-hibridos-que-devem-ser-lancados-no-brasil-em-2027/",
-      "data": "2026-12-28T10:03:00+00:00"
-    },
-    {
-      "titulo": "Samsung anuncia câmera que tira fotos melhores à noite, mas S27 Ultra pode ficar sem",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/samsung-anuncia-camera-que-tira-fotos-melhores-a-noite-mas-s27-ultra-pode-ficar-sem/",
-      "data": "2026-12-28T09:25:00+00:00"
-    },
-    {
-      "titulo": "7 cuidados com os eletros da sua casa antes de viajar no fim de ano",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/eletro/7-cuidados-com-os-eletros-da-sua-casa-antes-de-viajar-no-fim-de-ano/",
-      "data": "2026-12-27T23:00:00+00:00"
-    },
-    {
-      "titulo": "7 melhores filmes de suspense dos anos 2000 que são obras-primas",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/melhores-filmes-suspense-anos-2000-obras-primas/",
-      "data": "2026-12-27T22:00:00+00:00"
-    },
-    {
-      "titulo": "Ascensão chinesa: 6 jogos que comprovam que a China é uma força no mercado",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/ascensao-chinesa-jogos-que-mostram-a-china-como-forca-nos-games/",
-      "data": "2026-12-27T21:00:09+00:00"
-    },
-    {
-      "titulo": "8 franquias da SEGA que fazem falta",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/franquias-da-sega-que-fazem-falta/",
-      "data": "2026-12-27T21:00:00+00:00"
-    },
-    {
-      "titulo": "Quais carros a Chevrolet vai lançar no Brasil em 2027?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/quais-carros-a-chevrolet-vai-lancar-no-brasil-em-2027/",
-      "data": "2026-12-27T20:04:00+00:00"
-    },
-    {
-      "titulo": "Modder transforma Xbox Series S em console portátil que consegue rodar até 1 hora de GTA VI",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/modder-transforma-xbox-series-s-em-console-portatil/",
-      "data": "2026-12-27T17:49:44+00:00"
-    },
-    {
-      "titulo": "Entusiasta monta PC gamer retrô do fim dos anos 2000 para rodar Windows XP",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware/pc-gamer-retro-windows-xp-core-i7-gtx-285/",
-      "data": "2026-12-27T15:27:25+00:00"
-    },
-    {
-      "titulo": "Motorola Edge 70 Fusion entra em oferta na Amazon com tela AMOLED de 144 Hz e câmera Sony de 50 MP",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/motorola-edge-70-fusion-entra-em-oferta-na-amazon/",
-      "data": "2026-12-27T15:13:14+00:00"
-    },
-    {
-      "titulo": "PS5 rodando Windows 11 empata com RTX 4060 em benchmark de Vulkan",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/playstation-5-no-windows-11-empata-rtx-4060-benchmark-vulkan/",
-      "data": "2026-12-27T15:04:25+00:00"
-    },
-    {
-      "titulo": "LG Dual Inverter AI Voice 9.000 BTUs vale a pena? Veja preço na Amazon, consumo e para qual quarto serve",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/ar-condicionado-lg-dual-inverter-9000-btus-preco-amazon/",
-      "data": "2026-12-27T15:03:01+00:00"
-    },
-    {
-      "titulo": "Steam Deck fica mais caro e vendas despencam 76% em 2026, aponta levantamento",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/steam-deck-vendas-despencam-76-em-2026/",
-      "data": "2026-12-27T13:40:55+00:00"
-    },
-    {
-      "titulo": "Intergalactic está em fase final de produção e pode ser um dos grandes lançamentos de 2027",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/intergalactic-grandes-lancamentos-de-2027/",
-      "data": "2026-12-27T13:30:06+00:00"
-    },
-    {
-      "titulo": "Após vender a maior parte dos itens da infância, colecionador retoma hobby e reúne 75 consoles e quase 2 mil jogos; veja as imagens",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/colecao-videogames-1980-jogos-75-consoles/",
-      "data": "2026-12-26T20:29:43+00:00"
-    },
-    {
-      "titulo": "Estudo encontra outros estudos com dados gerados “aleatoriamente”",
+      "titulo": "Galaxy Book 4 tem design fino e atinge 42% OFF com cupom na Amazon",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/estudo-encontra-outros-estudos-com-dados-gerados-aleatoriamente/",
-      "data": "2026-12-25T13:26:00+00:00"
+      "link": "https://tecnoblog.net/achados/galaxy-book-4-tem-design-fino-e-atinge-42-off-com-cupom-na-amazon/",
+      "data": "2026-12-28T21:12:51+00:00"
     },
     {
-      "titulo": "Países Baixos proíbem venda de óculos inteligentes da Meta",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
-      "data": "2026-12-25T13:09:00+00:00"
+      "titulo": "Anthropic desativa módulo oculto que coletava dados de usuários no Claude para desktop",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/anthropic-desativa-modulo-oculto-que-coletava-dados-de-usuarios-no-claude-para-desktop/",
+      "data": "2026-12-28T21:00:00+00:00"
     },
     {
-      "titulo": "IA é o “Ozempic” dos videogames, diz criador de Gears of War",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/ia-e-o-ozempic-dos-videogames-diz-criador-de-gears-of-war/",
-      "data": "2026-12-25T12:51:48+00:00"
+      "titulo": "Como o Brasil ganhou peso na estratégia global da Logitech em 2026",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/logitech-brasil-estrategia-global-ceo-hanneke-faber/",
+      "data": "2026-12-28T20:38:10+00:00"
     },
     {
-      "titulo": "Ar-condicionado Midea de 9.000 BTUs entra em oferta para o verão",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/ar-condicionado-midea-de-9-000-btus-entra-em-oferta-para-o-verao/",
-      "data": "2026-12-24T15:50:35+00:00"
+      "titulo": "iPhone 20 Pro Max pode ter a maior bateria da história dos celulares da Apple",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/iphone-20-pro-max-pode-ter-a-maior-bateria-da-historia-dos-celulares-da-apple/",
+      "data": "2026-12-28T20:28:19+00:00"
     },
     {
-      "titulo": "Ar-condicionado com IA já é mais buscado que modelo com Alexa",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/ar-condicionado-com-ia-ja-e-mais-buscado-que-modelo-com-alexa/",
-      "data": "2026-12-24T14:50:31+00:00"
+      "titulo": "Nada de novas GPUs na CES 2027? ASUS recua em teaser e frustra expectativas",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/nada-de-novas-gpus-na-ces-2027-asus-recua-em-teaser-e-frustra-expectativas/",
+      "data": "2026-12-28T20:04:00+00:00"
     },
     {
-      "titulo": "Para gamers: Acer Nitro V15 com GPU dedicada cai de preço na Amazon",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/para-gamers-acer-nitro-v15-com-gpu-dedicada-cai-de-preco-na-amazon/",
-      "data": "2026-12-24T14:39:07+00:00"
+      "titulo": "Brasileiro encontra vulnerabilidade da NASA e é reconhecido pela agência",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/seguranca/brasileiro-encontra-vulnerabilidade-da-nasa-e-e-reconhecido-pela-agencia/",
+      "data": "2026-12-28T20:02:00+00:00"
     },
     {
-      "titulo": "Melhor monitor 240 Hz: 10 opções para seu setup em 2027",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/guias/melhor-monitor-240-hz/",
-      "data": "2026-12-24T14:33:12+00:00"
+      "titulo": "Jeep derruba preços e Compass fica mais em conta que Volkswagen Tera High",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/jeep-derruba-precos-e-compass-fica-mais-em-conta-que-volkswagen-tera-high/",
+      "data": "2026-12-28T20:00:00+00:00"
     },
     {
-      "titulo": "WhatsApp começa a adotar criptografia pós-quântica",
+      "titulo": "Persona 4 Revival já está em pré-venda na Amazon com preço menor que na PS Store",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/persona-4-revival-ja-esta-em-pre-venda-na-amazon-com-preco-menor-que-na-ps-store/",
+      "data": "2026-12-28T19:32:22+00:00"
+    },
+    {
+      "titulo": "Novo fone de ouvido over-ear da Samsung já pode vir ao Brasil",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/whatsapp-comeca-a-liberar-criptografia-pos-quantica-para-mensagens/",
-      "data": "2026-12-24T14:25:54+00:00"
+      "link": "https://tecnoblog.net/noticias/galaxy-studio-fone-de-ouvido-over-ear-da-samsung-ja-pode-vir-ao-brasil/",
+      "data": "2026-12-28T19:20:26+00:00"
+    },
+    {
+      "titulo": "Galaxy Buds Active: novo fone esportivo da Samsung aparece em imagens",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/fone-de-ouvido/galaxy-buds-active-novo-fone-esportivo-da-samsung-aparece-em-imagens/",
+      "data": "2026-12-28T19:00:50+00:00"
+    },
+    {
+      "titulo": "Ghost of Yōtei ganha port não oficial para PC com DLSS, Ray Tracing e geração de quadros",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/ghost-of-yotei-ganha-port-nao-oficial-para-pc/",
+      "data": "2026-12-28T18:50:16+00:00"
+    },
+    {
+      "titulo": "Jogadores de PC compartilham suas resoluções para 2027, e muitos pretendem continuar no 1440p",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/jogadores-de-pc-compartilham-suas-resolucoes-para-2027/",
+      "data": "2026-12-28T18:43:46+00:00"
+    },
+    {
+      "titulo": "Seus dados no PlayStation agora podem ajudar a Sony a treinar modelos de IA",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos-de-ia/",
+      "data": "2026-12-28T18:30:00+00:00"
+    },
+    {
+      "titulo": "Burn-in: Mulher deixa TV OLED ligada no mesmo canal o dia inteiro e filho mostra como ficou a tela após 5 anos de uso",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/lg-tv-oled-burn-in-17-mil-horas/",
+      "data": "2026-12-28T18:29:52+00:00"
+    },
+    {
+      "titulo": "Medo de colapso na segurança leva Google a limitar alguns recursos do Gemini",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/medo-de-colapso-na-seguranca-leva-google-a-limitar-alguns-recursos-do-gemini/",
+      "data": "2026-12-28T18:27:00+00:00"
+    },
+    {
+      "titulo": "Alien: Isolation é o novo jogo grátis da Epic Games Store e é imperdível para fãs de terror",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/alien-isolation-e-o-novo-jogo-gratis-da-epic-games-store-e-e-imperdivel-para-fas-de-terror/",
+      "data": "2026-12-28T18:23:02+00:00"
+    },
+    {
+      "titulo": "CEO da Microsoft admite dúvida sobre a IA: “Às vezes me pego pensando se isso vai mesmo melhorar a vida das pessoas”",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/satya-nadella-duvida-ia-melhorar-vida-pessoas/",
+      "data": "2026-12-28T18:01:15+00:00"
+    },
+    {
+      "titulo": "Desenvolvedor consegue instalar dois sistemas de PC no mesmo PS5 e libera a ferramenta de graça",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/ps5-dois-sistemas-linux-dual-boot/",
+      "data": "2026-12-28T17:50:23+00:00"
+    },
+    {
+      "titulo": "Monitor QHD: 10 modelos com alta resolução para comprar em 2027",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-monitor-qhd/",
+      "data": "2026-12-28T17:45:48+00:00"
+    },
+    {
+      "titulo": "Homem consegue desbloquear 512 núcleos CUDA que a NVIDIA desativou de fábrica em sua RTX 4080 e iguala a contagem da 4080 SUPER",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/rtx-4080-nucleos-cuda-desbloqueados/",
+      "data": "2026-12-28T17:42:07+00:00"
+    },
+    {
+      "titulo": "Notebook Acer Aspire Go 15 fica em promoção com parcelamento na Amazon",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/notebook-acer-aspire-go-15-fica-em-promocao-com-parcelamento-na-amazon/",
+      "data": "2026-12-28T16:45:38+00:00"
+    },
+    {
+      "titulo": "Harry Potter: saiba fazer o teste oficial para descobrir sua casa em Hogwarts",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/responde/como-descobrir-sua-casa-de-harry-potter-teste-oficial/",
+      "data": "2026-12-28T16:42:26+00:00"
+    },
+    {
+      "titulo": "Gmail vai piorar na semana que vem; veja o que muda",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/gmail-vai-piorar-na-semana-que-vem-veja-o-que-muda/",
+      "data": "2026-12-28T15:48:03+00:00"
+    },
+    {
+      "titulo": "Galaxy Tab S12 Ultra cai de preço e atinge menor preço já encontrado",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/galaxy-tab-s12-ultra-cai-de-preco-e-atinge-menor-preco-ja-encontrado/",
+      "data": "2026-12-28T15:45:23+00:00"
+    },
+    {
+      "titulo": "VibePhoto: Microsoft refez galeria do Windows com IA",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/vibephoto-microsoft-refez-galeria-do-windows-com-ia/",
+      "data": "2026-12-28T15:28:28+00:00"
     }
   ]
 }
