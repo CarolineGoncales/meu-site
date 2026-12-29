@@ -1,149 +1,161 @@
 {
-  "atualizado_em": "2026-12-29T11:47:43.882560+00:00",
+  "atualizado_em": "2026-12-29T19:17:47.616226+00:00",
   "noticias": [
     {
-      "titulo": "Galaxy S27 Ultra pode tirar fotos com zoom pior que o S26 Ultra, diz leaker",
+      "titulo": "OpenAI e Anthropic negligenciam regras de segurança, dizem ex-funcionários",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/openai-e-anthropic-negligenciam-regras-de-seguranca-dizem-ex-funcionarios/",
+      "data": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "titulo": "LG anuncia notebook gamer de 17\" mais leve do mundo com RTX 5060",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/galaxy-s27-ultra-pode-tirar-fotos-com-zoom-pior-que-o-s26-ultra-diz-leaker/",
-      "data": "2026-12-29T11:42:58+00:00"
+      "link": "https://canaltech.com.br/notebook/lg-anuncia-notebook-gamer-de-17-mais-leve-do-mundo-com-rtx-5060/",
+      "data": "2026-12-29T18:32:00+00:00"
     },
     {
-      "titulo": "Galaxy A18 pode ganhar conexão via satélite e bateria mais duradoura",
+      "titulo": "ChatGPT pode ganhar player do Spotify para tocar músicas inteiras na conversa",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/galaxy-a18-pode-ganhar-conexao-via-satelite-e-bateria-mais-duradoura/",
-      "data": "2026-12-29T11:21:09+00:00"
+      "link": "https://canaltech.com.br/apps/chatgpt-pode-ganhar-player-do-spotify-para-tocar-musicas-inteiras-na-conversa/",
+      "data": "2026-12-29T18:28:00+00:00"
     },
     {
-      "titulo": "A IA já prevê o clima extremo?",
+      "titulo": "Atualização dos AirPods Pro 3 pode lotar a memória do iPhone",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/a-ia-ja-preve-o-clima-extremo/",
-      "data": "2026-12-29T11:00:03+00:00"
+      "link": "https://canaltech.com.br/fone-de-ouvido/atualizacao-dos-airpods-pro-3-pode-lotar-a-memoria-do-iphone/",
+      "data": "2026-12-29T18:00:10+00:00"
     },
     {
-      "titulo": "Socorro a carros elétricos aumenta nas rodovias — e o maior vilão pode surpreender",
+      "titulo": "Por que o carro elétrico rival do Volvo EX30 ainda não chegou às lojas no Brasil?",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/socorro-a-carros-eletricos-sobe-153-nas-rodovias-e-o-maior-vilao-pode-surpreender/",
-      "data": "2026-12-29T10:45:03+00:00"
+      "link": "https://canaltech.com.br/carros/por-que-o-carro-eletrico-rival-do-volvo-ex30-ainda-nao-chegou-as-lojas-no-brasil/",
+      "data": "2026-12-29T18:00:06+00:00"
     },
     {
-      "titulo": "Motorola provoca Apple em teaser e compara Razr Flex 27 com iPhone Duo",
+      "titulo": "Filme de Demon Slayer feito inteiramente com IA é removido após ação da Sony",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/entretenimento/filme-de-demon-slayer-feito-inteiramente-com-ia-e-removido-apos-acao-da-sony/",
+      "data": "2026-12-29T17:46:44+00:00"
+    },
+    {
+      "titulo": "Disney+ bloqueia contas no Natal e revolta assinantes com trava fora de casa",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/motorola-provoca-apple-em-teaser-e-compara-razr-flex-27-com-iphone-duo/",
-      "data": "2026-12-29T10:41:37+00:00"
+      "link": "https://canaltech.com.br/entretenimento/disney-bloqueia-contas-no-natal-e-revolta-assinantes-com-trava-fora-de-casa/",
+      "data": "2026-12-29T17:14:00+00:00"
     },
     {
-      "titulo": "Qual é a maior operadora de telefonia no seu estado?",
+      "titulo": "Galaxy S27 Ultra pode perder câmera com zoom óptico de 3x",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/qual-e-a-maior-operadora-de-telefonia-no-seu-estado/",
-      "data": "2026-12-29T10:40:26+00:00"
+      "link": "https://tecnoblog.net/noticias/galaxy-s27-ultra-pode-perder-camera-com-zoom-optico-de-3x/",
+      "data": "2026-12-29T17:03:17+00:00"
     },
     {
-      "titulo": "Veja qual o único carro usado a valorizar no Brasil em 2026",
+      "titulo": "TCC de milhões: Estudantes hackeiam antena da Starlink e ganham recompensa",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/veja-qual-o-unico-carro-usado-a-valorizar-no-brasil-em-2026/",
-      "data": "2026-12-29T10:02:00+00:00"
+      "link": "https://canaltech.com.br/seguranca/tcc-de-milhoes-estudantes-hackeiam-antena-da-starlink-e-ganham-recompensa/",
+      "data": "2026-12-29T17:01:00+00:00"
     },
     {
-      "titulo": "Código-fonte do Windows 3.1 vaza na web com piadas sobre Trump e Bill Gates",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/codigo-fonte-do-windows-3-1-vaza-na-web-com-piadas-sobre-trump-e-bill-gates/",
-      "data": "2026-12-29T09:48:27+00:00"
+      "titulo": "China apresenta placa de vídeo com 96 GB de VRAM, três vezes mais que a RTX 5090",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/china-placa-de-video-com-96-gb-de-vram/",
+      "data": "2026-12-29T16:55:20+00:00"
     },
     {
-      "titulo": "Microsoft prepara driver nativo para deixar SSDs até 34% mais rápidos no Windows 11",
+      "titulo": "Microsoft prepara novo driver para acelerar SSDs no Windows 11; testes mostram ganho de até 34%",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/windows-11-driver-nvme-nativo-desempenho-ssd/",
+      "data": "2026-12-29T16:52:28+00:00"
+    },
+    {
+      "titulo": "iPhone 20 Pro pode ter tela OLED com tecnologia inédita da Samsung",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/microsoft-prepara-driver-nativo-para-deixar-ssds-ate-34-mais-rapidos-no-windows-11/",
-      "data": "2026-12-28T23:07:00+00:00"
+      "link": "https://canaltech.com.br/smartphone/iphone-20-pro-pode-ter-tela-oled-com-tecnologia-inedita-da-samsung/",
+      "data": "2026-12-29T16:49:27+00:00"
     },
     {
-      "titulo": "Comprou um PlayStation 5 novo? Não jogue a caixa fora",
+      "titulo": "GTA 6 ultrapassa 65 milhões de cópias vendidas e já movimentou US$ 5,7 bilhões, aponta levantamento",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/games/gta-6-ultrapassa-65-milhoes/",
+      "data": "2026-12-29T16:35:06+00:00"
+    },
+    {
+      "titulo": "Homem mostra placa-mãe da MSI completamente torta e pergunta se ainda vale a pena ligá-la",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/placa-mae-msi-torta-reddit/",
+      "data": "2026-12-29T16:33:10+00:00"
+    },
+    {
+      "titulo": "Entenda as mudanças que devem deixar a gasolina mais cara em 2027",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/comprou-um-playstation-5-novo-nao-jogue-a-caixa-fora/",
-      "data": "2026-12-28T21:30:00+00:00"
+      "link": "https://canaltech.com.br/carros/entenda-as-mudancas-que-devem-deixar-a-gasolina-mais-cara-em-2027/",
+      "data": "2026-12-29T16:30:08+00:00"
     },
     {
-      "titulo": "Galaxy Book 4 tem design fino e atinge 42% OFF com cupom na Amazon",
+      "titulo": "Você sabia que dava para conectar uma impressora ao PS2 e imprimir fotos dos carros de Gran Turismo 4?",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/artigos/gran-turismo-4-impressora-ps2/",
+      "data": "2026-12-29T16:17:50+00:00"
+    },
+    {
+      "titulo": "Desenvolvedor espera que GTA 6 ensine uma geração de jovens a “respeitar as mulheres”",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/noticias/gta-6-pode-ensinar-jovens-a-respeitar-mulheres/",
+      "data": "2026-12-29T16:17:50+00:00"
+    },
+    {
+      "titulo": "Soundbar JBL SB180 com 3 modos de som baixa 46% no Mercado Livre",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/galaxy-book-4-tem-design-fino-e-atinge-42-off-com-cupom-na-amazon/",
-      "data": "2026-12-28T21:12:51+00:00"
+      "link": "https://tecnoblog.net/achados/soundbar-jbl-sb180-com-3-modos-de-som-despenca-46-no-mercado-livre/",
+      "data": "2026-12-29T16:09:53+00:00"
     },
     {
-      "titulo": "Persona 4 Revival já está em pré-venda na Amazon com preço menor que na PS Store",
+      "titulo": "Holanda proíbe venda dos óculos inteligentes da Meta e ameaça empresa com multa de € 10 milhões",
       "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/hardware-indica/persona-4-revival-ja-esta-em-pre-venda-na-amazon-com-preco-menor-que-na-ps-store/",
-      "data": "2026-12-28T19:32:22+00:00"
+      "link": "https://www.hardware.com.br/tecnologia/holanda-proibe-venda-dos-oculos-inteligentes-da-meta/",
+      "data": "2026-12-29T15:53:05+00:00"
     },
     {
-      "titulo": "Novo fone de ouvido over-ear da Samsung já pode vir ao Brasil",
+      "titulo": "ChatGPT permite testar apps para iPhone sem precisar de um Mac",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/galaxy-studio-fone-de-ouvido-over-ear-da-samsung-ja-pode-vir-ao-brasil/",
-      "data": "2026-12-28T19:20:26+00:00"
+      "link": "https://tecnoblog.net/noticias/chatgpt-permite-testar-apps-para-iphone-sem-precisar-de-um-mac/",
+      "data": "2026-12-29T15:19:32+00:00"
     },
     {
-      "titulo": "Ghost of Yōtei ganha port não oficial para PC com DLSS, Ray Tracing e geração de quadros",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/ghost-of-yotei-ganha-port-nao-oficial-para-pc/",
-      "data": "2026-12-28T18:50:16+00:00"
-    },
-    {
-      "titulo": "Jogadores de PC compartilham suas resoluções para 2027, e muitos pretendem continuar no 1440p",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/jogadores-de-pc-compartilham-suas-resolucoes-para-2027/",
-      "data": "2026-12-28T18:43:46+00:00"
-    },
-    {
-      "titulo": "Burn-in: Mulher deixa TV OLED ligada no mesmo canal o dia inteiro e filho mostra como ficou a tela após 5 anos de uso",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/lg-tv-oled-burn-in-17-mil-horas/",
-      "data": "2026-12-28T18:29:52+00:00"
-    },
-    {
-      "titulo": "Alien: Isolation é o novo jogo grátis da Epic Games Store e é imperdível para fãs de terror",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/alien-isolation-e-o-novo-jogo-gratis-da-epic-games-store-e-e-imperdivel-para-fas-de-terror/",
-      "data": "2026-12-28T18:23:02+00:00"
-    },
-    {
-      "titulo": "CEO da Microsoft admite dúvida sobre a IA: “Às vezes me pego pensando se isso vai mesmo melhorar a vida das pessoas”",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/satya-nadella-duvida-ia-melhorar-vida-pessoas/",
-      "data": "2026-12-28T18:01:15+00:00"
-    },
-    {
-      "titulo": "Desenvolvedor consegue instalar dois sistemas de PC no mesmo PS5 e libera a ferramenta de graça",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/ps5-dois-sistemas-linux-dual-boot/",
-      "data": "2026-12-28T17:50:23+00:00"
-    },
-    {
-      "titulo": "Monitor QHD: 10 modelos com alta resolução para comprar em 2027",
+      "titulo": "Motorola provoca Apple em teaser de novo celular dobrável",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/guias/melhor-monitor-qhd/",
-      "data": "2026-12-28T17:45:48+00:00"
+      "link": "https://tecnoblog.net/noticias/motorola-provoca-apple-em-teaser-de-novo-celular-dobravel/",
+      "data": "2026-12-29T14:53:44+00:00"
     },
     {
-      "titulo": "Homem consegue desbloquear 512 núcleos CUDA que a NVIDIA desativou de fábrica em sua RTX 4080 e iguala a contagem da 4080 SUPER",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/noticias/rtx-4080-nucleos-cuda-desbloqueados/",
-      "data": "2026-12-28T17:42:07+00:00"
-    },
-    {
-      "titulo": "Notebook Acer Aspire Go 15 fica em promoção com parcelamento na Amazon",
+      "titulo": "Custo-benefício: Smart TV TCL QLED 55” registra queda superior a 30%",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/notebook-acer-aspire-go-15-fica-em-promocao-com-parcelamento-na-amazon/",
-      "data": "2026-12-28T16:45:38+00:00"
+      "link": "https://tecnoblog.net/achados/custo-beneficio-smart-tv-tcl-qled-55-registra-queda-superior-a-30/",
+      "data": "2026-12-29T14:33:23+00:00"
     },
     {
-      "titulo": "Harry Potter: saiba fazer o teste oficial para descobrir sua casa em Hogwarts",
+      "titulo": "Fone que grava e transcreve conversas com IA é homologado no Brasil",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/responde/como-descobrir-sua-casa-de-harry-potter-teste-oficial/",
-      "data": "2026-12-28T16:42:26+00:00"
+      "link": "https://tecnoblog.net/noticias/fone-que-grava-e-transcreve-conversas-com-ia-e-homologado-no-brasil/",
+      "data": "2026-12-29T14:10:24+00:00"
     },
     {
-      "titulo": "Gmail vai piorar na semana que vem; veja o que muda",
+      "titulo": "Celular com a melhor câmera: 10 modelos para fotos e vídeos profissionais em 2027",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/gmail-vai-piorar-na-semana-que-vem-veja-o-que-muda/",
-      "data": "2026-12-28T15:48:03+00:00"
+      "link": "https://tecnoblog.net/guias/celular-com-melhor-camera/",
+      "data": "2026-12-29T13:45:52+00:00"
+    },
+    {
+      "titulo": "52% OFF: Galaxy Z Flip 7 (256 GB) segue com melhor preço desde novembro",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/52-off-galaxy-z-flip-7-256-gb-segue-com-melhor-preco-desde-novembro/",
+      "data": "2026-12-29T13:44:51+00:00"
+    },
+    {
+      "titulo": "Black Friday Shopee: as melhores ofertas",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/black-friday-shopee-as-melhores-ofertas/",
+      "data": "2026-11-27T17:19:00+00:00"
     }
   ]
 }
