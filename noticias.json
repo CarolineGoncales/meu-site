@@ -1,17 +1,23 @@
 {
-  "atualizado_em": "2026-12-28T21:13:59.850470+00:00",
+  "atualizado_em": "2026-12-29T03:48:28.592676+00:00",
   "noticias": [
+    {
+      "titulo": "Microsoft prepara driver nativo para deixar SSDs até 34% mais rápidos no Windows 11",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/microsoft-prepara-driver-nativo-para-deixar-ssds-ate-34-mais-rapidos-no-windows-11/",
+      "data": "2026-12-28T23:07:00+00:00"
+    },
+    {
+      "titulo": "Comprou um PlayStation 5 novo? Não jogue a caixa fora",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/comprou-um-playstation-5-novo-nao-jogue-a-caixa-fora/",
+      "data": "2026-12-28T21:30:00+00:00"
+    },
     {
       "titulo": "Galaxy Book 4 tem design fino e atinge 42% OFF com cupom na Amazon",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/achados/galaxy-book-4-tem-design-fino-e-atinge-42-off-com-cupom-na-amazon/",
       "data": "2026-12-28T21:12:51+00:00"
-    },
-    {
-      "titulo": "Anthropic desativa módulo oculto que coletava dados de usuários no Claude para desktop",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/anthropic-desativa-modulo-oculto-que-coletava-dados-de-usuarios-no-claude-para-desktop/",
-      "data": "2026-12-28T21:00:00+00:00"
     },
     {
       "titulo": "Como o Brasil ganhou peso na estratégia global da Logitech em 2026",
@@ -74,22 +80,10 @@
       "data": "2026-12-28T18:43:46+00:00"
     },
     {
-      "titulo": "Seus dados no PlayStation agora podem ajudar a Sony a treinar modelos de IA",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos-de-ia/",
-      "data": "2026-12-28T18:30:00+00:00"
-    },
-    {
       "titulo": "Burn-in: Mulher deixa TV OLED ligada no mesmo canal o dia inteiro e filho mostra como ficou a tela após 5 anos de uso",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/noticias/lg-tv-oled-burn-in-17-mil-horas/",
       "data": "2026-12-28T18:29:52+00:00"
-    },
-    {
-      "titulo": "Medo de colapso na segurança leva Google a limitar alguns recursos do Gemini",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/inteligencia-artificial/medo-de-colapso-na-seguranca-leva-google-a-limitar-alguns-recursos-do-gemini/",
-      "data": "2026-12-28T18:27:00+00:00"
     },
     {
       "titulo": "Alien: Isolation é o novo jogo grátis da Epic Games Store e é imperdível para fãs de terror",
