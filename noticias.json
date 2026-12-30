@@ -1,11 +1,83 @@
 {
-  "atualizado_em": "2026-12-29T19:17:47.616226+00:00",
+  "atualizado_em": "2026-12-30T00:52:18.804721+00:00",
   "noticias": [
     {
-      "titulo": "OpenAI e Anthropic negligenciam regras de segurança, dizem ex-funcionários",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/openai-e-anthropic-negligenciam-regras-de-seguranca-dizem-ex-funcionarios/",
-      "data": "2026-12-29T19:00:00+00:00"
+      "titulo": "Erro misterioso impede jogos antigos de PS3 de rodarem mesmo com disco intacto",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/erro-misterioso-impede-jogos-antigos-de-ps3-de-rodarem-mesmo-com-disco-intacto/",
+      "data": "2026-12-29T23:20:00+00:00"
+    },
+    {
+      "titulo": "Laboratórios da China adotam “No Claude” e se posicionam contra Anthropic",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/laboratorios-da-china-adotam-no-claude-e-se-posicionam-contra-anthropic/",
+      "data": "2026-12-29T23:07:46+00:00"
+    },
+    {
+      "titulo": "Série de Harry Potter humilha House of the Dragon e quebra recordes da HBO",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/serie-de-harry-potter-humilha-house-of-the-dragon-e-quebra-recordes-da-hbo/",
+      "data": "2026-12-29T21:30:00+00:00"
+    },
+    {
+      "titulo": "Garmin Venu 3 (45 mm) sai 43% mais barato em até 10x sem juros na Amazon",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/garmin-venu-3-45-mm-sai-43-mais-barato-em-ate-10x-sem-juros-na-amazon/",
+      "data": "2026-12-29T21:11:25+00:00"
+    },
+    {
+      "titulo": "TCL lança TV gigante de 115 polegadas com brilho de 10.000 nits",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/eletro/tcl-lanca-tv-gigante-de-115-polegadas-com-brilho-de-10000-nits/",
+      "data": "2026-12-29T20:20:07+00:00"
+    },
+    {
+      "titulo": "Jailbreak do PS5 \"ElNino\" quebra firmware 14.42 da Sony em apenas nove dias",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/games/jailbreak-do-ps5-elnino-quebra-firmware-1442-da-sony-em-apenas-nove-dias/",
+      "data": "2026-12-29T20:17:00+00:00"
+    },
+    {
+      "titulo": "Google testa modo offline no Gemini para conversar com IA sem internet",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/google-testa-modo-offline-no-gemini-para-conversar-com-ia-sem-internet/",
+      "data": "2026-12-29T20:03:00+00:00"
+    },
+    {
+      "titulo": "Nissan derruba preços do Kait Advance, mas é preciso correr",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/nissan-derruba-precos-do-kait-advance-mas-e-preciso-correr/",
+      "data": "2026-12-29T20:00:00+00:00"
+    },
+    {
+      "titulo": "Melhor monitor Alienware em 2027: qual modelo escolher?",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-monitor-alienware/",
+      "data": "2026-12-29T19:47:47+00:00"
+    },
+    {
+      "titulo": "Onda de golpes usa nome da Nio e Vivo para cobrar “dívidas” falsas",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/onda-de-golpes-usa-o-nome-da-nio-e-vivo-para-cobrar-dividas-falsas/",
+      "data": "2026-12-29T19:33:22+00:00"
+    },
+    {
+      "titulo": "6G avança com novo teste de internet ultrarrápida",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/telecom/6g-avanca-com-novo-teste-de-internet-ultrarrapida/",
+      "data": "2026-12-29T19:32:20+00:00"
+    },
+    {
+      "titulo": "Arte com IA e onda de calor: afinal, o que uma coisa tem a ver com a outra?",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/arte-com-ia-e-onda-de-calor-afinal-o-que-uma-coisa-tem-a-ver-com-a-outra/",
+      "data": "2026-12-29T19:27:48+00:00"
+    },
+    {
+      "titulo": "Logitech tem três mouses com até 30% de desconto na Amazon, incluindo modelos gamer e ergonômicos",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware-indica/logitech-tem-tres-mouses-com-ate-30-de-desconto-na-amazon-incluindo-modelos-gamer-e-ergonomicos/",
+      "data": "2026-12-29T19:19:44+00:00"
     },
     {
       "titulo": "LG anuncia notebook gamer de 17\" mais leve do mundo com RTX 5060",
@@ -14,46 +86,16 @@
       "data": "2026-12-29T18:32:00+00:00"
     },
     {
-      "titulo": "ChatGPT pode ganhar player do Spotify para tocar músicas inteiras na conversa",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/chatgpt-pode-ganhar-player-do-spotify-para-tocar-musicas-inteiras-na-conversa/",
-      "data": "2026-12-29T18:28:00+00:00"
-    },
-    {
-      "titulo": "Atualização dos AirPods Pro 3 pode lotar a memória do iPhone",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/fone-de-ouvido/atualizacao-dos-airpods-pro-3-pode-lotar-a-memoria-do-iphone/",
-      "data": "2026-12-29T18:00:10+00:00"
-    },
-    {
-      "titulo": "Por que o carro elétrico rival do Volvo EX30 ainda não chegou às lojas no Brasil?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/por-que-o-carro-eletrico-rival-do-volvo-ex30-ainda-nao-chegou-as-lojas-no-brasil/",
-      "data": "2026-12-29T18:00:06+00:00"
-    },
-    {
       "titulo": "Filme de Demon Slayer feito inteiramente com IA é removido após ação da Sony",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/entretenimento/filme-de-demon-slayer-feito-inteiramente-com-ia-e-removido-apos-acao-da-sony/",
       "data": "2026-12-29T17:46:44+00:00"
     },
     {
-      "titulo": "Disney+ bloqueia contas no Natal e revolta assinantes com trava fora de casa",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/disney-bloqueia-contas-no-natal-e-revolta-assinantes-com-trava-fora-de-casa/",
-      "data": "2026-12-29T17:14:00+00:00"
-    },
-    {
       "titulo": "Galaxy S27 Ultra pode perder câmera com zoom óptico de 3x",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/galaxy-s27-ultra-pode-perder-camera-com-zoom-optico-de-3x/",
       "data": "2026-12-29T17:03:17+00:00"
-    },
-    {
-      "titulo": "TCC de milhões: Estudantes hackeiam antena da Starlink e ganham recompensa",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/seguranca/tcc-de-milhoes-estudantes-hackeiam-antena-da-starlink-e-ganham-recompensa/",
-      "data": "2026-12-29T17:01:00+00:00"
     },
     {
       "titulo": "China apresenta placa de vídeo com 96 GB de VRAM, três vezes mais que a RTX 5090",
@@ -68,12 +110,6 @@
       "data": "2026-12-29T16:52:28+00:00"
     },
     {
-      "titulo": "iPhone 20 Pro pode ter tela OLED com tecnologia inédita da Samsung",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/iphone-20-pro-pode-ter-tela-oled-com-tecnologia-inedita-da-samsung/",
-      "data": "2026-12-29T16:49:27+00:00"
-    },
-    {
       "titulo": "GTA 6 ultrapassa 65 milhões de cópias vendidas e já movimentou US$ 5,7 bilhões, aponta levantamento",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/gta-6-ultrapassa-65-milhoes/",
@@ -84,12 +120,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/noticias/placa-mae-msi-torta-reddit/",
       "data": "2026-12-29T16:33:10+00:00"
-    },
-    {
-      "titulo": "Entenda as mudanças que devem deixar a gasolina mais cara em 2027",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/entenda-as-mudancas-que-devem-deixar-a-gasolina-mais-cara-em-2027/",
-      "data": "2026-12-29T16:30:08+00:00"
     },
     {
       "titulo": "Você sabia que dava para conectar uma impressora ao PS2 e imprimir fotos dos carros de Gran Turismo 4?",
@@ -110,52 +140,10 @@
       "data": "2026-12-29T16:09:53+00:00"
     },
     {
-      "titulo": "Holanda proíbe venda dos óculos inteligentes da Meta e ameaça empresa com multa de € 10 milhões",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/holanda-proibe-venda-dos-oculos-inteligentes-da-meta/",
-      "data": "2026-12-29T15:53:05+00:00"
-    },
-    {
       "titulo": "ChatGPT permite testar apps para iPhone sem precisar de um Mac",
       "fonte": "Tecnoblog",
       "link": "https://tecnoblog.net/noticias/chatgpt-permite-testar-apps-para-iphone-sem-precisar-de-um-mac/",
       "data": "2026-12-29T15:19:32+00:00"
-    },
-    {
-      "titulo": "Motorola provoca Apple em teaser de novo celular dobrável",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/motorola-provoca-apple-em-teaser-de-novo-celular-dobravel/",
-      "data": "2026-12-29T14:53:44+00:00"
-    },
-    {
-      "titulo": "Custo-benefício: Smart TV TCL QLED 55” registra queda superior a 30%",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/custo-beneficio-smart-tv-tcl-qled-55-registra-queda-superior-a-30/",
-      "data": "2026-12-29T14:33:23+00:00"
-    },
-    {
-      "titulo": "Fone que grava e transcreve conversas com IA é homologado no Brasil",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/fone-que-grava-e-transcreve-conversas-com-ia-e-homologado-no-brasil/",
-      "data": "2026-12-29T14:10:24+00:00"
-    },
-    {
-      "titulo": "Celular com a melhor câmera: 10 modelos para fotos e vídeos profissionais em 2027",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/guias/celular-com-melhor-camera/",
-      "data": "2026-12-29T13:45:52+00:00"
-    },
-    {
-      "titulo": "52% OFF: Galaxy Z Flip 7 (256 GB) segue com melhor preço desde novembro",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/52-off-galaxy-z-flip-7-256-gb-segue-com-melhor-preco-desde-novembro/",
-      "data": "2026-12-29T13:44:51+00:00"
-    },
-    {
-      "titulo": "Black Friday Shopee: as melhores ofertas",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/black-friday-shopee-as-melhores-ofertas/",
-      "data": "2026-11-27T17:19:00+00:00"
     }
   ]
 }
