@@ -1,101 +1,113 @@
 {
-  "atualizado_em": "2026-12-31T08:42:29.562847+00:00",
+  "atualizado_em": "2026-12-31T16:50:52.240853+00:00",
   "noticias": [
     {
-      "titulo": "Retrospectiva 2026: confira as 10 notícias mais lidas do TecMundo",
-      "fonte": "TecMundo",
-      "link": "https://www.estadao.com.br/tecmundo/retrospectiva-2026-confira-as-10-noticias-mais-lidas-do-tecmundo/",
-      "data": "2026-12-31T08:30:00+00:00"
+      "titulo": "iPhone 16e: quanto vale pagar depois em 2027?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/iphone-16e-quanto-vale-pagar-depois-em-2027/",
+      "data": "2026-12-31T16:00:04+00:00"
     },
     {
-      "titulo": "Grok teria sido treinado indevidamente com IA da Anthropic",
+      "titulo": "Artistas de IA no Spotify em queda: de 14 milhões para 5 milhões de ouvintes em 6 meses",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/artistas-de-ia-no-spotify-queda-livre/",
+      "data": "2026-12-31T15:46:45+00:00"
+    },
+    {
+      "titulo": "Noventiq lança SOC no Brasil com tecnologia Microsoft e monitoramento de ameaças 24 horas por dia",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/grok-teria-sido-treinado-indevidamente-com-ia-da-anthropic/",
-      "data": "2026-12-31T05:58:59+00:00"
+      "link": "https://tecnoblog.net/publieditoriais/noventiq-lanca-soc-no-brasil-com-tecnologia-microsoft-e-monitoramento-de-ameacas-24-horas-por-dia/",
+      "data": "2026-12-31T15:31:54+00:00"
     },
     {
-      "titulo": "Lei do Streaming é sancionada com novo tributo e cota de 10% para obras nacionais",
+      "titulo": "Custo-benefício: JBL Quantum 100M2 custa menos de R$ 155 na Amazon",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/lei-do-streaming-e-sancionada-com-novo-tributo-e-cota-de-10-para-obras-nacionais/",
-      "data": "2026-12-31T05:54:38+00:00"
+      "link": "https://tecnoblog.net/achados/custo-beneficio-jbl-quantum-100m2-custa-menos-de-r-155-na-amazon/",
+      "data": "2026-12-31T15:06:12+00:00"
     },
     {
-      "titulo": "MTT S180 com 96 GB de VRAM: conheça a nova GPU chinesa rival das GeForce e Radeon",
+      "titulo": "5 tecnologias para carros que marcaram o ano de 2026",
       "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/mtt-s180-com-96-gb-de-vram-conheca-a-nova-gpu-chinesa-rival-das-geforce-e-radeon/",
-      "data": "2026-12-31T02:06:00+00:00"
+      "link": "https://canaltech.com.br/carros/5-tecnologias-para-carros-que-marcaram-o-ano-de-2026/",
+      "data": "2026-12-31T15:01:00+00:00"
     },
     {
-      "titulo": "Jogadores investigam conteúdo cortado de GTA 6 para prever possíveis DLCs",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/jogadores-investigam-conteudo-cortado-de-gta-6-para-prever-possiveis-dlcs/",
-      "data": "2026-12-31T00:30:05+00:00"
-    },
-    {
-      "titulo": "8 melhores jogos indie lançados em 2026",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/melhores-jogos-indie-lancados-2026/",
-      "data": "2026-12-30T23:00:00+00:00"
-    },
-    {
-      "titulo": "Samsung revela seis monitores Odyssey para CES 2027 com tela OLED de até 720 Hz",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/samsung-revela-seis-monitores-odyssey-para-ces-2027-com-tela-oled-de-ate-720-hz/",
-      "data": "2026-12-30T21:33:00+00:00"
-    },
-    {
-      "titulo": "O que acontece quando você entra numa fila virtual para comprar ingresso?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/internet-e-redes-sociais/como-funciona-fila-virtual-comprar-ingresso/",
-      "data": "2026-12-30T21:30:00+00:00"
-    },
-    {
-      "titulo": "Samsung homologa novo fone de ouvido no Brasil",
+      "titulo": "Operadoras terão de enviar alerta de pessoas desaparecidas",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/samsung-homologa-novo-fone-de-ouvido-no-brasil/",
-      "data": "2026-12-30T20:11:51+00:00"
+      "link": "https://tecnoblog.net/noticias/operadoras-terao-de-enviar-alerta-de-pessoas-desaparecidas/",
+      "data": "2026-12-31T14:42:40+00:00"
     },
     {
-      "titulo": "Crítica Harry Potter | Nova série entrega magia e vai agradar fãs da velha e da nova guarda",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/critica-serie-harry-potter-e-a-pedra-filosofal/",
-      "data": "2026-12-30T20:03:00+00:00"
-    },
-    {
-      "titulo": "Histórico: Smart TV LG QNED com Mini LED 85” atinge 47% OFF",
+      "titulo": "Smart TV TCL QLED de 55” tem a melhor oferta de momento na Amazon",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/achados/historico-smart-tv-lg-qned-com-mini-led-85-atinge-47-off/",
-      "data": "2026-12-30T20:02:39+00:00"
+      "link": "https://tecnoblog.net/achados/smart-tv-tcl-qled-de-55-tem-a-melhor-oferta-de-momento-na-amazon/",
+      "data": "2026-12-31T14:28:13+00:00"
     },
     {
-      "titulo": "Quais carros Peugeot e Citroën vão lançar no Brasil em 2027?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/quais-carros-peugeot-e-citroen-vao-lancar-no-brasil-em-2027/",
-      "data": "2026-12-30T20:01:00+00:00"
-    },
-    {
-      "titulo": "Citroën derruba preços do Aircross e SUV sai mais em conta que Chevrolet Tracker",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/citroen-derruba-precos-do-aircross-e-suv-sai-mais-em-conta-que-chevrolet-tracker/",
-      "data": "2026-12-30T20:00:09+00:00"
-    },
-    {
-      "titulo": "Galaxy S27 vem aí: saiba a possível data de lançamento",
+      "titulo": "Firefox ganhou 8 milhões de usuários com pressão da UE sobre Google e Apple",
       "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/galaxy-s27-vem-ai-saiba-a-possivel-data-de-lancamento/",
-      "data": "2026-12-30T19:13:05+00:00"
+      "link": "https://tecnoblog.net/noticias/firefox-ganhou-8-milhoes-de-usuarios-com-pressao-da-ue-sobre-google-e-apple/",
+      "data": "2026-12-31T14:13:36+00:00"
+    },
+    {
+      "titulo": "7 motivos para usar o agente de IA Muse",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
+      "data": "2026-12-31T14:00:05+00:00"
+    },
+    {
+      "titulo": "Melhor monitor Dell: 10 modelos para comprar em 2027",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-monitor-dell/",
+      "data": "2026-12-31T13:56:02+00:00"
+    },
+    {
+      "titulo": "48% OFF: Galaxy Buds 3 FE com áudio 360 estão mais baratos na Amazon",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/achados/48-off-galaxy-buds-3-fe-com-audio-360-estao-mais-baratos-na-amazon/",
+      "data": "2026-12-31T13:24:09+00:00"
+    },
+    {
+      "titulo": "Melhor caixa de som JBL: 10 modelos para casa, praia e festas",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/guias/melhor-caixa-de-som-jbl/",
+      "data": "2026-12-31T13:21:17+00:00"
+    },
+    {
+      "titulo": "7 melhores filmes originais da Netflix lançados em 2026",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/netflix-melhores-filmes-originais-de-2026/",
+      "data": "2026-12-31T13:00:00+00:00"
+    },
+    {
+      "titulo": "Sem empilhar silício: como a Intel pretende bater o 3D V-Cache da AMD no Nova Lake",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/como-intel-vai-bater-o-3d-v-cache-da-amd/",
+      "data": "2026-12-31T12:00:00+00:00"
+    },
+    {
+      "titulo": "Como fazer um gerador de imagens de \"bom dia\" de WhatsApp com o Muse",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/como-fazer-um-gerador-de-imagens-de-bom-dia-de-whatsapp-com-o-muse/",
+      "data": "2026-12-31T11:00:05+00:00"
+    },
+    {
+      "titulo": "Carro fraco na serra? Entenda como a pressão atmosférica afeta o consumo",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/carro-fraco-na-serra-entenda-como-a-pressao-atmosferica-afeta-o-consumo/",
+      "data": "2026-12-31T10:02:00+00:00"
+    },
+    {
+      "titulo": "5 motivos para você NÃO atualizar o sistema da sua smart TV",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/tv/5-motivos-para-voce-nao-atualizar-o-sistema-da-sua-smart-tv/",
+      "data": "2026-12-31T09:00:00+00:00"
     },
     {
       "titulo": "PS Plus revela 4 jogos de janeiro de 2027, incluindo Ghost of Yōtei Legends",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/ps-plus-essential-jogos-janeiro-2027/",
       "data": "2026-12-30T18:53:37+00:00"
-    },
-    {
-      "titulo": "TIM consegue reduzir, mas ainda tem que pagar multa de R$ 1,33 milhão",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/tim-consegue-reduzir-mas-ainda-tem-que-pagar-multa-de-r-133-milhao/",
-      "data": "2026-12-30T18:05:22+00:00"
     },
     {
       "titulo": "Chip do PlayStation 6 pode estar em estágio avançado de desenvolvimento, sugere vazamento",
@@ -110,22 +122,10 @@
       "data": "2026-12-30T17:51:32+00:00"
     },
     {
-      "titulo": "Estudantes hackeiam antena da Starlink e ganham R$ 568 mil",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/estudantes-hackeiam-antena-da-starlink-e-ganham-r-568-mil/",
-      "data": "2026-12-30T17:02:19+00:00"
-    },
-    {
       "titulo": "Epic Games Store libera Another Crab’s Treasure de graça: um divertido soulslike colorido",
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/epic-games-store-libera-another-crabs-treasure-de-graca-um-divertido-soulslike-colorido/",
       "data": "2026-12-30T16:22:37+00:00"
-    },
-    {
-      "titulo": "Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/chefe-da-meta-chama-humanos-de-retardados-e-diz-que-ia-nos-suplantara-depois-pede-desculpas/",
-      "data": "2026-12-30T16:21:06+00:00"
     },
     {
       "titulo": "De Diablo II a Warcraft: homem impressiona com quarto retrô e prateleira de jogos clássicos",
@@ -144,12 +144,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/rockstar-pagou-para-gerar-polemica-contra-gta-1-no-reino-unido/",
       "data": "2026-12-30T15:53:39+00:00"
-    },
-    {
-      "titulo": "Chefe de IA da Meta pede desculpas após dizer que humanos são “muito burros”",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/tecnologia/chefe-de-ia-da-meta-pede-desculpas-apos-dizer-que-humanos-sao-muito-burros/",
-      "data": "2026-12-30T15:43:55+00:00"
     }
   ]
 }
