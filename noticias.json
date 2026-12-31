@@ -1,6 +1,30 @@
 {
-  "atualizado_em": "2026-12-31T01:50:21.989163+00:00",
+  "atualizado_em": "2026-12-31T08:42:29.562847+00:00",
   "noticias": [
+    {
+      "titulo": "Retrospectiva 2026: confira as 10 notícias mais lidas do TecMundo",
+      "fonte": "TecMundo",
+      "link": "https://www.estadao.com.br/tecmundo/retrospectiva-2026-confira-as-10-noticias-mais-lidas-do-tecmundo/",
+      "data": "2026-12-31T08:30:00+00:00"
+    },
+    {
+      "titulo": "Grok teria sido treinado indevidamente com IA da Anthropic",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/grok-teria-sido-treinado-indevidamente-com-ia-da-anthropic/",
+      "data": "2026-12-31T05:58:59+00:00"
+    },
+    {
+      "titulo": "Lei do Streaming é sancionada com novo tributo e cota de 10% para obras nacionais",
+      "fonte": "Tecnoblog",
+      "link": "https://tecnoblog.net/noticias/lei-do-streaming-e-sancionada-com-novo-tributo-e-cota-de-10-para-obras-nacionais/",
+      "data": "2026-12-31T05:54:38+00:00"
+    },
+    {
+      "titulo": "MTT S180 com 96 GB de VRAM: conheça a nova GPU chinesa rival das GeForce e Radeon",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/mtt-s180-com-96-gb-de-vram-conheca-a-nova-gpu-chinesa-rival-das-geforce-e-radeon/",
+      "data": "2026-12-31T02:06:00+00:00"
+    },
     {
       "titulo": "Jogadores investigam conteúdo cortado de GTA 6 para prever possíveis DLCs",
       "fonte": "Canaltech",
@@ -53,12 +77,6 @@
       "titulo": "Citroën derruba preços do Aircross e SUV sai mais em conta que Chevrolet Tracker",
       "fonte": "Canaltech",
       "link": "https://canaltech.com.br/carros/citroen-derruba-precos-do-aircross-e-suv-sai-mais-em-conta-que-chevrolet-tracker/",
-      "data": "2026-12-30T20:00:09+00:00"
-    },
-    {
-      "titulo": "Fone de ouvido no calor faz mal? Veja os cuidados com suor e umidade",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/fone-de-ouvido/fone-de-ouvido-no-calor-faz-mal-veja-os-cuidados-com-suor-e-umidade/",
       "data": "2026-12-30T20:00:09+00:00"
     },
     {
@@ -132,18 +150,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/tecnologia/chefe-de-ia-da-meta-pede-desculpas-apos-dizer-que-humanos-sao-muito-burros/",
       "data": "2026-12-30T15:43:55+00:00"
-    },
-    {
-      "titulo": "Linha Live da JBL reúne headphones e fones sem fio: saiba qual modelo escolher",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/publieditoriais/linha-live-da-jbl-reune-headphones-e-fones-sem-fio-saiba-qual-modelo-escolher/",
-      "data": "2026-12-30T15:31:31+00:00"
-    },
-    {
-      "titulo": "IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
-      "fonte": "Tecnoblog",
-      "link": "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/",
-      "data": "2026-12-30T15:09:22+00:00"
     }
   ]
 }
