@@ -1,47 +1,65 @@
 {
-  "atualizado_em": "2027-01-02T06:51:55.776703+00:00",
+  "atualizado_em": "2027-01-02T14:08:24.064738+00:00",
   "noticias": [
+    {
+      "titulo": "8 motivos para NÃO usar o agente de IA Muse",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/inteligencia-artificial/motivos-para-nao-usar-muse/",
+      "data": "2027-01-02T14:00:00+00:00"
+    },
+    {
+      "titulo": "Galaxy S25 Ultra: qual desconto ainda vale a pena em janeiro?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/smartphone/galaxy-s25-ultra-qual-desconto-ainda-vale-a-pena-em-janeiro/",
+      "data": "2027-01-02T13:30:06+00:00"
+    },
+    {
+      "titulo": "10 animes mais aguardados para 2027",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/entretenimento/animes-mais-aguardados-2027/",
+      "data": "2027-01-02T13:00:05+00:00"
+    },
+    {
+      "titulo": "Consumidores compram menos PCs e fabricantes acumulam estoques de memória RAM",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/tecnologia/acumulam-estoques-de-memoria-ram/",
+      "data": "2027-01-02T12:54:40+00:00"
+    },
+    {
+      "titulo": "Cliente paga quase US$ 950 por uma RTX 5070 na Amazon e recebe uma falsa RTX 5090",
+      "fonte": "Hardware.com.br",
+      "link": "https://www.hardware.com.br/hardware/cliente-rtx-5070-falsa-rtx-5090/",
+      "data": "2027-01-02T12:41:23+00:00"
+    },
+    {
+      "titulo": "PC gamer ideal e barato para rodar tudo em 2027",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/hardware/pc-gamer-ideal-barato-para-rodar-tudo-em-2027/",
+      "data": "2027-01-02T12:00:00+00:00"
+    },
+    {
+      "titulo": "Fiz um app com IA. Como colocá-lo no ar?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/apps/fiz-um-app-com-ia-como-coloca-lo-no-ar/",
+      "data": "2027-01-02T11:00:00+00:00"
+    },
+    {
+      "titulo": "Pode furar o sinal vermelho em emergências médicas?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/carros/pode-furar-o-sinal-vermelho-em-emergencias-medicas/",
+      "data": "2027-01-02T10:01:00+00:00"
+    },
+    {
+      "titulo": "O que quer dizer a \"quantidade de serviços\" de uma lava-louças? Saiba antes de comprar",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/eletro/o-que-quer-dizer-a-quantidade-de-servicos-de-uma-lava-loucas-saiba-antes-de-comprar/",
+      "data": "2027-01-02T09:00:00+00:00"
+    },
     {
       "titulo": "Modo Eco da máquina de lavar realmente economiza água e energia?",
       "fonte": "Canaltech",
       "link": "https://canaltech.com.br/eletro/modo-eco-da-maquina-de-lavar-realmente-economiza-agua-e-energia/",
       "data": "2027-01-02T01:00:00+00:00"
-    },
-    {
-      "titulo": "Ainda vale a pena comprar uma GeForce RTX 3050 em 2027?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/hardware/geforce-rtx-3050-ainda-vale-a-pena-em-2027/",
-      "data": "2027-01-01T23:00:04+00:00"
-    },
-    {
-      "titulo": "8 apps e serviços que completam 10 anos em 2027",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/8-apps-e-servicos-que-completam-10-anos-em-2027/",
-      "data": "2027-01-01T22:00:00+00:00"
-    },
-    {
-      "titulo": "10 melhores séries lançadas em 2026",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/entretenimento/10-melhores-series-lancadas-em-2026/",
-      "data": "2027-01-01T21:00:00+00:00"
-    },
-    {
-      "titulo": "Quais carros a BYD vai lançar no Brasil em 2027?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/quais-carros-a-byd-vai-lancar-no-brasil-em-2027/",
-      "data": "2027-01-01T20:01:00+00:00"
-    },
-    {
-      "titulo": "Como fazer uma calculadora de churrasco com o Muse",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/apps/como-fazer-uma-calculadora-de-churrasco-com-o-muse/",
-      "data": "2027-01-01T18:00:05+00:00"
-    },
-    {
-      "titulo": "8 remakes de jogos mais aguardados para 2027",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/games/remakes-jogos-mais-aguardados-2027/",
-      "data": "2027-01-01T17:00:00+00:00"
     },
     {
       "titulo": "JBL Quantum 100M2 tem desconto de 33% e sai por menos de R$ 153 na Amazon",
@@ -54,12 +72,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/tecnologia/kfc-console-air-fryer-rtx-5050-frango-aquecido-cyberpunk-2077/",
       "data": "2027-01-01T16:01:08+00:00"
-    },
-    {
-      "titulo": "Galaxy S25 ou Galaxy S26: qual comprar em 2027?",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/smartphone/galaxy-s25-ou-galaxy-s26-qual-comprar-em-2027/",
-      "data": "2027-01-01T16:00:00+00:00"
     },
     {
       "titulo": "LG estaria preparando um monitor OLED de 750Hz em QHD para 2027",
@@ -84,18 +96,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/games/ex-chefe-playstation-expoe-console-wars-sony-xbox-nintendo-fingiam-ser-inimigos/",
       "data": "2026-12-31T17:55:56+00:00"
-    },
-    {
-      "titulo": "PAYDAY 3 é o último jogo misterioso grátis da Epic Games em 2026; Resgate agora",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/payday-3-gratis-epic-games-store/",
-      "data": "2026-12-31T17:04:04+00:00"
-    },
-    {
-      "titulo": "GTA 1 ganha remake em 3D feito por fã, recriando o clássico de 1997 em nova perspectiva",
-      "fonte": "Hardware.com.br",
-      "link": "https://www.hardware.com.br/games/grand-theft-auto-1-remake-3d-modder/",
-      "data": "2026-12-31T16:52:09+00:00"
     },
     {
       "titulo": "Noventiq lança SOC no Brasil com tecnologia Microsoft e monitoramento de ameaças 24 horas por dia",
