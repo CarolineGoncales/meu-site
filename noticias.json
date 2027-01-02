@@ -1,6 +1,12 @@
 {
-  "atualizado_em": "2027-01-02T00:20:10.012790+00:00",
+  "atualizado_em": "2027-01-02T06:51:55.776703+00:00",
   "noticias": [
+    {
+      "titulo": "Modo Eco da máquina de lavar realmente economiza água e energia?",
+      "fonte": "Canaltech",
+      "link": "https://canaltech.com.br/eletro/modo-eco-da-maquina-de-lavar-realmente-economiza-agua-e-energia/",
+      "data": "2027-01-02T01:00:00+00:00"
+    },
     {
       "titulo": "Ainda vale a pena comprar uma GeForce RTX 3050 em 2027?",
       "fonte": "Canaltech",
@@ -66,12 +72,6 @@
       "fonte": "Hardware.com.br",
       "link": "https://www.hardware.com.br/tecnologia/intel-arc-b580-55-por-cento-mais-rapida-no-linux-em-um-ano/",
       "data": "2027-01-01T15:36:23+00:00"
-    },
-    {
-      "titulo": "10 carros que serão lançados no Brasil em 2027",
-      "fonte": "Canaltech",
-      "link": "https://canaltech.com.br/carros/10-carros-que-serao-lancados-no-brasil-em-2027/",
-      "data": "2027-01-01T15:01:00+00:00"
     },
     {
       "titulo": "Análise – GameSir G7 Pro Sunset Boulevard",
